@@ -92,9 +92,23 @@ class _SkillsScreenState extends State<SkillsScreen>{
  String get passage=>tasks[index][0];
  void next(){tts.stop();setState((){index=(index+1)%tasks.length;reveal=false;feedback='';controller.clear();});}
  @override void dispose(){controller.dispose();tts.stop();super.dispose();}
- Future<void> play() async {await tts.setLanguage('en-US');await tts.setSpeechRate(speed);await tts.speak(passage);}
+ Future<void> play() async {
+ try {
+ final available=await tts.isLanguageAvailable('en-US');
+ if(available!=true)throw StateError('English voice unavailable');
+ await tts.setLanguage('en-US');
+ await tts.setSpeechRate(speed);
+ final result=await tts.speak(passage);
+ if(result!=1)throw StateError('Speech unavailable');
+ }catch(_){
+ if(!mounted)return;
+ setState(()=>reveal=true);
+ ScaffoldMessenger.of(context).showSnackBar(const SnackBar(content:Text('Ovoz mavjud emas. Telefonning matnni ovozga aylantirish sozlamalarida inglizcha offline ovozni o‘rnating. Hozir matndan foydalanishingiz mumkin.')));
+ }
+ }
  @override Widget build(BuildContext context)=>Scaffold(appBar:AppBar(title:Text(['Listening','Speaking','Reading','Writing'][widget.skill-2])),body:ListView(padding:const EdgeInsets.all(24),children:[
  Text('Mashq ${index+1} / ${tasks.length}'),const SizedBox(height:12),
+ if(widget.skill==2||widget.skill==3) const Text('Internetsiz audio uchun telefonda inglizcha offline ovoz o‘rnatilgan bo‘lishi kerak.'),
  if(widget.skill==2||widget.skill==3) FilledButton.icon(onPressed:play,icon:const Icon(Icons.volume_up),label:const Text('Tinglash')),
  if(widget.skill!=2||reveal) Text(passage,style:Theme.of(context).textTheme.headlineSmall),
  if(widget.skill==2||widget.skill==3) Row(children:[const Text('Tezlik'),Expanded(child:Slider(value:speed,min:0.25,max:0.65,divisions:4,onChanged:(v)=>setState(()=>speed=v)))]),
