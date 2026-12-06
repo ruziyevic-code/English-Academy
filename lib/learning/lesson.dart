@@ -15,7 +15,7 @@ class Lesson {
 const introductoryLessons=[
  Lesson(day:1,level:'A0',title:'Salomlashish',explanation:'Hello — salom. Good morning — xayrli tong. Thank you — rahmat.',exercises:[Exercise('Salom qanday aytiladi?',['Hello','Book','Water'],0,'Hello — salom.'),Exercise('Thank you nimani anglatadi?',['Xayr','Rahmat','Ha'],1,'Thank you — rahmat.')]),
  Lesson(day:2,level:'A0',title:'Kishilik olmoshlari',explanation:'I — men, you — sen yoki siz, he — u, she — u, we — biz, they — ular.',exercises:[Exercise('Biz ingliz tilida?',['They','We','I'],1,'We — biz.')]),
- Lesson(day:3,level:'A0',title:'Am, is, are',explanation:'I am; he, she, it is; you, we, they are.',exercises:[Exercise('I ___ a student.',['am','is','are'],0,'I bilan am ishlatiladi.'),Exercise('They ___ happy.',['am','is','are'],2,'They bilan are ishlatiladi.')])
+ Lesson(day:3,level:'A0',title:'Am, is, are',explanation:'I am; he, she, it is; you, we, they are.',exercises:[Exercise('I ___ a student.',['am','is','are'],0,'I bilan am ishlatiladi.'),Exercise('They ___ happy.',['am','is','are'],2,'They bilan are ishlatiladi.')]),
  Lesson(day:4,level:'A0',title:"Sonlar",explanation:"One — bir, two — ikki, three — uch.",exercises:[Exercise("Ikki qanday aytiladi?",["Two","One","Three"],0,"One — bir, two — ikki, three — uch.")]),
  Lesson(day:5,level:'A0',title:"Ranglar",explanation:"Red — qizil, blue — ko‘k, green — yashil.",exercises:[Exercise("Yashil qanday aytiladi?",["Red","Green","Blue"],1,"Red — qizil, blue — ko‘k, green — yashil.")]),
  Lesson(day:6,level:'A0',title:"Oila",explanation:"Mother — ona, father — ota, sister — opa yoki singil.",exercises:[Exercise("Ona qanday aytiladi?",["Mother","Father","Sister"],0,"Mother — ona, father — ota, sister — opa yoki singil.")]),
