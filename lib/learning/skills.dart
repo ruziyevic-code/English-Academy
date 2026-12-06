@@ -8,6 +8,7 @@ class SkillsScreen extends StatefulWidget {
 class _SkillsScreenState extends State<SkillsScreen>{
  final tts=FlutterTts();
  final controller=TextEditingController();
+ int index=0;
  bool reveal=false;
  double speed=0.4;
  String feedback='';
