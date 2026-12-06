@@ -42,7 +42,12 @@ class _SkillsScreenState extends State<SkillsScreen>{
  ["The flight was delayed by two hours due to fog.","Parvoz necha soatga kechikdi?","two","Kechikish haqida xabar yozing."],
  ["The community garden provides fresh vegetables for local families.","Bog‘ oilalarga nima beradi?","fresh vegetables","Mahalliy loyiha haqida yozing."],
  ["Although demand increased, production remained stable.","Nima o‘zgarmadi?","production","Iqtisodiy o‘zgarishni tasvirlang."],
- ["The author questions whether technology alone can solve educational inequality.","Muallif qaysi muammoni tilga oladi?","educational inequality","Texnologiya va ta’lim haqida fikr yozing."]
+ ["The author questions whether technology alone can solve educational inequality.","Muallif qaysi muammoni tilga oladi?","educational inequality","Texnologiya va ta’lim haqida fikr yozing."],
+ ["The lecture will take place in Room 14 rather than Room 40. Participants should arrive fifteen minutes early.","Ma’ruza qaysi xonada bo‘ladi?","14","Speaking Part 1: Describe your usual study routine and explain why it works for you."],
+ ["The number of visitors rose from 200 to 350 between January and March, then remained unchanged in April.","Aprelda tashrifchilar soni qancha edi?","350","Academic Writing Task 1: Summarise these figures and identify the main trend. Write at least 150 words."],
+ ["Some researchers argue that remote work reduces commuting time, but its effect on productivity varies across occupations.","Qaysi natija kasblarga qarab farqlanadi?","productivity","Writing Task 2: Some people prefer working from home. Discuss advantages and disadvantages and give your opinion. Write at least 250 words."],
+ ["The study found an association between regular reading and vocabulary growth. However, it did not establish a causal relationship.","Tadqiqot qanday bog‘liqlikni isbotlamadi?","causal relationship","Speaking Part 3: How might schools encourage independent reading? Give reasons and examples."],
+ ["The museum offers free admission on weekdays, except during special exhibitions.","Qachon bepul kirish qoidasiga istisno mavjud?","special exhibitions","Speaking Part 2: Describe a place you enjoyed visiting. Explain where it was, what you did and why you remember it."]
  ];
  String normalizeAnswer(String value)=>value.toLowerCase().trim().replaceAll(RegExp(r'[.!?,]+$'),'').trim().replaceAll(RegExp(r'\s+'),' ');
  String writingFeedback(String input){
