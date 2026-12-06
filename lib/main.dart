@@ -12,10 +12,21 @@ import 'learning/progress.dart';
 import 'package:flutter/material.dart';
 Future<void> main() async {WidgetsFlutterBinding.ensureInitialized();final prefs=await SharedPreferences.getInstance();darkMode.value=prefs.getBool('dark_mode')??false;runApp(const Academy());}
 final darkMode=ValueNotifier<bool>(false);
-Route<T> smoothRoute<T>(Widget page)=>PageRouteBuilder<T>(pageBuilder:(_,a,b)=>page,transitionDuration:const Duration(milliseconds:320),reverseTransitionDuration:const Duration(milliseconds:260),transitionsBuilder:(_,a,b,child){final curve=CurvedAnimation(parent:a,curve:Curves.easeOutCubic,reverseCurve:Curves.easeInCubic);return FadeTransition(opacity:curve,child:SlideTransition(position:Tween<Offset>(begin:const Offset(0.035,0),end:Offset.zero).animate(curve),child:child));});
+Route<T> smoothRoute<T>(Widget page)=>PageRouteBuilder<T>(pageBuilder:(_,a,b)=>page,transitionDuration:const Duration(milliseconds:280),reverseTransitionDuration:const Duration(milliseconds:220),transitionsBuilder:(_,a,b,child){final curve=CurvedAnimation(parent:a,curve:Curves.easeOutCubic,reverseCurve:Curves.easeInCubic);return FadeTransition(opacity:curve,child:SlideTransition(position:Tween<Offset>(begin:const Offset(0.035,0),end:Offset.zero).animate(curve),child:child));});
+ThemeData academyTheme(Brightness brightness){
+ final scheme=ColorScheme.fromSeed(seedColor:const Color(0xff176b58),brightness:brightness);
+ return ThemeData(useMaterial3:true,colorScheme:scheme,
+ scaffoldBackgroundColor:brightness==Brightness.light?const Color(0xfff7f8f5):scheme.surface,
+ cardTheme:CardThemeData(elevation:0,margin:const EdgeInsets.symmetric(vertical:4),shape:RoundedRectangleBorder(borderRadius:BorderRadius.circular(20))),
+ appBarTheme:AppBarTheme(centerTitle:false,elevation:0,backgroundColor:brightness==Brightness.light?const Color(0xfff7f8f5):scheme.surface),
+ filledButtonTheme:FilledButtonThemeData(style:FilledButton.styleFrom(minimumSize:const Size(0,48),shape:RoundedRectangleBorder(borderRadius:BorderRadius.circular(16)))),
+ outlinedButtonTheme:OutlinedButtonThemeData(style:OutlinedButton.styleFrom(minimumSize:const Size(0,48),shape:RoundedRectangleBorder(borderRadius:BorderRadius.circular(16)))),
+ inputDecorationTheme:InputDecorationTheme(filled:true,fillColor:scheme.surfaceContainerLow,border:OutlineInputBorder(borderRadius:BorderRadius.circular(16))),
+ navigationBarTheme:NavigationBarThemeData(elevation:0,height:72,indicatorColor:scheme.secondaryContainer));
+}
 class Academy extends StatelessWidget {
  const Academy({super.key});
- @override Widget build(BuildContext context)=>ValueListenableBuilder<bool>(valueListenable:darkMode,builder:(context,dark,_)=>MaterialApp(themeMode:dark?ThemeMode.dark:ThemeMode.light,darkTheme:ThemeData(useMaterial3:true,colorScheme:ColorScheme.fromSeed(seedColor:const Color(0xff176b58),brightness:Brightness.dark)),debugShowCheckedModeBanner:false,title:'English Academy',theme:ThemeData(useMaterial3:true,colorScheme:ColorScheme.fromSeed(seedColor:const Color(0xff176b58)),scaffoldBackgroundColor:const Color(0xfff7f8f5)),home:const Home()));
+ @override Widget build(BuildContext context)=>ValueListenableBuilder<bool>(valueListenable:darkMode,builder:(context,dark,_)=>MaterialApp(themeMode:dark?ThemeMode.dark:ThemeMode.light,darkTheme:academyTheme(Brightness.dark),debugShowCheckedModeBanner:false,title:'English Academy',theme:academyTheme(Brightness.light),home:const Home()));
 }
 class Home extends StatefulWidget {const Home({super.key}); @override State<Home> createState()=>_HomeState();}
 class _HomeState extends State<Home>{
