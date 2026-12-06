@@ -45,6 +45,18 @@ class _SkillsScreenState extends State<SkillsScreen>{
  ["The author questions whether technology alone can solve educational inequality.","Muallif qaysi muammoni tilga oladi?","educational inequality","Texnologiya va ta’lim haqida fikr yozing."]
  ];
  String normalizeAnswer(String value)=>value.toLowerCase().trim().replaceAll(RegExp(r'[.!?,]+$'),'').trim().replaceAll(RegExp(r'\s+'),' ');
+ String writingFeedback(String input){
+ final s=input.trim();
+ if(s.isEmpty)return 'Avval javob yozing.';
+ final notes=<String>[];
+ if(RegExp(r'^[a-z]').hasMatch(s))notes.add('Gapni bosh harf bilan boshlang.');
+ if(!RegExp(r'[.!?]$').hasMatch(s))notes.add('Gap oxiriga tinish belgisi qo‘ying.');
+ if(RegExp(r'\bi\b').hasMatch(s))notes.add('I olmoshini bosh harf bilan yozing.');
+ if(RegExp(r' {2,}').hasMatch(s))notes.add('Ortiqcha bo‘sh joylarni olib tashlang.');
+ if(RegExp(r'\b(I|you|we|they) is\b',caseSensitive:false).hasMatch(s))notes.add('I bilan am, you/we/they bilan are ishlatiladi.');
+ if(RegExp(r'\b(he|she|it) are\b',caseSensitive:false).hasMatch(s))notes.add('He/she/it bilan is ishlatiladi.');
+ return (notes.isEmpty?'Asosiy qoidalarda xato topilmadi.':notes.join('\n'))+'\nBu cheklangan offline tekshiruv; mazmun va barcha grammatik xatolar baholanmaydi.';
+ }
  String get passage=>tasks[index][0];
  void next(){tts.stop();setState((){index=(index+1)%tasks.length;reveal=false;feedback='';controller.clear();});}
  @override void dispose(){controller.dispose();tts.stop();super.dispose();}
@@ -56,6 +68,6 @@ class _SkillsScreenState extends State<SkillsScreen>{
  if(widget.skill==2||widget.skill==3) Row(children:[const Text('Tezlik'),Expanded(child:Slider(value:speed,min:0.25,max:0.65,divisions:4,onChanged:(v)=>setState(()=>speed=v)))]),
  if(widget.skill==2) TextButton(onPressed:()=>setState(()=>reveal=!reveal),child:const Text('Matnni ko‘rsatish')),
  if(widget.skill==3) const Text('Gaplarni ovoz chiqarib takrorlang. Avtomatik talaffuz baholash hali mavjud emas.'),
- if(widget.skill!=3)...[const SizedBox(height:20),Text(widget.skill==5?tasks[index][3]:tasks[index][1]),TextField(controller:controller,maxLines:3,decoration:const InputDecoration(border:OutlineInputBorder(),hintText:'Qisqa javobingiz (inglizcha)')),FilledButton(onPressed:()=>setState(()=>feedback=widget.skill==5?(controller.text.trim().isEmpty?'Javob yozing.':'Matningiz yozildi. Imlo, grammatika va mazmunni mustaqil tekshiring. Avtomatik baholash mavjud emas.'):(normalizeAnswer(controller.text)==normalizeAnswer(tasks[index][2])?'To‘g‘ri!':'Javob: ${tasks[index][2]}.')),child:const Text('Tekshirish')),Text(feedback)],const SizedBox(height:20),OutlinedButton.icon(onPressed:next,icon:const Icon(Icons.arrow_forward),label:const Text('Keyingi mashq'))
+ if(widget.skill!=3)...[const SizedBox(height:20),Text(widget.skill==5?tasks[index][3]:tasks[index][1]),TextField(controller:controller,maxLines:3,decoration:const InputDecoration(border:OutlineInputBorder(),hintText:'Qisqa javobingiz (inglizcha)')),FilledButton(onPressed:()=>setState(()=>feedback=widget.skill==5?writingFeedback(controller.text):(normalizeAnswer(controller.text)==normalizeAnswer(tasks[index][2])?'To‘g‘ri!':'Javob: ${tasks[index][2]}.')),child:const Text('Tekshirish')),Text(feedback)],const SizedBox(height:20),OutlinedButton.icon(onPressed:next,icon:const Icon(Icons.arrow_forward),label:const Text('Keyingi mashq'))
  ]));
 }
