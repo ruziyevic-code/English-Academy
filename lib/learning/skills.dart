@@ -57,7 +57,17 @@ class _SkillsScreenState extends State<SkillsScreen>{
  ["The course fee includes materials but does not cover accommodation.","To‘lov nimani qoplamaydi?","accommodation","Kurs haqida so‘rov yozing."],
  ["The speaker recommends taking short notes rather than copying every sentence.","Notiq nimani tavsiya qiladi?","short notes","Konspekt olish usulini tushuntiring."],
  ["Although the initial results were promising, the sample was too small to support a general conclusion.","Tadqiqotning asosiy cheklovi nima edi?","small sample","Tadqiqot cheklovlarini muhokama qiling."],
- ["The committee postponed its decision until independent experts had reviewed the evidence.","Qaror qabul qilishdan oldin kimlar dalillarni ko‘rib chiqishi kerak?","independent experts","Qaror qabul qilish jarayonini tasvirlang."]
+ ["The committee postponed its decision until independent experts had reviewed the evidence.","Qaror qabul qilishdan oldin kimlar dalillarni ko‘rib chiqishi kerak?","independent experts","Qaror qabul qilish jarayonini tasvirlang."],
+ ["Anna lives near her school. She walks there every morning with her brother.","Anna maktabga qanday boradi?","on foot","Kundalik yo‘lingizni tasvirlang."],
+ ["The library opens at nine and closes at six. It is closed on Sundays.","Kutubxona qaysi kuni yopiq?","Sunday","Kutubxona ish jadvalini yozing."],
+ ["Sam ordered a green shirt online, but received a white one. He contacted the shop to request an exchange.","Sam nima so‘radi?","an exchange","Do‘konga xat yozing."],
+ ["The community garden provides vegetables for local families. Volunteers also teach children how plants grow.","Ko‘ngillilar bolalarga nimani o‘rgatadi?","how plants grow","Mahalliy bog‘ haqida yozing."],
+ ["Maya missed the bus because her alarm did not ring. Rather than cancel her appointment, she took a taxi.","Maya uchrashuvga qanday transportda bordi?","taxi","Kechikish haqida hikoya yozing."],
+ ["The town introduced bicycle lanes to reduce traffic. After six months, more residents were cycling, although congestion remained a problem.","Qaysi muammo saqlanib qoldi?","congestion","Transport siyosatini muhokama qiling."],
+ ["A small company tested flexible working hours. Employees reported greater satisfaction, but managers noted difficulties arranging meetings.","Rahbarlar qanday qiyinchilikni qayd etdi?","arranging meetings","Moslashuvchan ish jadvalini baholang."],
+ ["Urban trees provide shade and can reduce local temperatures. Their benefits depend partly on species, location and maintenance.","Daraxtlarning foydasi nimaga bog‘liq? Matndan uchta omilni yozing.","species, location and maintenance","Shahar daraxtlarining foydasini tushuntiring."],
+ ["A survey found that students who used practice tests remembered more material. Because participants chose their own study methods, the findings cannot establish causation.","Nima sababiy bog‘lanishni isbotlashga to‘sqinlik qildi?","participants chose their own study methods","Tadqiqot usulini tanqidiy baholang."],
+ ["The author acknowledges the convenience of digital archives but argues that preservation requires more than digitisation. File formats become obsolete, and long-term access depends on active maintenance.","Muallif fikricha uzoq muddatli foydalanish nimaga bog‘liq?","active maintenance","Matnning asosiy fikrini umumlashtiring."]
  ];
  String normalizeAnswer(String value)=>value.toLowerCase().trim().replaceAll(RegExp(r'[.!?,]+$'),'').trim().replaceAll(RegExp(r'\s+'),' ');
  String writingFeedback(String input){
@@ -91,6 +101,7 @@ class _SkillsScreenState extends State<SkillsScreen>{
  if(widget.skill==2) TextButton.icon(onPressed:()=>setState(()=>reveal=!reveal),icon:Icon(reveal?Icons.visibility_off:Icons.visibility),label:Text(reveal?'Matnni yashirish':'Matnni ko‘rsatish')),
  if(widget.skill==2) const Text('Avval matnni ko‘rmasdan tinglang, javob yozing, so‘ng matn bilan solishtiring.'),
  if(widget.skill==3) const Text('Gaplarni ovoz chiqarib takrorlang. Avtomatik talaffuz baholash hali mavjud emas.'),
+ if(widget.skill==4) const Padding(padding:EdgeInsets.symmetric(vertical:12),child:Text('Avval asosiy fikrni aniqlang. Keyin savolga tegishli dalilni matndan toping. Javobni inglizcha yozing.')),
  if(widget.skill!=3)...[const SizedBox(height:20),Text(widget.skill==5?tasks[index][3]:tasks[index][1]),TextField(controller:controller,minLines:3,maxLines:widget.skill==5?12:3,decoration:const InputDecoration(border:OutlineInputBorder(),hintText:'Qisqa javobingiz (inglizcha)')),FilledButton(onPressed:()=>setState(()=>feedback=widget.skill==5?writingFeedback(controller.text):(normalizeAnswer(controller.text)==normalizeAnswer(tasks[index][2])?'To‘g‘ri!':'Javob: ${tasks[index][2]}.')),child:const Text('Tekshirish')),Text(feedback)],const SizedBox(height:20),OutlinedButton.icon(onPressed:next,icon:const Icon(Icons.arrow_forward),label:const Text('Keyingi mashq'))
  ]));
 }
