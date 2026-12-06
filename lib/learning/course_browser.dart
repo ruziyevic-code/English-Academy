@@ -21,8 +21,31 @@ class _CourseBrowserState extends State<CourseBrowser>{
  SizedBox(height:48,child:ListView(scrollDirection:Axis.horizontal,padding:const EdgeInsets.symmetric(horizontal:16),children:['Barchasi','A0','A1','A2','B1','B2','C1'].map((v)=>Padding(padding:const EdgeInsets.only(right:8),child:ChoiceChip(label:Text(v),selected:level==v,onSelected:(_)=>setState(()=>level=v)))).toList())),
  Expanded(child:items.isEmpty?const Center(child:Text('Mavzu topilmadi')):ListView.builder(itemCount:items.length,itemBuilder:(context,i){
  final p=items[i];final l=lessonsByDay[p.day];
- final done=widget.completed.contains(p.day);final colors=Theme.of(context).colorScheme;return Padding(padding:EdgeInsets.only(left:i.isEven?20:56,right:i.isEven?56:20,top:8,bottom:8),child:Card(elevation:0,shape:RoundedRectangleBorder(borderRadius:BorderRadius.circular(22),side:BorderSide(color:done?colors.primary:colors.outlineVariant)),child:ListTile(leading:CircleAvatar(backgroundColor:done?colors.primary:colors.secondaryContainer,foregroundColor:done?colors.onPrimary:colors.onSecondaryContainer,child:Icon(done?Icons.check:l!=null?Icons.play_arrow_rounded:Icons.lock_outline)),title:Text(l?.title??p.topic),subtitle:Text('${p.day}-kun · ${l?.level??p.level} · ${done?"Yakunlangan":l!=null?"Mashq mavjud":"Rejada"}'),trailing:const Icon(Icons.chevron_right),onTap:(){if(l!=null){widget.onLesson(l);}else{showDialog(context:context,builder:(c)=>AlertDialog(title:Text(p.topic),content:const Text('Dars mazmuni hali tayyor emas.'),actions:[TextButton(onPressed:()=>Navigator.pop(c),child:const Text('Yopish'))]));}})));
+ final done=widget.completed.contains(p.day);final current=l!=null&&!done&&introductoryLessons.firstWhere((x)=>!widget.completed.contains(x.day),orElse:()=>introductoryLessons.last).day==p.day;
+ final colors=Theme.of(context).colorScheme;final active=done||current;final base=active?colors.primary:colors.surfaceContainerHighest;
+ return Column(children:[
+ if(i==0||items[i-1].level!=p.level) Padding(padding:const EdgeInsets.all(16),child:Row(children:[Text(p.level,style:Theme.of(context).textTheme.headlineSmall),const Spacer(),Text('${curriculum.where((x)=>x.level==p.level&&widget.completed.contains(x.day)).length}/${curriculum.where((x)=>x.level==p.level).length}')])),
+ Padding(padding:const EdgeInsets.symmetric(horizontal:24,vertical:10),child:Row(mainAxisAlignment:i.isEven?MainAxisAlignment.start:MainAxisAlignment.end,children:[
+ if(i.isOdd)const Expanded(child:Icon(Icons.auto_awesome,color:Colors.amber)),
+ SizedBox(width:150,height:145,child:Material(color:base,borderRadius:BorderRadius.circular(28),elevation:active?6:2,clipBehavior:Clip.antiAlias,child:InkWell(onTap:active&&l!=null?()=>widget.onLesson(l):null,child:Stack(fit:StackFit.expand,children:[if(current)const _Wave(),Padding(padding:const EdgeInsets.all(12),child:Column(mainAxisAlignment:MainAxisAlignment.center,children:[Icon(done?Icons.check_circle:current?Icons.play_circle_fill:Icons.lock_outline,color:active?colors.onPrimary:colors.onSurfaceVariant,size:30),const SizedBox(height:8),Text('${p.day}-kun',style:TextStyle(fontWeight:FontWeight.bold,color:active?colors.onPrimary:colors.onSurfaceVariant)),Text(l?.title??p.topic,maxLines:2,overflow:TextOverflow.ellipsis,textAlign:TextAlign.center,style:TextStyle(color:active?colors.onPrimary:colors.onSurfaceVariant))]))])))),
+ if(i.isEven)const Expanded(child:Icon(Icons.cloud_outlined,color:Colors.lightBlue))
+ ])),
+ if(i+1<items.length) Row(mainAxisAlignment:MainAxisAlignment.center,children:List.generate(9,(_)=>Container(width:10,height:4,margin:const EdgeInsets.all(4),decoration:BoxDecoration(color:colors.outlineVariant,borderRadius:BorderRadius.circular(4)))))
+ ]);
+
  }))
  ]);
  }
+}
+
+class _Wave extends StatefulWidget {const _Wave();@override State<_Wave> createState()=>_WaveState();}
+class _WaveState extends State<_Wave> with SingleTickerProviderStateMixin {
+ late final AnimationController controller=AnimationController(vsync:this,duration:const Duration(seconds:3))..repeat(reverse:true);
+ @override void dispose(){controller.dispose();super.dispose();}
+ @override Widget build(BuildContext context)=>AnimatedBuilder(animation:controller,builder:(context,_)=>CustomPaint(painter:_WavePainter(MediaQuery.disableAnimationsOf(context)?0:controller.value)));
+}
+class _WavePainter extends CustomPainter {
+ final double t;_WavePainter(this.t);
+ @override void paint(Canvas canvas,Size size){final y=size.height*.68;final path=Path()..moveTo(0,y)..quadraticBezierTo(size.width*.25,y-24*t,size.width*.5,y)..quadraticBezierTo(size.width*.75,y+24*t,size.width,y)..lineTo(size.width,size.height)..lineTo(0,size.height)..close();canvas.drawPath(path,Paint()..color=Colors.white.withValues(alpha:.22));}
+ @override bool shouldRepaint(_WavePainter old)=>old.t!=t;
 }
