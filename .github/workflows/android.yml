@@ -6,6 +6,7 @@ on:
 jobs:
   build:
     runs-on: ubuntu-latest
+    timeout-minutes: 45
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-java@v4
@@ -19,7 +20,10 @@ jobs:
       - run: flutter create --platforms=android --project-name=english_academy --org=uz.englishacademy .
       - run: flutter pub get
       - run: flutter test test/lesson_test.dart test/curriculum_test.dart
-      - run: flutter build apk --release
+      - name: Analyze application
+        run: flutter analyze --no-fatal-infos --no-fatal-warnings lib
+      - name: Build release APK
+        run: flutter build apk --release
       - uses: actions/upload-artifact@v4
         with:
           name: English-Academy
