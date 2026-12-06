@@ -27,7 +27,15 @@ class _SkillsScreenState extends State<SkillsScreen>{
  ["Our team finished the project two days before the deadline.","Muddatdan necha kun oldin tugatishdi?","two","Loyiha natijasini tasvirlang."],
  ["The speaker argues that public transport can reduce traffic congestion.","Qaysi transport turi tirbandlikni kamaytirishi mumkin?","public transport","Jamoat transporti haqida fikr bildiring."],
  ["The study found an association, but it did not establish causation.","Tadqiqot nimani isbotlamadi?","causation","Bog‘liqlik va sababiyat farqini tushuntiring."],
- ["Despite rising costs, the company maintained its investment in training.","Kompaniya nimaga sarmoyani saqlab qoldi?","training","Xodimlar ta’limi haqida fikr yozing."]
+ ["Despite rising costs, the company maintained its investment in training.","Kompaniya nimaga sarmoyani saqlab qoldi?","training","Xodimlar ta’limi haqida fikr yozing."],
+ ["The workshop starts at ten, but registration opens thirty minutes earlier.","Ro‘yxatdan o‘tish necha daqiqa oldin boshlanadi?","thirty","Seminar jadvalini yozing."],
+ ["The package was delivered to the wrong address.","Jo‘natma qayerga yetkazildi?","wrong address","Yetkazib berish haqida shikoyat yozing."],
+ ["Students can borrow up to four books at a time.","Bir vaqtda nechta kitob olish mumkin?","four","Kutubxona qoidalarini yozing."],
+ ["The forecast predicts heavy rain in the afternoon.","Qachon kuchli yomg‘ir kutilmoqda?","afternoon","Ob-havo haqida xabar yozing."],
+ ["The survey included residents from three different regions.","So‘rov nechta hududni qamrab oldi?","three","So‘rov natijasini tasvirlang."],
+ ["The lecturer distinguished between short-term memory and long-term memory.","Qisqa muddatli xotira nimadan farqlandi?","long-term memory","Xotira haqida qisqa izoh yozing."],
+ ["The proposal was rejected because the evidence was insufficient.","Nima yetarli emas edi?","evidence","Qarorni asoslang."],
+ ["The researchers recommended further investigation before drawing firm conclusions.","Tadqiqotchilar nimani tavsiya qildi?","further investigation","Ehtiyotkor xulosa yozing."]
  ];
  int index=0;
  String get passage=>tasks[index][0];
