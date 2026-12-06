@@ -36,7 +36,13 @@ class _SkillsScreenState extends State<SkillsScreen>{
  ["The survey included residents from three different regions.","So‘rov nechta hududni qamrab oldi?","three","So‘rov natijasini tasvirlang."],
  ["The lecturer distinguished between short-term memory and long-term memory.","Qisqa muddatli xotira nimadan farqlandi?","long-term memory","Xotira haqida qisqa izoh yozing."],
  ["The proposal was rejected because the evidence was insufficient.","Nima yetarli emas edi?","evidence","Qarorni asoslang."],
- ["The researchers recommended further investigation before drawing firm conclusions.","Tadqiqotchilar nimani tavsiya qildi?","further investigation","Ehtiyotkor xulosa yozing."]
+ ["The researchers recommended further investigation before drawing firm conclusions.","Tadqiqotchilar nimani tavsiya qildi?","further investigation","Ehtiyotkor xulosa yozing."],
+ ["The pharmacy closes at six on Sundays.","Dorixona yakshanba kuni nechada yopiladi?","six","Dorixona ish vaqtini yozing."],
+ ["Nina chose the smaller apartment because it was closer to work.","Nina nima uchun kichikroq uyni tanladi?","closer to work","Ikki uyni taqqoslang."],
+ ["The flight was delayed by two hours due to fog.","Parvoz necha soatga kechikdi?","two","Kechikish haqida xabar yozing."],
+ ["The community garden provides fresh vegetables for local families.","Bog‘ oilalarga nima beradi?","fresh vegetables","Mahalliy loyiha haqida yozing."],
+ ["Although demand increased, production remained stable.","Nima o‘zgarmadi?","production","Iqtisodiy o‘zgarishni tasvirlang."],
+ ["The author questions whether technology alone can solve educational inequality.","Muallif qaysi muammoni tilga oladi?","educational inequality","Texnologiya va ta’lim haqida fikr yozing."]
  ];
  String normalizeAnswer(String value)=>value.toLowerCase().trim().replaceAll(RegExp(r'[.!?,]+$'),'').trim().replaceAll(RegExp(r'\s+'),' ');
  String get passage=>tasks[index][0];
