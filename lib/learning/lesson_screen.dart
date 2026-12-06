@@ -35,8 +35,8 @@ class _LessonScreenState extends State<LessonScreen>{
  Text(finished?'Mashq yakunlandi':'${index+1} / ${questions.length} · ${lesson.level}',style:Theme.of(context).textTheme.labelLarge),
  const SizedBox(height:12),
  if(finished)...[const Icon(Icons.check_circle_outline,size:72),Text('Natija: $score / ${questions.length}',style:Theme.of(context).textTheme.headlineMedium),FilledButton(onPressed:finish,child:const Text('Yakunlash')),OutlinedButton.icon(onPressed:()=>setState((){index=0;selected=null;score=0;finished=false;shuffleOptions();saveDraft();}),icon:const Icon(Icons.refresh),label:const Text('Qayta mashq qilish'))]else...[
- ExpansionTile(title:const Text('Mavzu bo‘yicha yordam'),children:[Padding(padding:const EdgeInsets.all(12),child:Text(lesson.explanation,style:Theme.of(context).textTheme.bodyLarge))]),
- const SizedBox(height:16),if(!reviewing) ResourceTasks(day:lesson.day,level:lesson.level),if(!reviewing) Card(child:ExpansionTile(title:const Text('Mustaqil mashq'),leading:const Icon(Icons.edit_note),children:[Padding(padding:const EdgeInsets.all(16),child:Column(crossAxisAlignment:CrossAxisAlignment.start,children:[const Text('Amaliy maqsad',style:TextStyle(fontWeight:FontWeight.bold)),const SizedBox(height:6),Text('${lesson.title}: qoidani tushuntiring va yangi misolni mustaqil tuzing.'),const Text('Bu mashq o‘z-o‘zini tekshirish uchun, avtomatik baholanmaydi.'),const SizedBox(height:12),TextField(controller:practice,onChanged:savePractice,maxLines:3,decoration:const InputDecoration(labelText:'Mustaqil inglizcha misolingiz',border:OutlineInputBorder())),const SizedBox(height:8),OutlinedButton(onPressed:()=>showDialog<void>(context:context,builder:(ctx)=>AlertDialog(title:const Text('O‘z javobingizni tekshiring'),content:Text(lesson.explanation),actions:[TextButton(onPressed:()=>Navigator.pop(ctx),child:const Text('Yopish'))])),child:const Text('Qoida bilan solishtirish'))]))])),const SizedBox(height:24),Text(exercise.question,style:Theme.of(context).textTheme.headlineSmall),
+ ExpansionTile(initiallyExpanded:!reviewing&&index==0,title:const Text('Mavzu bo‘yicha yordam'),children:[Padding(padding:const EdgeInsets.all(12),child:Text(lesson.explanation,style:Theme.of(context).textTheme.bodyLarge))]),
+ const SizedBox(height:16),if(!reviewing) ResourceTasks(day:lesson.day,level:lesson.level,topic:lesson.title),if(!reviewing) Card(child:ExpansionTile(title:const Text('Mustaqil mashq'),leading:const Icon(Icons.edit_note),children:[Padding(padding:const EdgeInsets.all(16),child:Column(crossAxisAlignment:CrossAxisAlignment.start,children:[const Text('Amaliy maqsad',style:TextStyle(fontWeight:FontWeight.bold)),const SizedBox(height:6),Text('${lesson.title}: qoidani tushuntiring va yangi misolni mustaqil tuzing.'),const Text('Bu mashq o‘z-o‘zini tekshirish uchun, avtomatik baholanmaydi.'),const SizedBox(height:12),TextField(controller:practice,onChanged:savePractice,maxLines:3,decoration:const InputDecoration(labelText:'Mustaqil inglizcha misolingiz',border:OutlineInputBorder())),const SizedBox(height:8),OutlinedButton(onPressed:()=>showDialog<void>(context:context,builder:(ctx)=>AlertDialog(title:const Text('O‘z javobingizni tekshiring'),content:Text(lesson.explanation),actions:[TextButton(onPressed:()=>Navigator.pop(ctx),child:const Text('Yopish'))])),child:const Text('Qoida bilan solishtirish'))]))])),const SizedBox(height:24),Text(exercise.question,style:Theme.of(context).textTheme.headlineSmall),
  const SizedBox(height:16),
  ...orders[index].map((i){
  final chosen=selected==i;final correct=selected!=null&&exercise.check(i);
@@ -47,17 +47,33 @@ class _LessonScreenState extends State<LessonScreen>{
  ]])));}
 }
 
-class ResourceTasks extends StatelessWidget {
- final int day;final String level;
- const ResourceTasks({super.key,required this.day,required this.level});
+class ResourceTasks extends StatefulWidget {
+ final int day;final String level,topic;
+ const ResourceTasks({super.key,required this.day,required this.level,required this.topic});
+ @override State<ResourceTasks> createState()=>_ResourceTasksState();
+}
+class _ResourceTasksState extends State<ResourceTasks>{
+ Set<String> done={};
+ String get keyName=>'resource_tasks_v1_${widget.day}';
+ @override void initState(){super.initState();load();}
+ Future<void> load() async {final p=await SharedPreferences.getInstance();if(mounted)setState(()=>done=(p.getStringList(keyName)??[]).toSet());}
+ Future<void> toggle(String id,bool value) async {setState((){if(value){done.add(id);}else{done.remove(id);}});final p=await SharedPreferences.getInstance();await p.setStringList(keyName,done.toList());}
  @override Widget build(BuildContext context){
- final tasks=day==1?[
- ['Video: Meeting new people','Videoni ko‘ring, 3 ta salomlashish iborasini ovoz chiqarib takrorlang.','https://learnenglish.britishcouncil.org/free-resources/speaking/a1/meeting-new-people'],
- ['Listening: Meeting other students','Audioni tinglang, ismlarni yozing va saytdagi mashqlarni bajaring.','https://learnenglish.britishcouncil.org/free-resources/listening/a1/meeting-other-students']
- ]:day<=3?[
- ['VOA: boshlang‘ich kurs','Welcome yoki Hello, I am Anna darsini ko‘ring. Olmoshlar va am/is/are qatnashgan 5 ta gapni yozing.','https://learningenglish.voanews.com/p/5644.html']
- ]:<List<String>>[];
- if(tasks.isEmpty)return const SizedBox.shrink();
- return Card(child:ExpansionTile(leading:const Icon(Icons.ondemand_video),title:const Text('Video va uyga vazifa'),children:[for(final task in tasks) ListTile(title:Text(task[0]),subtitle:Text(task[1]),trailing:const Icon(Icons.open_in_new),onTap:() async {try{if(await launchUrl(Uri.parse(task[2]),mode:LaunchMode.externalApplication))return;}catch(_){}if(context.mounted)ScaffoldMessenger.of(context).showSnackBar(const SnackBar(content:Text('Havola ochilmadi. Internetni tekshiring.')));})]));
+ final beginner=widget.level=='A0'||widget.level=='A1';
+ final tasks=<List<String>>[
+ if(widget.day==1)...[
+ ['Video: Meeting new people','Videoni ko‘ring va uchta iborani takrorlang.','https://learnenglish.britishcouncil.org/free-resources/speaking/a1/meeting-new-people'],
+ ['Listening: Meeting other students','Audioni tinglang va saytdagi mashqlarni bajaring.','https://learnenglish.britishcouncil.org/free-resources/listening/a1/meeting-other-students']
+ ]else...[
+ [beginner?'VOA: boshlang‘ich video kurs':'British Council: darajaga mos video va audio','Darajangizga mos material tanlang. Bugungi mavzuga oid iboralarni toping va takrorlang.',beginner?'https://learningenglish.voanews.com/p/5644.html':'https://learnenglish.britishcouncil.org/'],
+ ['Grammatika va mashqlar','Bugungi mavzu: ${widget.topic}. Saytdan mos mavzuni izlang va mashq qiling.','https://learnenglish.britishcouncil.org/grammar']
+ ],
+ ['Lug‘at va talaffuz','Bugungi mavzudan 5 ta yangi so‘zni toping, audio talaffuzini eshiting va takrorlang.','https://dictionary.cambridge.org/'],
+ ['Mustaqil uyga vazifa','Mavzu bo‘yicha 5 ta gap yozing, ovoz chiqarib ayting va ertaga yoddan takrorlang.','']
+ ];
+ return Card(child:ExpansionTile(leading:const Icon(Icons.ondemand_video),title:const Text('Video va uyga vazifa'),subtitle:Text('${List.generate(tasks.length,(i)=>i.toString()).where(done.contains).length} / ${tasks.length} bajarildi'),children:[for(int i=0;i<tasks.length;i++)...[
+ CheckboxListTile(value:done.contains('$i'),onChanged:(v)=>toggle('$i',v??false),title:Text(tasks[i][0]),subtitle:Text(tasks[i][1])),
+ if(tasks[i][2].isNotEmpty)TextButton.icon(icon:const Icon(Icons.open_in_new),label:const Text('Manbani ochish'),onPressed:() async {try{if(await launchUrl(Uri.parse(tasks[i][2]),mode:LaunchMode.externalApplication))return;}catch(_){}if(context.mounted)ScaffoldMessenger.of(context).showSnackBar(const SnackBar(content:Text('Havola ochilmadi. Internetni tekshiring.')));})
+ ],const Padding(padding:EdgeInsets.all(12),child:Text('Bajarilganini o‘zingiz belgilang. Tashqi sayt natijalari avtomatik tekshirilmaydi.'))]));
  }
 }
