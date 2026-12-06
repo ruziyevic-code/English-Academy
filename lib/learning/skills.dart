@@ -60,7 +60,14 @@ class _SkillsScreenState extends State<SkillsScreen>{
  if(RegExp(r' {2,}').hasMatch(s))notes.add('Ortiqcha bo‘sh joylarni olib tashlang.');
  if(RegExp(r'\b(I|you|we|they) is\b',caseSensitive:false).hasMatch(s))notes.add('I bilan am, you/we/they bilan are ishlatiladi.');
  if(RegExp(r'\b(he|she|it) are\b',caseSensitive:false).hasMatch(s))notes.add('He/she/it bilan is ishlatiladi.');
- return (notes.isEmpty?'Asosiy qoidalarda xato topilmadi.':notes.join('\n'))+'\nBu cheklangan offline tekshiruv; mazmun va barcha grammatik xatolar baholanmaydi.';
+ if(RegExp(r'\b(he|she|it) (go|work|like|play|have)\b',caseSensitive:false).hasMatch(s))notes.add('Present Simple tasdiq gapida he/she/it bilan fe’l shaklini tekshiring: goes, works, likes, plays, has.');
+ if(RegExp(r'\b(you|we|they) am\b',caseSensitive:false).hasMatch(s))notes.add('You/we/they bilan are ishlatiladi.');
+ if(RegExp(r'\bI are\b',caseSensitive:false).hasMatch(s))notes.add('I bilan am ishlatiladi.');
+ final count=RegExp(r"[A-Za-z]+(?:['-][A-Za-z]+)*").allMatches(s).length;
+ final prompt=tasks[index][3];
+ if(prompt.contains('at least 150 words')&&count<150)notes.add('Task 1: kamida 150 so‘z yozing.');
+ if(prompt.contains('at least 250 words')&&count<250)notes.add('Task 2: kamida 250 so‘z yozing.');
+ return 'So‘zlar soni: $count\n'+(notes.isEmpty?'Asosiy qoidalarda xato topilmadi.':notes.join('\n'))+'\nBu cheklangan offline tekshiruv; mazmun va barcha grammatik xatolar baholanmaydi.';
  }
  String get passage=>tasks[index][0];
  void next(){tts.stop();setState((){index=(index+1)%tasks.length;reveal=false;feedback='';controller.clear();});}
@@ -73,6 +80,6 @@ class _SkillsScreenState extends State<SkillsScreen>{
  if(widget.skill==2||widget.skill==3) Row(children:[const Text('Tezlik'),Expanded(child:Slider(value:speed,min:0.25,max:0.65,divisions:4,onChanged:(v)=>setState(()=>speed=v)))]),
  if(widget.skill==2) TextButton(onPressed:()=>setState(()=>reveal=!reveal),child:const Text('Matnni ko‘rsatish')),
  if(widget.skill==3) const Text('Gaplarni ovoz chiqarib takrorlang. Avtomatik talaffuz baholash hali mavjud emas.'),
- if(widget.skill!=3)...[const SizedBox(height:20),Text(widget.skill==5?tasks[index][3]:tasks[index][1]),TextField(controller:controller,maxLines:3,decoration:const InputDecoration(border:OutlineInputBorder(),hintText:'Qisqa javobingiz (inglizcha)')),FilledButton(onPressed:()=>setState(()=>feedback=widget.skill==5?writingFeedback(controller.text):(normalizeAnswer(controller.text)==normalizeAnswer(tasks[index][2])?'To‘g‘ri!':'Javob: ${tasks[index][2]}.')),child:const Text('Tekshirish')),Text(feedback)],const SizedBox(height:20),OutlinedButton.icon(onPressed:next,icon:const Icon(Icons.arrow_forward),label:const Text('Keyingi mashq'))
+ if(widget.skill!=3)...[const SizedBox(height:20),Text(widget.skill==5?tasks[index][3]:tasks[index][1]),TextField(controller:controller,minLines:3,maxLines:widget.skill==5?12:3,decoration:const InputDecoration(border:OutlineInputBorder(),hintText:'Qisqa javobingiz (inglizcha)')),FilledButton(onPressed:()=>setState(()=>feedback=widget.skill==5?writingFeedback(controller.text):(normalizeAnswer(controller.text)==normalizeAnswer(tasks[index][2])?'To‘g‘ri!':'Javob: ${tasks[index][2]}.')),child:const Text('Tekshirish')),Text(feedback)],const SizedBox(height:20),OutlinedButton.icon(onPressed:next,icon:const Icon(Icons.arrow_forward),label:const Text('Keyingi mashq'))
  ]));
 }
