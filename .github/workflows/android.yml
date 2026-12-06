@@ -18,6 +18,23 @@ jobs:
           channel: stable
           cache: true
       - run: flutter create --platforms=android --project-name=english_academy --org=uz.englishacademy .
+      - name: Configure Academy launcher icon
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+          import re
+          p=Path('android/app/src/main/AndroidManifest.xml')
+          p.write_text(re.sub(r'android:label="[^"]+"','android:label="English Academy"',p.read_text()))
+          d=Path('android/app/src/main/res/drawable')
+          d.mkdir(parents=True,exist_ok=True)
+          (d/'academy_icon.xml').write_text('''<vector xmlns:android="http://schemas.android.com/apk/res/android" android:width="108dp" android:height="108dp" android:viewportWidth="108" android:viewportHeight="108">
+          <path android:fillColor="#07543E" android:pathData="M0,0H108V108H0Z"/>
+          <path android:fillColor="#087C56" android:pathData="M0,108 Q50,75 108,70 V108Z"/>
+          <path android:fillColor="#A6F5D1" android:pathData="M29,40 L54,27 L79,40 L54,53Z M39,48 L54,56 L69,48 V56 L54,64 L39,56Z M76,42 H79 V56 H76Z"/>
+          <path android:fillColor="#FFFFFF" android:pathData="M28,62 Q44,60 52,72 V87 Q41,78 28,80Z M56,72 Q64,60 80,62 V80 Q67,78 56,87Z"/>
+          </vector>''')
+          p.write_text(p.read_text().replace('@mipmap/ic_launcher','@drawable/academy_icon'))
+          PY
       - run: flutter pub get
       - run: flutter test test/lesson_test.dart test/curriculum_test.dart
       - name: Analyze application
