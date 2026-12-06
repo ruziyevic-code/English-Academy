@@ -37,7 +37,7 @@ class _SkillsScreenState extends State<SkillsScreen>{
  ["The proposal was rejected because the evidence was insufficient.","Nima yetarli emas edi?","evidence","Qarorni asoslang."],
  ["The researchers recommended further investigation before drawing firm conclusions.","Tadqiqotchilar nimani tavsiya qildi?","further investigation","Ehtiyotkor xulosa yozing."]
  ];
- String normalizeAnswer(String value)=>value.toLowerCase().trim().replaceAll(RegExp(r'[.!?,]+
+ String normalizeAnswer(String value)=>value.toLowerCase().trim().replaceAll(RegExp(r'[.!?,]+$'),'').trim().replaceAll(RegExp(r'\s+'),' ');
  String get passage=>tasks[index][0];
  void next(){tts.stop();setState((){index=(index+1)%tasks.length;reveal=false;feedback='';controller.clear();});}
  @override void dispose(){controller.dispose();tts.stop();super.dispose();}
