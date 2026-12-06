@@ -47,7 +47,17 @@ class _SkillsScreenState extends State<SkillsScreen>{
  ["The number of visitors rose from 200 to 350 between January and March, then remained unchanged in April.","Aprelda tashrifchilar soni qancha edi?","350","Academic Writing Task 1: Summarise these figures and identify the main trend. Write at least 150 words."],
  ["Some researchers argue that remote work reduces commuting time, but its effect on productivity varies across occupations.","Qaysi natija kasblarga qarab farqlanadi?","productivity","Writing Task 2: Some people prefer working from home. Discuss advantages and disadvantages and give your opinion. Write at least 250 words."],
  ["The study found an association between regular reading and vocabulary growth. However, it did not establish a causal relationship.","Tadqiqot qanday bog‘liqlikni isbotlamadi?","causal relationship","Speaking Part 3: How might schools encourage independent reading? Give reasons and examples."],
- ["The museum offers free admission on weekdays, except during special exhibitions.","Qachon bepul kirish qoidasiga istisno mavjud?","special exhibitions","Speaking Part 2: Describe a place you enjoyed visiting. Explain where it was, what you did and why you remember it."]
+ ["The museum offers free admission on weekdays, except during special exhibitions.","Qachon bepul kirish qoidasiga istisno mavjud?","special exhibitions","Speaking Part 2: Describe a place you enjoyed visiting. Explain where it was, what you did and why you remember it."],
+ ["My sister works in a hospital. She starts at eight.","U qayerda ishlaydi?","hospital","Oila a’zongizning ishini tasvirlang."],
+ ["I'd like two tickets for the evening show, please.","Nechta chipta so‘raldi?","two","Chipta sotib olish dialogini yozing."],
+ ["The blue jacket costs twenty pounds, but the black one costs thirty.","Ko‘k kurtka qancha turadi?","twenty","Narxlarni taqqoslang."],
+ ["Please leave your bags at reception before entering the gallery.","Sumkalarni qayerda qoldirish kerak?","reception","Muzey qoidalarini yozing."],
+ ["Our appointment has been moved to Thursday at half past two.","Uchrashuv qaysi kunga ko‘chirildi?","Thursday","Uchrashuv haqida xabar yozing."],
+ ["Passengers travelling to Oxford should use platform six instead of platform two.","Oxford uchun qaysi platforma kerak?","six","Bekat e’lonini yozing."],
+ ["The course fee includes materials but does not cover accommodation.","To‘lov nimani qoplamaydi?","accommodation","Kurs haqida so‘rov yozing."],
+ ["The speaker recommends taking short notes rather than copying every sentence.","Notiq nimani tavsiya qiladi?","short notes","Konspekt olish usulini tushuntiring."],
+ ["Although the initial results were promising, the sample was too small to support a general conclusion.","Tadqiqotning asosiy cheklovi nima edi?","small sample","Tadqiqot cheklovlarini muhokama qiling."],
+ ["The committee postponed its decision until independent experts had reviewed the evidence.","Qaror qabul qilishdan oldin kimlar dalillarni ko‘rib chiqishi kerak?","independent experts","Qaror qabul qilish jarayonini tasvirlang."]
  ];
  String normalizeAnswer(String value)=>value.toLowerCase().trim().replaceAll(RegExp(r'[.!?,]+$'),'').trim().replaceAll(RegExp(r'\s+'),' ');
  String writingFeedback(String input){
@@ -78,7 +88,8 @@ class _SkillsScreenState extends State<SkillsScreen>{
  if(widget.skill==2||widget.skill==3) FilledButton.icon(onPressed:play,icon:const Icon(Icons.volume_up),label:const Text('Tinglash')),
  if(widget.skill!=2||reveal) Text(passage,style:Theme.of(context).textTheme.headlineSmall),
  if(widget.skill==2||widget.skill==3) Row(children:[const Text('Tezlik'),Expanded(child:Slider(value:speed,min:0.25,max:0.65,divisions:4,onChanged:(v)=>setState(()=>speed=v)))]),
- if(widget.skill==2) TextButton(onPressed:()=>setState(()=>reveal=!reveal),child:const Text('Matnni ko‘rsatish')),
+ if(widget.skill==2) TextButton.icon(onPressed:()=>setState(()=>reveal=!reveal),icon:Icon(reveal?Icons.visibility_off:Icons.visibility),label:Text(reveal?'Matnni yashirish':'Matnni ko‘rsatish')),
+ if(widget.skill==2) const Text('Avval matnni ko‘rmasdan tinglang, javob yozing, so‘ng matn bilan solishtiring.'),
  if(widget.skill==3) const Text('Gaplarni ovoz chiqarib takrorlang. Avtomatik talaffuz baholash hali mavjud emas.'),
  if(widget.skill!=3)...[const SizedBox(height:20),Text(widget.skill==5?tasks[index][3]:tasks[index][1]),TextField(controller:controller,minLines:3,maxLines:widget.skill==5?12:3,decoration:const InputDecoration(border:OutlineInputBorder(),hintText:'Qisqa javobingiz (inglizcha)')),FilledButton(onPressed:()=>setState(()=>feedback=widget.skill==5?writingFeedback(controller.text):(normalizeAnswer(controller.text)==normalizeAnswer(tasks[index][2])?'To‘g‘ri!':'Javob: ${tasks[index][2]}.')),child:const Text('Tekshirish')),Text(feedback)],const SizedBox(height:20),OutlinedButton.icon(onPressed:next,icon:const Icon(Icons.arrow_forward),label:const Text('Keyingi mashq'))
  ]));
