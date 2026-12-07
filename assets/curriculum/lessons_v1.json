@@ -7466,6 +7466,370 @@
           "explanation": "Rasmiy va norasmiy tilni auditoriyaga moslang. Akademik da’volarda may, suggests va appears kabi ehtiyotkor shakllar foydali."
         }
       ]
+    },
+    {
+      "day": 293,
+      "level": "B2",
+      "title": "Third conditional — kengaytirilgan amaliyot",
+      "explanation": "Should have + V3 o‘tmishdagi bajarilishi kerak bo‘lgan ishni, third conditional esa faraziy sabab va natijani bildiradi.\nMustaqil vazifa: Write a fictional project retrospective with three alternative outcomes.\nTekshiruv: mazmun, grammatik aniqlik va dalillarni qayta tekshiring.",
+      "exercises": [
+        {
+          "question": "If we had tested it, we might have ___ the fault.",
+          "options": [
+            "found",
+            "find",
+            "finding"
+          ],
+          "correctIndex": 0,
+          "explanation": "Should have + V3 o‘tmishdagi bajarilishi kerak bo‘lgan ishni, third conditional esa faraziy sabab va natijani bildiradi."
+        },
+        {
+          "question": "We should have ___ the instructions.",
+          "options": [
+            "read",
+            "reading",
+            "reads"
+          ],
+          "correctIndex": 0,
+          "explanation": "Should have + V3 o‘tmishdagi bajarilishi kerak bo‘lgan ishni, third conditional esa faraziy sabab va natijani bildiradi."
+        }
+      ]
+    },
+    {
+      "day": 294,
+      "level": "B2",
+      "title": "Mixed conditionals — kengaytirilgan amaliyot",
+      "explanation": "Unless inkor shartni ifodalaydi, ammo mixed conditionalda vaqt munosabatini alohida tekshiring. If I had kept the notes, I could use them now.\nMustaqil vazifa: Explain how two fictional past choices affect the present.\nTekshiruv: mazmun, grammatik aniqlik va dalillarni qayta tekshiring.",
+      "exercises": [
+        {
+          "question": "If she had saved the notes, she could ___ them now.",
+          "options": [
+            "use",
+            "used",
+            "using"
+          ],
+          "correctIndex": 0,
+          "explanation": "Unless inkor shartni ifodalaydi, ammo mixed conditionalda vaqt munosabatini alohida tekshiring. If I had kept the notes, I could use them now."
+        },
+        {
+          "question": "If he were more patient, he might have ___ the task yesterday.",
+          "options": [
+            "finished",
+            "finish",
+            "finishing"
+          ],
+          "correctIndex": 0,
+          "explanation": "Unless inkor shartni ifodalaydi, ammo mixed conditionalda vaqt munosabatini alohida tekshiring. If I had kept the notes, I could use them now."
+        }
+      ]
+    },
+    {
+      "day": 295,
+      "level": "B2",
+      "title": "Modal deduction — kengaytirilgan amaliyot",
+      "explanation": "Dalilga mos ehtimol darajasini tanlang. Could have bir nechta mumkin bo‘lgan izohdan birini ifodalaydi.\nMustaqil vazifa: Give three evidence-based explanations for a delayed delivery.\nTekshiruv: mazmun, grammatik aniqlik va dalillarni qayta tekshiring.",
+      "exercises": [
+        {
+          "question": "The parcel could have ___ at the wrong address.",
+          "options": [
+            "arrived",
+            "arrive",
+            "arriving"
+          ],
+          "correctIndex": 0,
+          "explanation": "Dalilga mos ehtimol darajasini tanlang. Could have bir nechta mumkin bo‘lgan izohdan birini ifodalaydi."
+        },
+        {
+          "question": "Which avoids unjustified certainty?",
+          "options": [
+            "It may have been delayed.",
+            "It definitely vanished.",
+            "There is only one explanation."
+          ],
+          "correctIndex": 0,
+          "explanation": "Dalilga mos ehtimol darajasini tanlang. Could have bir nechta mumkin bo‘lgan izohdan birini ifodalaydi."
+        }
+      ]
+    },
+    {
+      "day": 296,
+      "level": "B2",
+      "title": "Future perfect — kengaytirilgan amaliyot",
+      "explanation": "Future perfect natijani, future perfect continuous davomiylikni ta’kidlaydi. Holat fe’llari bilan odatda simple shakl ishlatiladi.\nMustaqil vazifa: Write a fictional annual report predicting completed milestones.\nTekshiruv: mazmun, grammatik aniqlik va dalillarni qayta tekshiring.",
+      "exercises": [
+        {
+          "question": "By next year, I will have ___ her for a decade.",
+          "options": [
+            "known",
+            "knowing",
+            "know"
+          ],
+          "correctIndex": 0,
+          "explanation": "Future perfect natijani, future perfect continuous davomiylikni ta’kidlaydi. Holat fe’llari bilan odatda simple shakl ishlatiladi."
+        },
+        {
+          "question": "By December, they will have been ___ for six months.",
+          "options": [
+            "researching",
+            "researched",
+            "research"
+          ],
+          "correctIndex": 0,
+          "explanation": "Future perfect natijani, future perfect continuous davomiylikni ta’kidlaydi. Holat fe’llari bilan odatda simple shakl ishlatiladi."
+        }
+      ]
+    },
+    {
+      "day": 297,
+      "level": "B2",
+      "title": "Participle clauses — kengaytirilgan amaliyot",
+      "explanation": "Having been + V3 oldin bajarilgan majhul harakatni bildiradi. Having been revised, the document was approved.\nMustaqil vazifa: Rewrite four sentences using active and passive participle clauses.\nTekshiruv: mazmun, grammatik aniqlik va dalillarni qayta tekshiring.",
+      "exercises": [
+        {
+          "question": "___ revised, the document was approved.",
+          "options": [
+            "Having been",
+            "Having",
+            "Have been"
+          ],
+          "correctIndex": 0,
+          "explanation": "Having been + V3 oldin bajarilgan majhul harakatni bildiradi. Having been revised, the document was approved."
+        },
+        {
+          "question": "Which has matching subjects?",
+          "options": [
+            "Reading the report, she noticed an error.",
+            "Reading the report, the clock stopped.",
+            "Reading the report, the room was cold."
+          ],
+          "correctIndex": 0,
+          "explanation": "Having been + V3 oldin bajarilgan majhul harakatni bildiradi. Having been revised, the document was approved."
+        }
+      ]
+    },
+    {
+      "day": 298,
+      "level": "B2",
+      "title": "Causatives — kengaytirilgan amaliyot",
+      "explanation": "Make + person + V1 majburlash, let + person + V1 ruxsat berish, get + person + to-infinitive ko‘ndirishni bildiradi.\nMustaqil vazifa: Write a fictional workplace dialogue using three causative structures.\nTekshiruv: mazmun, grammatik aniqlik va dalillarni qayta tekshiring.",
+      "exercises": [
+        {
+          "question": "They let us ___ early.",
+          "options": [
+            "leave",
+            "to leave",
+            "left"
+          ],
+          "correctIndex": 0,
+          "explanation": "Make + person + V1 majburlash, let + person + V1 ruxsat berish, get + person + to-infinitive ko‘ndirishni bildiradi."
+        },
+        {
+          "question": "She got him ___ the form.",
+          "options": [
+            "to complete",
+            "complete",
+            "completed"
+          ],
+          "correctIndex": 0,
+          "explanation": "Make + person + V1 majburlash, let + person + V1 ruxsat berish, get + person + to-infinitive ko‘ndirishni bildiradi."
+        }
+      ]
+    },
+    {
+      "day": 299,
+      "level": "B2",
+      "title": "Discourse markers — kengaytirilgan amaliyot",
+      "explanation": "Despite + noun yoki gerund, although + clause. Whereas ikki holatni taqqoslaydi. Bog‘lovchilar grammatik shakliga e’tibor bering.\nMustaqil vazifa: Write a balanced comparison of two learning methods.\nTekshiruv: mazmun, grammatik aniqlik va dalillarni qayta tekshiring.",
+      "exercises": [
+        {
+          "question": "Despite ___ tired, she finished.",
+          "options": [
+            "being",
+            "be",
+            "was"
+          ],
+          "correctIndex": 0,
+          "explanation": "Despite + noun yoki gerund, although + clause. Whereas ikki holatni taqqoslaydi. Bog‘lovchilar grammatik shakliga e’tibor bering."
+        },
+        {
+          "question": "Although it ___ difficult, they continued.",
+          "options": [
+            "was",
+            "being",
+            "be"
+          ],
+          "correctIndex": 0,
+          "explanation": "Despite + noun yoki gerund, although + clause. Whereas ikki holatni taqqoslaydi. Bog‘lovchilar grammatik shakliga e’tibor bering."
+        }
+      ]
+    },
+    {
+      "day": 300,
+      "level": "B2",
+      "title": "Argumentation — kengaytirilgan amaliyot",
+      "explanation": "Kuchli argument muqobil izohlarni ko‘rib chiqadi va dalil chegarasini tan oladi.\nMustaqil vazifa: Write a 150-word argument on free public learning resources, including a counterargument.\nTekshiruv: mazmun, grammatik aniqlik va dalillarni qayta tekshiring.",
+      "exercises": [
+        {
+          "question": "Which shows a limitation?",
+          "options": [
+            "The sample may not represent all learners.",
+            "The result applies to everyone.",
+            "No further evidence is needed."
+          ],
+          "correctIndex": 0,
+          "explanation": "Kuchli argument muqobil izohlarni ko‘rib chiqadi va dalil chegarasini tan oladi."
+        },
+        {
+          "question": "Which is a relevant counterargument?",
+          "options": [
+            "Internet access may be unequal.",
+            "The report has a blue cover.",
+            "The author has a short name."
+          ],
+          "correctIndex": 0,
+          "explanation": "Kuchli argument muqobil izohlarni ko‘rib chiqadi va dalil chegarasini tan oladi."
+        }
+      ]
+    },
+    {
+      "day": 301,
+      "level": "B2",
+      "title": "Academic reading — kengaytirilgan amaliyot",
+      "explanation": "Matn: A fictional library extended its opening hours. Visits increased by 20 percent, but a nearby library also closed temporarily. Bu natija uchun muqobil izoh mavjud.\nMustaqil vazifa: Summarise the findings and distinguish observation from causation.\nTekshiruv: mazmun, grammatik aniqlik va dalillarni qayta tekshiring.",
+      "exercises": [
+        {
+          "question": "How much did visits increase?",
+          "options": [
+            "20 percent",
+            "2 percent",
+            "50 percent"
+          ],
+          "correctIndex": 0,
+          "explanation": "Matn: A fictional library extended its opening hours. Visits increased by 20 percent, but a nearby library also closed temporarily. Bu natija uchun muqobil izoh mavjud."
+        },
+        {
+          "question": "What alternative explanation is mentioned?",
+          "options": [
+            "A nearby library closed temporarily.",
+            "Books became free.",
+            "The library moved."
+          ],
+          "correctIndex": 0,
+          "explanation": "Matn: A fictional library extended its opening hours. Visits increased by 20 percent, but a nearby library also closed temporarily. Bu natija uchun muqobil izoh mavjud."
+        }
+      ]
+    },
+    {
+      "day": 302,
+      "level": "B2",
+      "title": "Inference — kengaytirilgan amaliyot",
+      "explanation": "Matn: The researchers acknowledged that their findings were preliminary and called for replication. Preliminary dastlabki, replication tadqiqotni qayta o‘tkazish degani.\nMustaqil vazifa: Explain why the researchers avoid a definitive conclusion.\nTekshiruv: mazmun, grammatik aniqlik va dalillarni qayta tekshiring.",
+      "exercises": [
+        {
+          "question": "How certain are the findings?",
+          "options": [
+            "They are preliminary.",
+            "They are final proof.",
+            "They were never reported."
+          ],
+          "correctIndex": 0,
+          "explanation": "Matn: The researchers acknowledged that their findings were preliminary and called for replication. Preliminary dastlabki, replication tadqiqotni qayta o‘tkazish degani."
+        },
+        {
+          "question": "What do researchers recommend?",
+          "options": [
+            "Repeating the study",
+            "Ignoring the evidence",
+            "Changing the topic"
+          ],
+          "correctIndex": 0,
+          "explanation": "Matn: The researchers acknowledged that their findings were preliminary and called for replication. Preliminary dastlabki, replication tadqiqotni qayta o‘tkazish degani."
+        }
+      ]
+    },
+    {
+      "day": 303,
+      "level": "B2",
+      "title": "Debate — kengaytirilgan amaliyot",
+      "explanation": "Yakuniy nutqda asosiy dalillarni sintez qiling, qarshi fikrni tan oling va shartli xulosa bering.\nMustaqil vazifa: Prepare a two-minute balanced debate on free digital textbooks.\nTekshiruv: mazmun, grammatik aniqlik va dalillarni qayta tekshiring.",
+      "exercises": [
+        {
+          "question": "Which is a balanced conclusion?",
+          "options": [
+            "Digital books offer benefits, provided access is equitable.",
+            "Digital books solve every problem.",
+            "Printed books are always useless."
+          ],
+          "correctIndex": 0,
+          "explanation": "Yakuniy nutqda asosiy dalillarni sintez qiling, qarshi fikrni tan oling va shartli xulosa bering."
+        },
+        {
+          "question": "Which phrase acknowledges a limitation?",
+          "options": [
+            "A key limitation is that...",
+            "Everyone must agree...",
+            "There is no other view..."
+          ],
+          "correctIndex": 0,
+          "explanation": "Yakuniy nutqda asosiy dalillarni sintez qiling, qarshi fikrni tan oling va shartli xulosa bering."
+        }
+      ]
+    },
+    {
+      "day": 304,
+      "level": "B2",
+      "title": "Essay structure — kengaytirilgan amaliyot",
+      "explanation": "Esse savolining barcha qismlariga javob bering. Thesis, dalil, izoh va xulosa bir-biriga mos bo‘lsin. Tahrirda takror va noaniq gaplarni kamaytiring.\nMustaqil vazifa: Write a 220-word essay discussing advantages and disadvantages of remote learning.\nTekshiruv: mazmun, grammatik aniqlik va dalillarni qayta tekshiring.",
+      "exercises": [
+        {
+          "question": "Which best answers a discuss-both-views question?",
+          "options": [
+            "Explain both views and give a reasoned position.",
+            "Describe only an unrelated topic.",
+            "Repeat the question without analysis."
+          ],
+          "correctIndex": 0,
+          "explanation": "Esse savolining barcha qismlariga javob bering. Thesis, dalil, izoh va xulosa bir-biriga mos bo‘lsin. Tahrirda takror va noaniq gaplarni kamaytiring."
+        },
+        {
+          "question": "Which revision improves clarity?",
+          "options": [
+            "Replace vague claims with specific explanations.",
+            "Add difficult words randomly.",
+            "Remove all examples."
+          ],
+          "correctIndex": 0,
+          "explanation": "Esse savolining barcha qismlariga javob bering. Thesis, dalil, izoh va xulosa bir-biriga mos bo‘lsin. Tahrirda takror va noaniq gaplarni kamaytiring."
+        }
+      ]
+    },
+    {
+      "day": 305,
+      "level": "B2",
+      "title": "Register — kengaytirilgan amaliyot",
+      "explanation": "Auditoriyaga mos aniqlik va ohangni tanlang. Akademik yozuvda contractions odatda kamaytiriladi, lekin oddiy aniq fe’llar afzal.\nMustaqil vazifa: Write the same request as a friendly message and a formal email; explain the differences.\nTekshiruv: mazmun, grammatik aniqlik va dalillarni qayta tekshiring.",
+      "exercises": [
+        {
+          "question": "Choose a formal but clear sentence.",
+          "options": [
+            "Please provide the revised schedule.",
+            "Yo, send that stuff.",
+            "The operationalisation of scheduling is necessitated."
+          ],
+          "correctIndex": 0,
+          "explanation": "Auditoriyaga mos aniqlik va ohangni tanlang. Akademik yozuvda contractions odatda kamaytiriladi, lekin oddiy aniq fe’llar afzal."
+        },
+        {
+          "question": "Which is suitable in a friendly message?",
+          "options": [
+            "Could you send me the notes?",
+            "Dear Sir or Madam, pursuant to the above...",
+            "The aforementioned documentation is hereby requested."
+          ],
+          "correctIndex": 0,
+          "explanation": "Auditoriyaga mos aniqlik va ohangni tanlang. Akademik yozuvda contractions odatda kamaytiriladi, lekin oddiy aniq fe’llar afzal."
+        }
+      ]
     }
   ]
 }
