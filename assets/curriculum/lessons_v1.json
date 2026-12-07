@@ -7830,6 +7830,426 @@
           "explanation": "Auditoriyaga mos aniqlik va ohangni tanlang. Akademik yozuvda contractions odatda kamaytiriladi, lekin oddiy aniq fe’llar afzal."
         }
       ]
+    },
+    {
+      "day": 306,
+      "level": "C1",
+      "title": "Advanced collocations — asoslar",
+      "explanation": "Akademik birikmalar: draw a conclusion, pose a challenge, yield results, address an issue. Birikmalarni kontekst bilan o‘rganing.\nMustaqil vazifa: Write a research summary using all four expressions.\nTekshiruv: mazmun, aniqlik va til xatolarini qayta ko‘rib chiqing.",
+      "exercises": [
+        {
+          "question": "The study yielded promising ___.",
+          "options": [
+            "results",
+            "resulting",
+            "resulted"
+          ],
+          "correctIndex": 0,
+          "explanation": "Akademik birikmalar: draw a conclusion, pose a challenge, yield results, address an issue. Birikmalarni kontekst bilan o‘rganing."
+        },
+        {
+          "question": "We must ___ the issue.",
+          "options": [
+            "address",
+            "speak",
+            "tell"
+          ],
+          "correctIndex": 0,
+          "explanation": "Akademik birikmalar: draw a conclusion, pose a challenge, yield results, address an issue. Birikmalarni kontekst bilan o‘rganing."
+        }
+      ]
+    },
+    {
+      "day": 307,
+      "level": "C1",
+      "title": "Hedging — asoslar",
+      "explanation": "May, appears to, suggests that va is likely to da’voning aniqlik darajasini ifodalaydi. Dalildan kuchliroq xulosa chiqarmang.\nMustaqil vazifa: Rewrite five absolute claims as cautious academic statements.\nTekshiruv: mazmun, aniqlik va til xatolarini qayta ko‘rib chiqing.",
+      "exercises": [
+        {
+          "question": "The findings ___ a possible association.",
+          "options": [
+            "suggest",
+            "guarantee",
+            "prove universally"
+          ],
+          "correctIndex": 0,
+          "explanation": "May, appears to, suggests that va is likely to da’voning aniqlik darajasini ifodalaydi. Dalildan kuchliroq xulosa chiqarmang."
+        },
+        {
+          "question": "Which expresses uncertainty?",
+          "options": [
+            "It appears to be effective.",
+            "It is certainly perfect.",
+            "It always works."
+          ],
+          "correctIndex": 0,
+          "explanation": "May, appears to, suggests that va is likely to da’voning aniqlik darajasini ifodalaydi. Dalildan kuchliroq xulosa chiqarmang."
+        }
+      ]
+    },
+    {
+      "day": 308,
+      "level": "C1",
+      "title": "Nominalisation — asoslar",
+      "explanation": "Fe’l yoki sifatni otga aylantirish: analyse → analysis; improve → improvement. Bu matnni ixchamlashtirishi mumkin, ammo ortiqcha ishlatish aniqlikni pasaytiradi.\nMustaqil vazifa: Rewrite three sentences using nominalisation and compare clarity.\nTekshiruv: mazmun, aniqlik va til xatolarini qayta ko‘rib chiqing.",
+      "exercises": [
+        {
+          "question": "The ___ of the data took two days.",
+          "options": [
+            "analysis",
+            "analyse",
+            "analysing it"
+          ],
+          "correctIndex": 0,
+          "explanation": "Fe’l yoki sifatni otga aylantirish: analyse → analysis; improve → improvement. Bu matnni ixchamlashtirishi mumkin, ammo ortiqcha ishlatish aniqlikni pasaytiradi."
+        },
+        {
+          "question": "Choose the noun derived from improve.",
+          "options": [
+            "Improvement",
+            "Improvingly",
+            "Improved"
+          ],
+          "correctIndex": 0,
+          "explanation": "Fe’l yoki sifatni otga aylantirish: analyse → analysis; improve → improvement. Bu matnni ixchamlashtirishi mumkin, ammo ortiqcha ishlatish aniqlikni pasaytiradi."
+        }
+      ]
+    },
+    {
+      "day": 309,
+      "level": "C1",
+      "title": "Inversion — asoslar",
+      "explanation": "Negative adverbial gap boshida kelganda yordamchi fe’l egadan oldinga chiqadi: Rarely do we see such results. Not only did she finish, but she also revised it.\nMustaqil vazifa: Rewrite three sentences using rarely, never and not only.\nTekshiruv: mazmun, aniqlik va til xatolarini qayta ko‘rib chiqing.",
+      "exercises": [
+        {
+          "question": "Rarely ___ we encounter such evidence.",
+          "options": [
+            "do",
+            "are",
+            "have been"
+          ],
+          "correctIndex": 0,
+          "explanation": "Negative adverbial gap boshida kelganda yordamchi fe’l egadan oldinga chiqadi: Rarely do we see such results. Not only did she finish, but she also revised it."
+        },
+        {
+          "question": "Never ___ I seen such a result.",
+          "options": [
+            "have",
+            "do",
+            "am"
+          ],
+          "correctIndex": 0,
+          "explanation": "Negative adverbial gap boshida kelganda yordamchi fe’l egadan oldinga chiqadi: Rarely do we see such results. Not only did she finish, but she also revised it."
+        }
+      ]
+    },
+    {
+      "day": 310,
+      "level": "C1",
+      "title": "Cleft sentences — asoslar",
+      "explanation": "It-cleft: It was the timing that mattered. What-cleft: What matters is accuracy. Bu shakllar ma’lum bo‘lakni ta’kidlaydi.\nMustaqil vazifa: Rewrite three sentences to emphasise different information.\nTekshiruv: mazmun, aniqlik va til xatolarini qayta ko‘rib chiqing.",
+      "exercises": [
+        {
+          "question": "It was the cost ___ concerned us.",
+          "options": [
+            "that",
+            "what",
+            "where"
+          ],
+          "correctIndex": 0,
+          "explanation": "It-cleft: It was the timing that mattered. What-cleft: What matters is accuracy. Bu shakllar ma’lum bo‘lakni ta’kidlaydi."
+        },
+        {
+          "question": "What we need ___ more evidence.",
+          "options": [
+            "is",
+            "are being",
+            "be"
+          ],
+          "correctIndex": 0,
+          "explanation": "It-cleft: It was the timing that mattered. What-cleft: What matters is accuracy. Bu shakllar ma’lum bo‘lakni ta’kidlaydi."
+        }
+      ]
+    },
+    {
+      "day": 311,
+      "level": "C1",
+      "title": "Academic synthesis — asoslar",
+      "explanation": "Sintez bir nechta manbadagi umumiy va qarama-qarshi fikrlarni birlashtiradi. Manba A: quiet rooms help concentration. Manba B: group discussion helps idea generation. Bu mashq uchun yaratilgan fikrlar.\nMustaqil vazifa: Write a synthesis paragraph comparing the two fictional sources.\nTekshiruv: mazmun, aniqlik va til xatolarini qayta ko‘rib chiqing.",
+      "exercises": [
+        {
+          "question": "Which synthesises both claims?",
+          "options": [
+            "Different study settings may support different tasks.",
+            "Only quiet rooms matter.",
+            "Both sources reject learning."
+          ],
+          "correctIndex": 0,
+          "explanation": "Sintez bir nechta manbadagi umumiy va qarama-qarshi fikrlarni birlashtiradi. Manba A: quiet rooms help concentration. Manba B: group discussion helps idea generation. Bu mashq uchun yaratilgan fikrlar."
+        },
+        {
+          "question": "Synthesis should preserve ___.",
+          "options": [
+            "the meaning of each source",
+            "only the longest sentence",
+            "unrelated opinions"
+          ],
+          "correctIndex": 0,
+          "explanation": "Sintez bir nechta manbadagi umumiy va qarama-qarshi fikrlarni birlashtiradi. Manba A: quiet rooms help concentration. Manba B: group discussion helps idea generation. Bu mashq uchun yaratilgan fikrlar."
+        }
+      ]
+    },
+    {
+      "day": 312,
+      "level": "C1",
+      "title": "Critical reading — asoslar",
+      "explanation": "Muallif maqsadi, dalil sifati, taxminlar va cheklovlarni tekshiring. Matn: A fictional survey of ten volunteers found high satisfaction. The author claims everyone would benefit.\nMustaqil vazifa: Identify the unsupported generalisation and suggest better evidence.\nTekshiruv: mazmun, aniqlik va til xatolarini qayta ko‘rib chiqing.",
+      "exercises": [
+        {
+          "question": "What is the main limitation?",
+          "options": [
+            "A small volunteer sample",
+            "The survey has a title",
+            "The author writes in English"
+          ],
+          "correctIndex": 0,
+          "explanation": "Muallif maqsadi, dalil sifati, taxminlar va cheklovlarni tekshiring. Matn: A fictional survey of ten volunteers found high satisfaction. The author claims everyone would benefit."
+        },
+        {
+          "question": "Which conclusion is justified?",
+          "options": [
+            "The volunteers reported high satisfaction.",
+            "Everyone will benefit.",
+            "The programme guarantees success."
+          ],
+          "correctIndex": 0,
+          "explanation": "Muallif maqsadi, dalil sifati, taxminlar va cheklovlarni tekshiring. Matn: A fictional survey of ten volunteers found high satisfaction. The author claims everyone would benefit."
+        }
+      ]
+    },
+    {
+      "day": 313,
+      "level": "C1",
+      "title": "Lecture notes — asoslar",
+      "explanation": "Ma’ruza yozuvlarida asosiy fikr, dalil, misol va signal so‘zlarini ajrating. Matn: Urban trees provide shade and may reduce local temperatures. However, maintenance requires funding.\nMustaqil vazifa: Read the passage aloud, then reconstruct it from brief notes.\nTekshiruv: mazmun, aniqlik va til xatolarini qayta ko‘rib chiqing.",
+      "exercises": [
+        {
+          "question": "What benefit is mentioned?",
+          "options": [
+            "Shade",
+            "Free transport",
+            "Lower tuition"
+          ],
+          "correctIndex": 0,
+          "explanation": "Ma’ruza yozuvlarida asosiy fikr, dalil, misol va signal so‘zlarini ajrating. Matn: Urban trees provide shade and may reduce local temperatures. However, maintenance requires funding."
+        },
+        {
+          "question": "What limitation is mentioned?",
+          "options": [
+            "Maintenance costs",
+            "Lack of sunlight",
+            "Traffic noise"
+          ],
+          "correctIndex": 0,
+          "explanation": "Ma’ruza yozuvlarida asosiy fikr, dalil, misol va signal so‘zlarini ajrating. Matn: Urban trees provide shade and may reduce local temperatures. However, maintenance requires funding."
+        }
+      ]
+    },
+    {
+      "day": 314,
+      "level": "C1",
+      "title": "Extended speaking — asoslar",
+      "explanation": "Uzoq javobda fikr, sabab, misol va yakun bo‘lsin. Bog‘lovchilarni tabiiy ishlating, yodlangan javobga tayanmang.\nMustaqil vazifa: Speak for two minutes about a useful skill you would like to learn; record and review clarity.\nTekshiruv: mazmun, aniqlik va til xatolarini qayta ko‘rib chiqing.",
+      "exercises": [
+        {
+          "question": "Which develops an answer?",
+          "options": [
+            "A relevant reason and example",
+            "Repeating the question",
+            "Unrelated memorised phrases"
+          ],
+          "correctIndex": 0,
+          "explanation": "Uzoq javobda fikr, sabab, misol va yakun bo‘lsin. Bog‘lovchilarni tabiiy ishlating, yodlangan javobga tayanmang."
+        },
+        {
+          "question": "Which helps self-review?",
+          "options": [
+            "Listening for clarity and coherence",
+            "Counting difficult words only",
+            "Ignoring unclear sentences"
+          ],
+          "correctIndex": 0,
+          "explanation": "Uzoq javobda fikr, sabab, misol va yakun bo‘lsin. Bog‘lovchilarni tabiiy ishlating, yodlangan javobga tayanmang."
+        }
+      ]
+    },
+    {
+      "day": 315,
+      "level": "C1",
+      "title": "IELTS listening — asoslar",
+      "explanation": "IELTS Listening mashqlarida savol ko‘rsatmasi, so‘z chegarasi, imlo va chalg‘ituvchi tuzatishlarga e’tibor bering. Mashq matni: The workshop was planned for Tuesday, but it will now take place on Thursday at nine.\nMustaqil vazifa: Use text-to-speech or a reader to hear the passage without looking; note the final day and time.\nTekshiruv: mazmun, aniqlik va til xatolarini qayta ko‘rib chiqing.",
+      "exercises": [
+        {
+          "question": "When is the workshop now?",
+          "options": [
+            "Thursday",
+            "Tuesday",
+            "Friday"
+          ],
+          "correctIndex": 0,
+          "explanation": "IELTS Listening mashqlarida savol ko‘rsatmasi, so‘z chegarasi, imlo va chalg‘ituvchi tuzatishlarga e’tibor bering. Mashq matni: The workshop was planned for Tuesday, but it will now take place on Thursday at nine."
+        },
+        {
+          "question": "What time does it begin?",
+          "options": [
+            "Nine",
+            "Ten",
+            "Eight"
+          ],
+          "correctIndex": 0,
+          "explanation": "IELTS Listening mashqlarida savol ko‘rsatmasi, so‘z chegarasi, imlo va chalg‘ituvchi tuzatishlarga e’tibor bering. Mashq matni: The workshop was planned for Tuesday, but it will now take place on Thursday at nine."
+        }
+      ]
+    },
+    {
+      "day": 316,
+      "level": "C1",
+      "title": "IELTS reading — asoslar",
+      "explanation": "True — matn tasdiqlaydi; False — matn zid; Not Given — ma’lumot yetarli emas. Matn: The library opens at eight on weekdays. It closes at six. Weekend hours are not specified.\nMustaqil vazifa: Explain the evidence for each answer.\nTekshiruv: mazmun, aniqlik va til xatolarini qayta ko‘rib chiqing.",
+      "exercises": [
+        {
+          "question": "The library opens at eight on weekdays.",
+          "options": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "correctIndex": 0,
+          "explanation": "True — matn tasdiqlaydi; False — matn zid; Not Given — ma’lumot yetarli emas. Matn: The library opens at eight on weekdays. It closes at six. Weekend hours are not specified."
+        },
+        {
+          "question": "The library opens at nine on Sundays.",
+          "options": [
+            "Not Given",
+            "True",
+            "False"
+          ],
+          "correctIndex": 0,
+          "explanation": "True — matn tasdiqlaydi; False — matn zid; Not Given — ma’lumot yetarli emas. Matn: The library opens at eight on weekdays. It closes at six. Weekend hours are not specified."
+        }
+      ]
+    },
+    {
+      "day": 317,
+      "level": "C1",
+      "title": "IELTS writing task 1 — asoslar",
+      "explanation": "Academic Task 1 uchun kamida 150 so‘z: kirish, overview va muhim taqqoslashlar. Mashq ma’lumotlari: bus users 2010: 40%, 2020: 55%; car users 2010: 50%, 2020: 35%. Qolgan toifa 10%.\nMustaqil vazifa: Write a 150-word report using only the fictional data.\nTekshiruv: mazmun, aniqlik va til xatolarini qayta ko‘rib chiqing.",
+      "exercises": [
+        {
+          "question": "Which overview is accurate?",
+          "options": [
+            "Bus use rose while car use fell.",
+            "Both rose.",
+            "Both remained unchanged."
+          ],
+          "correctIndex": 0,
+          "explanation": "Academic Task 1 uchun kamida 150 so‘z: kirish, overview va muhim taqqoslashlar. Mashq ma’lumotlari: bus users 2010: 40%, 2020: 55%; car users 2010: 50%, 2020: 35%. Qolgan toifa 10%."
+        },
+        {
+          "question": "How much did bus use rise?",
+          "options": [
+            "15 percentage points",
+            "55 percentage points",
+            "5 percentage points"
+          ],
+          "correctIndex": 0,
+          "explanation": "Academic Task 1 uchun kamida 150 so‘z: kirish, overview va muhim taqqoslashlar. Mashq ma’lumotlari: bus users 2010: 40%, 2020: 55%; car users 2010: 50%, 2020: 35%. Qolgan toifa 10%."
+        }
+      ]
+    },
+    {
+      "day": 318,
+      "level": "C1",
+      "title": "IELTS writing task 2 — asoslar",
+      "explanation": "Task 2 uchun kamida 250 so‘z. Savolning barcha qismlariga javob, aniq pozitsiya, rivojlantirilgan dalillar va mantiqiy bog‘lanish kerak.\nMustaqil vazifa: Write a 250-word essay: Should public libraries offer free digital learning resources?\nTekshiruv: mazmun, aniqlik va til xatolarini qayta ko‘rib chiqing.",
+      "exercises": [
+        {
+          "question": "Which thesis is relevant?",
+          "options": [
+            "Free resources can improve access, though funding matters.",
+            "Libraries have doors.",
+            "English has many words."
+          ],
+          "correctIndex": 0,
+          "explanation": "Task 2 uchun kamida 250 so‘z. Savolning barcha qismlariga javob, aniq pozitsiya, rivojlantirilgan dalillar va mantiqiy bog‘lanish kerak."
+        },
+        {
+          "question": "Which develops an argument?",
+          "options": [
+            "A clear explanation and relevant example",
+            "Repeated claims alone",
+            "Unrelated statistics"
+          ],
+          "correctIndex": 0,
+          "explanation": "Task 2 uchun kamida 250 so‘z. Savolning barcha qismlariga javob, aniq pozitsiya, rivojlantirilgan dalillar va mantiqiy bog‘lanish kerak."
+        }
+      ]
+    },
+    {
+      "day": 319,
+      "level": "C1",
+      "title": "IELTS speaking — asoslar",
+      "explanation": "Speaking mashqida fluency and coherence, lexical resource, grammatical range and accuracy, pronunciation muhim. Tabiiy va mavzuga mos javob bering.\nMustaqil vazifa: Practise: describe a useful book; explain why it mattered; discuss how reading habits change.\nTekshiruv: mazmun, aniqlik va til xatolarini qayta ko‘rib chiqing.",
+      "exercises": [
+        {
+          "question": "Which supports coherence?",
+          "options": [
+            "Organising ideas logically",
+            "Memorising unrelated idioms",
+            "Speaking as fast as possible"
+          ],
+          "correctIndex": 0,
+          "explanation": "Speaking mashqida fluency and coherence, lexical resource, grammatical range and accuracy, pronunciation muhim. Tabiiy va mavzuga mos javob bering."
+        },
+        {
+          "question": "Which pronunciation goal is appropriate?",
+          "options": [
+            "Being intelligible",
+            "Imitating one accent perfectly",
+            "Avoiding all pauses"
+          ],
+          "correctIndex": 0,
+          "explanation": "Speaking mashqida fluency and coherence, lexical resource, grammatical range and accuracy, pronunciation muhim. Tabiiy va mavzuga mos javob bering."
+        }
+      ]
+    },
+    {
+      "day": 320,
+      "level": "C1",
+      "title": "Mock review — asoslar",
+      "explanation": "Sinovdan keyin xatolarni ko‘nikma bo‘yicha ajrating: savolni tushunish, grammatika, lug‘at, vaqt va dalil. O‘z-o‘zini baholash rasmiy IELTS band score emas.\nMustaqil vazifa: Review previous four IELTS tasks, identify three errors and repeat the weakest task.\nTekshiruv: mazmun, aniqlik va til xatolarini qayta ko‘rib chiqing.",
+      "exercises": [
+        {
+          "question": "What should follow an error analysis?",
+          "options": [
+            "Targeted practice and reassessment",
+            "Ignoring mistakes",
+            "Inventing a score"
+          ],
+          "correctIndex": 0,
+          "explanation": "Sinovdan keyin xatolarni ko‘nikma bo‘yicha ajrating: savolni tushunish, grammatika, lug‘at, vaqt va dalil. O‘z-o‘zini baholash rasmiy IELTS band score emas."
+        },
+        {
+          "question": "Can two quiz questions establish an official IELTS band?",
+          "options": [
+            "No",
+            "Yes, always",
+            "Only if both are correct"
+          ],
+          "correctIndex": 0,
+          "explanation": "Sinovdan keyin xatolarni ko‘nikma bo‘yicha ajrating: savolni tushunish, grammatika, lug‘at, vaqt va dalil. O‘z-o‘zini baholash rasmiy IELTS band score emas."
+        }
+      ]
     }
   ]
 }
