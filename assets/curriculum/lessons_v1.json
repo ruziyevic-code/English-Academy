@@ -8670,6 +8670,426 @@
           "explanation": "Mashq natijasini ko‘nikma va xato turi bo‘yicha qayd eting. Rasmiy bandni ikki savoldan aniqlab bo‘lmaydi."
         }
       ]
+    },
+    {
+      "day": 336,
+      "level": "C1",
+      "title": "Advanced collocations — mustaqil amaliyot",
+      "explanation": "Allocate resources, establish a precedent, challenge an assumption — akademik birikmalar. Fe’l va otni birgalikda o‘rganing.\nMustaqil vazifa: Write a paragraph proposing a library improvement using these expressions.\nTekshiruv: mazmun, dalil va grammatik aniqlikni qayta tekshiring.",
+      "exercises": [
+        {
+          "question": "The council allocated ___.",
+          "options": [
+            "resources",
+            "resourceful",
+            "resourcing"
+          ],
+          "correctIndex": 0,
+          "explanation": "Allocate resources, establish a precedent, challenge an assumption — akademik birikmalar. Fe’l va otni birgalikda o‘rganing."
+        },
+        {
+          "question": "The findings challenge an ___.",
+          "options": [
+            "assumption",
+            "assume",
+            "assuming"
+          ],
+          "correctIndex": 0,
+          "explanation": "Allocate resources, establish a precedent, challenge an assumption — akademik birikmalar. Fe’l va otni birgalikda o‘rganing."
+        }
+      ]
+    },
+    {
+      "day": 337,
+      "level": "C1",
+      "title": "Hedging — mustaqil amaliyot",
+      "explanation": "Cannot rule out va warrants further investigation ehtiyotkor xulosa bildiradi. Noaniqlikni yashirmang.\nMustaqil vazifa: Rewrite three claims about a fictional study with appropriate uncertainty.\nTekshiruv: mazmun, dalil va grammatik aniqlikni qayta tekshiring.",
+      "exercises": [
+        {
+          "question": "The result warrants further ___.",
+          "options": [
+            "investigation",
+            "investigate",
+            "investigated"
+          ],
+          "correctIndex": 0,
+          "explanation": "Cannot rule out va warrants further investigation ehtiyotkor xulosa bildiradi. Noaniqlikni yashirmang."
+        },
+        {
+          "question": "Which avoids overstating evidence?",
+          "options": [
+            "An alternative explanation cannot be ruled out.",
+            "No other explanation exists.",
+            "The result proves everything."
+          ],
+          "correctIndex": 0,
+          "explanation": "Cannot rule out va warrants further investigation ehtiyotkor xulosa bildiradi. Noaniqlikni yashirmang."
+        }
+      ]
+    },
+    {
+      "day": 338,
+      "level": "C1",
+      "title": "Nominalisation — mustaqil amaliyot",
+      "explanation": "The policy changed → the change in policy. Otli shakl gaplarni bog‘laydi, lekin bajaruvchi muhim bo‘lsa uni saqlang.\nMustaqil vazifa: Rewrite a paragraph about a policy change in two styles.\nTekshiruv: mazmun, dalil va grammatik aniqlikni qayta tekshiring.",
+      "exercises": [
+        {
+          "question": "The ___ of the programme was delayed.",
+          "options": [
+            "launch",
+            "launching it",
+            "launched"
+          ],
+          "correctIndex": 0,
+          "explanation": "The policy changed → the change in policy. Otli shakl gaplarni bog‘laydi, lekin bajaruvchi muhim bo‘lsa uni saqlang."
+        },
+        {
+          "question": "Which preserves the actor?",
+          "options": [
+            "The council's approval of the plan",
+            "Approval happened somehow",
+            "The plan stuff"
+          ],
+          "correctIndex": 0,
+          "explanation": "The policy changed → the change in policy. Otli shakl gaplarni bog‘laydi, lekin bajaruvchi muhim bo‘lsa uni saqlang."
+        }
+      ]
+    },
+    {
+      "day": 339,
+      "level": "C1",
+      "title": "Inversion — mustaqil amaliyot",
+      "explanation": "Under no circumstances va seldom gap boshida yordamchi fe’l inversiyasini talab qiladi.\nMustaqil vazifa: Write three formal notices using negative inversion.\nTekshiruv: mazmun, dalil va grammatik aniqlikni qayta tekshiring.",
+      "exercises": [
+        {
+          "question": "Under no circumstances ___ visitors enter this room.",
+          "options": [
+            "may",
+            "they may",
+            "they"
+          ],
+          "correctIndex": 0,
+          "explanation": "Under no circumstances va seldom gap boshida yordamchi fe’l inversiyasini talab qiladi."
+        },
+        {
+          "question": "Seldom ___ we encounter this issue.",
+          "options": [
+            "do",
+            "we do",
+            "are"
+          ],
+          "correctIndex": 0,
+          "explanation": "Under no circumstances va seldom gap boshida yordamchi fe’l inversiyasini talab qiladi."
+        }
+      ]
+    },
+    {
+      "day": 340,
+      "level": "C1",
+      "title": "Cleft sentences — mustaqil amaliyot",
+      "explanation": "All I need is time. It is the evidence that matters. Cleft shakli yangi yoki qarama-qarshi ma’lumotni ta’kidlaydi.\nMustaqil vazifa: Rewrite four sentences emphasising different elements.\nTekshiruv: mazmun, dalil va grammatik aniqlikni qayta tekshiring.",
+      "exercises": [
+        {
+          "question": "All we need ___ a clear plan.",
+          "options": [
+            "is",
+            "be",
+            "are being"
+          ],
+          "correctIndex": 0,
+          "explanation": "All I need is time. It is the evidence that matters. Cleft shakli yangi yoki qarama-qarshi ma’lumotni ta’kidlaydi."
+        },
+        {
+          "question": "It was the evidence ___ changed my mind.",
+          "options": [
+            "that",
+            "what",
+            "where"
+          ],
+          "correctIndex": 0,
+          "explanation": "All I need is time. It is the evidence that matters. Cleft shakli yangi yoki qarama-qarshi ma’lumotni ta’kidlaydi."
+        }
+      ]
+    },
+    {
+      "day": 341,
+      "level": "C1",
+      "title": "Academic synthesis — mustaqil amaliyot",
+      "explanation": "Mashq manbasi A: digital notes are searchable. B: handwritten notes require selecting information. Har ikkala fikrni vazifaga bog‘lab sintez qiling.\nMustaqil vazifa: Write 120 words comparing the two fictional sources and their limitations.\nTekshiruv: mazmun, dalil va grammatik aniqlikni qayta tekshiring.",
+      "exercises": [
+        {
+          "question": "Which integrates both?",
+          "options": [
+            "The methods offer different advantages depending on the task.",
+            "Only digital notes are useful.",
+            "Both methods are identical."
+          ],
+          "correctIndex": 0,
+          "explanation": "Mashq manbasi A: digital notes are searchable. B: handwritten notes require selecting information. Har ikkala fikrni vazifaga bog‘lab sintez qiling."
+        },
+        {
+          "question": "Which is inappropriate?",
+          "options": [
+            "Inventing evidence absent from both sources",
+            "Comparing claims",
+            "Identifying limitations"
+          ],
+          "correctIndex": 0,
+          "explanation": "Mashq manbasi A: digital notes are searchable. B: handwritten notes require selecting information. Har ikkala fikrni vazifaga bog‘lab sintez qiling."
+        }
+      ]
+    },
+    {
+      "day": 342,
+      "level": "C1",
+      "title": "Critical reading — mustaqil amaliyot",
+      "explanation": "Matn: A fictional training provider reported that eight of ten respondents found its course useful. Only ten of fifty participants responded. Javob bermaganlarning fikri noma’lum.\nMustaqil vazifa: Evaluate the response bias and suggest a better survey.\nTekshiruv: mazmun, dalil va grammatik aniqlikni qayta tekshiring.",
+      "exercises": [
+        {
+          "question": "How many participants responded?",
+          "options": [
+            "Ten",
+            "Fifty",
+            "Eight"
+          ],
+          "correctIndex": 0,
+          "explanation": "Matn: A fictional training provider reported that eight of ten respondents found its course useful. Only ten of fifty participants responded. Javob bermaganlarning fikri noma’lum."
+        },
+        {
+          "question": "Which is justified?",
+          "options": [
+            "Eight respondents found the course useful.",
+            "All participants benefited.",
+            "Forty participants disliked it."
+          ],
+          "correctIndex": 0,
+          "explanation": "Matn: A fictional training provider reported that eight of ten respondents found its course useful. Only ten of fifty participants responded. Javob bermaganlarning fikri noma’lum."
+        }
+      ]
+    },
+    {
+      "day": 343,
+      "level": "C1",
+      "title": "Lecture notes — mustaqil amaliyot",
+      "explanation": "Mashq matni: Wetlands can retain water and support wildlife. Their effectiveness depends on local conditions, and restoration requires long-term management.\nMustaqil vazifa: Ask a reader to read the passage, take notes and reconstruct the argument.\nTekshiruv: mazmun, dalil va grammatik aniqlikni qayta tekshiring.",
+      "exercises": [
+        {
+          "question": "What can wetlands retain?",
+          "options": [
+            "Water",
+            "Books",
+            "Electricity"
+          ],
+          "correctIndex": 0,
+          "explanation": "Mashq matni: Wetlands can retain water and support wildlife. Their effectiveness depends on local conditions, and restoration requires long-term management."
+        },
+        {
+          "question": "What does restoration require?",
+          "options": [
+            "Long-term management",
+            "No maintenance",
+            "Identical conditions everywhere"
+          ],
+          "correctIndex": 0,
+          "explanation": "Mashq matni: Wetlands can retain water and support wildlife. Their effectiveness depends on local conditions, and restoration requires long-term management."
+        }
+      ]
+    },
+    {
+      "day": 344,
+      "level": "C1",
+      "title": "Extended speaking — mustaqil amaliyot",
+      "explanation": "Murakkab savolga pozitsiya, sabab, misol va cheklov bilan javob bering. O‘z fikringizni tabiiy ravishda aniqlashtiring.\nMustaqil vazifa: Speak for two minutes on how technology changes education; review your recording.\nTekshiruv: mazmun, dalil va grammatik aniqlikni qayta tekshiring.",
+      "exercises": [
+        {
+          "question": "Which develops a nuanced answer?",
+          "options": [
+            "It depends partly on access and teaching quality.",
+            "Technology is always perfect.",
+            "I have nothing else to say."
+          ],
+          "correctIndex": 0,
+          "explanation": "Murakkab savolga pozitsiya, sabab, misol va cheklov bilan javob bering. O‘z fikringizni tabiiy ravishda aniqlashtiring."
+        },
+        {
+          "question": "Which is useful for repair?",
+          "options": [
+            "What I mean is...",
+            "Never mind everything.",
+            "I refuse to explain."
+          ],
+          "correctIndex": 0,
+          "explanation": "Murakkab savolga pozitsiya, sabab, misol va cheklov bilan javob bering. O‘z fikringizni tabiiy ravishda aniqlashtiring."
+        }
+      ]
+    },
+    {
+      "day": 345,
+      "level": "C1",
+      "title": "IELTS listening — mustaqil amaliyot",
+      "explanation": "Mashq matni: The tour leaves at half past nine. Bring a notebook, but maps are provided. The return is expected at four, depending on traffic.\nMustaqil vazifa: Listen through a reader without seeing the text; note departure, required item and expected return.\nTekshiruv: mazmun, dalil va grammatik aniqlikni qayta tekshiring.",
+      "exercises": [
+        {
+          "question": "When does the tour leave?",
+          "options": [
+            "9:30",
+            "9:00",
+            "10:30"
+          ],
+          "correctIndex": 0,
+          "explanation": "Mashq matni: The tour leaves at half past nine. Bring a notebook, but maps are provided. The return is expected at four, depending on traffic."
+        },
+        {
+          "question": "What should participants bring?",
+          "options": [
+            "A notebook",
+            "A map",
+            "A ticket printer"
+          ],
+          "correctIndex": 0,
+          "explanation": "Mashq matni: The tour leaves at half past nine. Bring a notebook, but maps are provided. The return is expected at four, depending on traffic."
+        }
+      ]
+    },
+    {
+      "day": 346,
+      "level": "C1",
+      "title": "IELTS reading — mustaqil amaliyot",
+      "explanation": "Matn: The fictional museum introduced free entry in April. Visitor numbers increased in May. The report did not examine whether free entry caused the increase. True/False/Not Given ni dalil bilan ajrating.\nMustaqil vazifa: Explain the textual evidence for each answer.\nTekshiruv: mazmun, dalil va grammatik aniqlikni qayta tekshiring.",
+      "exercises": [
+        {
+          "question": "Free entry began in April.",
+          "options": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "correctIndex": 0,
+          "explanation": "Matn: The fictional museum introduced free entry in April. Visitor numbers increased in May. The report did not examine whether free entry caused the increase. True/False/Not Given ni dalil bilan ajrating."
+        },
+        {
+          "question": "Visitor numbers decreased in May.",
+          "options": [
+            "False",
+            "True",
+            "Not Given"
+          ],
+          "correctIndex": 0,
+          "explanation": "Matn: The fictional museum introduced free entry in April. Visitor numbers increased in May. The report did not examine whether free entry caused the increase. True/False/Not Given ni dalil bilan ajrating."
+        }
+      ]
+    },
+    {
+      "day": 347,
+      "level": "C1",
+      "title": "IELTS writing task 1 — mustaqil amaliyot",
+      "explanation": "Mashq jadvali: 2010/2020 kutubxona tashriflari (ming): North 40/60, South 70/65, East 30/50. Overview asosiy tendensiyalarni, tafsilotlar muhim raqamlarni beradi.\nMustaqil vazifa: Write at least 150 words describing the data in about 20 minutes.\nTekshiruv: mazmun, dalil va grammatik aniqlikni qayta tekshiring.",
+      "exercises": [
+        {
+          "question": "Which region declined?",
+          "options": [
+            "South",
+            "North",
+            "East"
+          ],
+          "correctIndex": 0,
+          "explanation": "Mashq jadvali: 2010/2020 kutubxona tashriflari (ming): North 40/60, South 70/65, East 30/50. Overview asosiy tendensiyalarni, tafsilotlar muhim raqamlarni beradi."
+        },
+        {
+          "question": "Which regions increased equally?",
+          "options": [
+            "North and East",
+            "South and East",
+            "North and South"
+          ],
+          "correctIndex": 0,
+          "explanation": "Mashq jadvali: 2010/2020 kutubxona tashriflari (ming): North 40/60, South 70/65, East 30/50. Overview asosiy tendensiyalarni, tafsilotlar muhim raqamlarni beradi."
+        }
+      ]
+    },
+    {
+      "day": 348,
+      "level": "C1",
+      "title": "IELTS writing task 2 — mustaqil amaliyot",
+      "explanation": "To what extent do you agree savolida pozitsiya darajasini aniq belgilang. Dalillarni tushuntiring, qarshi fikrni zarur bo‘lsa tan oling.\nMustaqil vazifa: Write at least 250 words in about 40 minutes: Schools should teach practical skills alongside academic subjects. To what extent do you agree?\nTekshiruv: mazmun, dalil va grammatik aniqlikni qayta tekshiring.",
+      "exercises": [
+        {
+          "question": "Which directly addresses the prompt?",
+          "options": [
+            "I largely agree because both types of learning serve different needs.",
+            "Schools are buildings.",
+            "There are many countries."
+          ],
+          "correctIndex": 0,
+          "explanation": "To what extent do you agree savolida pozitsiya darajasini aniq belgilang. Dalillarni tushuntiring, qarshi fikrni zarur bo‘lsa tan oling."
+        },
+        {
+          "question": "Which improves task response?",
+          "options": [
+            "Developing reasons relevant to the question",
+            "Adding memorised unrelated paragraphs",
+            "Avoiding a position"
+          ],
+          "correctIndex": 0,
+          "explanation": "To what extent do you agree savolida pozitsiya darajasini aniq belgilang. Dalillarni tushuntiring, qarshi fikrni zarur bo‘lsa tan oling."
+        }
+      ]
+    },
+    {
+      "day": 349,
+      "level": "C1",
+      "title": "IELTS speaking — mustaqil amaliyot",
+      "explanation": "Part 3 da umumiy tendensiyalar, sabablar va oqibatlar haqida fikr yuriting. Shaxsiy misolni umumiy savolga bog‘lang.\nMustaqil vazifa: Describe a skill you learned, then discuss how education may change in the future.\nTekshiruv: mazmun, dalil va grammatik aniqlikni qayta tekshiring.",
+      "exercises": [
+        {
+          "question": "Which answers a why question?",
+          "options": [
+            "One reason is that access to resources varies.",
+            "Yes, yesterday.",
+            "I like blue."
+          ],
+          "correctIndex": 0,
+          "explanation": "Part 3 da umumiy tendensiyalar, sabablar va oqibatlar haqida fikr yuriting. Shaxsiy misolni umumiy savolga bog‘lang."
+        },
+        {
+          "question": "Which expresses a qualified prediction?",
+          "options": [
+            "It may become more flexible.",
+            "It will definitely solve every problem.",
+            "Nothing can ever change."
+          ],
+          "correctIndex": 0,
+          "explanation": "Part 3 da umumiy tendensiyalar, sabablar va oqibatlar haqida fikr yuriting. Shaxsiy misolni umumiy savolga bog‘lang."
+        }
+      ]
+    },
+    {
+      "day": 350,
+      "level": "C1",
+      "title": "Mock review — mustaqil amaliyot",
+      "explanation": "Mashq natijasini aniq mezonlar bilan tahlil qiling. Reading va Listening javoblarini kalit bilan, Writing va Speakingni sifat mezonlari bilan tekshiring. O‘z bahosi rasmiy band emas.\nMustaqil vazifa: Repeat one task from each IELTS skill and record three specific improvements.\nTekshiruv: mazmun, dalil va grammatik aniqlikni qayta tekshiring.",
+      "exercises": [
+        {
+          "question": "Which is a useful error log entry?",
+          "options": [
+            "I confused the initial time with the corrected time.",
+            "I am definitely band 9.",
+            "Everything was bad."
+          ],
+          "correctIndex": 0,
+          "explanation": "Mashq natijasini aniq mezonlar bilan tahlil qiling. Reading va Listening javoblarini kalit bilan, Writing va Speakingni sifat mezonlari bilan tekshiring. O‘z bahosi rasmiy band emas."
+        },
+        {
+          "question": "What should guide the next practice?",
+          "options": [
+            "Observed errors and feedback",
+            "An invented score",
+            "Random unrelated tasks"
+          ],
+          "correctIndex": 0,
+          "explanation": "Mashq natijasini aniq mezonlar bilan tahlil qiling. Reading va Listening javoblarini kalit bilan, Writing va Speakingni sifat mezonlari bilan tekshiring. O‘z bahosi rasmiy band emas."
+        }
+      ]
     }
   ]
 }
