@@ -31,7 +31,7 @@ class _CourseBrowserState extends State<CourseBrowser>{
  SizedBox(width:150,height:145,child:Material(color:base,borderRadius:BorderRadius.circular(28),elevation:active?6:2,clipBehavior:Clip.antiAlias,child:InkWell(onTap:active&&l!=null?()=>widget.onLesson(l):null,child:Stack(fit:StackFit.expand,children:[if(current)const _Wave(),Padding(padding:const EdgeInsets.all(12),child:Column(mainAxisAlignment:MainAxisAlignment.center,children:[Icon(done?Icons.check_circle:current?Icons.play_circle_fill:Icons.lock_outline,color:active?colors.onPrimary:colors.onSurfaceVariant,size:30),const SizedBox(height:8),Text('${p.day}-kun',style:TextStyle(fontWeight:FontWeight.bold,color:active?colors.onPrimary:colors.onSurfaceVariant)),if(done)const Text('100%',style:TextStyle(color:Colors.white,fontSize:11)),Text(l?.title??p.topic,maxLines:2,overflow:TextOverflow.ellipsis,textAlign:TextAlign.center,style:TextStyle(color:active?colors.onPrimary:colors.onSurfaceVariant))]))])))),
  if(i.isEven)Expanded(child:Center(child:Text(done?'Yakunlandi':current?'Navbatdagi dars':l==null?'Material tayyorlanmoqda':'Qulflangan',textAlign:TextAlign.center,style:Theme.of(context).textTheme.bodySmall)))
  ])),
- if(i+1<items.length) Row(mainAxisAlignment:MainAxisAlignment.center,children:List.generate(9,(_)=>Container(width:10,height:4,margin:const EdgeInsets.all(4),decoration:BoxDecoration(color:colors.outlineVariant,borderRadius:BorderRadius.circular(4)))))
+ if(i+1<items.length&&items[i+1].level==p.level) Padding(padding:const EdgeInsets.symmetric(horizontal:24),child:SizedBox(height:48,width:double.infinity,child:CustomPaint(painter:_RoadConnector(reverse:i.isOdd,color:done?colors.primary:colors.outlineVariant))))
  ]);
 
  }))
@@ -49,4 +49,24 @@ class _WavePainter extends CustomPainter {
  final double t;_WavePainter(this.t);
  @override void paint(Canvas canvas,Size size){final y=size.height*.68;final path=Path()..moveTo(0,y)..quadraticBezierTo(size.width*.25,y-24*t,size.width*.5,y)..quadraticBezierTo(size.width*.75,y+24*t,size.width,y)..lineTo(size.width,size.height)..lineTo(0,size.height)..close();canvas.drawPath(path,Paint()..color=Colors.white.withValues(alpha:.22));}
  @override bool shouldRepaint(_WavePainter old)=>old.t!=t;
+}
+
+class _RoadConnector extends CustomPainter {
+ final bool reverse;
+ final Color color;
+ const _RoadConnector({required this.reverse,required this.color});
+ @override void paint(Canvas canvas,Size size){
+ final left=75.0.clamp(0.0,size.width/2).toDouble();
+ final right=size.width-left;
+ final start=reverse?right:left;
+ final end=reverse?left:right;
+ final path=Path()..moveTo(start,0)..cubicTo(start,size.height*.85,end,size.height*.15,end,size.height);
+ final paint=Paint()..color=color..strokeWidth=3..strokeCap=StrokeCap.round..style=PaintingStyle.stroke;
+ for(final metric in path.computeMetrics()){
+ for(double offset=0;offset<metric.length;offset+=12){
+ canvas.drawPath(metric.extractPath(offset,(offset+4).clamp(0.0,metric.length).toDouble()),paint);
+ }
+ }
+ }
+ @override bool shouldRepaint(_RoadConnector oldDelegate)=>oldDelegate.reverse!=reverse||oldDelegate.color!=color;
 }
