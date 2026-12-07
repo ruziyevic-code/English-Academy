@@ -6374,6 +6374,370 @@
           "explanation": "Register — vaziyatga mos til uslubi. Formal: request assistance; informal: ask for help. Akademik matnda aniqlik muhim, murakkab so‘z ishlatishning o‘zi sifat emas."
         }
       ]
+    },
+    {
+      "day": 254,
+      "level": "B2",
+      "title": "Third conditional — yo‘naltirilgan mashq",
+      "explanation": "If I had checked the address, I would not have got lost. Inkor natijada would not have + V3 ishlatiladi. Could have imkoniyatni bildiradi.\nMustaqil mashq: Rewrite: I forgot my ticket, so I missed the concert.\nTekshiruv: javobingizni dalil, mazmun va grammatik aniqlik bo‘yicha baholang.",
+      "exercises": [
+        {
+          "question": "If I had booked earlier, I could have ___ less.",
+          "options": [
+            "paid",
+            "pay",
+            "paying"
+          ],
+          "correctIndex": 0,
+          "explanation": "If I had checked the address, I would not have got lost. Inkor natijada would not have + V3 ishlatiladi. Could have imkoniyatni bildiradi."
+        },
+        {
+          "question": "If they had checked, they would not have ___ the error.",
+          "options": [
+            "missed",
+            "miss",
+            "missing"
+          ],
+          "correctIndex": 0,
+          "explanation": "If I had checked the address, I would not have got lost. Inkor natijada would not have + V3 ishlatiladi. Could have imkoniyatni bildiradi."
+        }
+      ]
+    },
+    {
+      "day": 255,
+      "level": "B2",
+      "title": "Mixed conditionals — yo‘naltirilgan mashq",
+      "explanation": "Hozirgi doimiy xususiyat o‘tmishdagi natijaga sabab bo‘lishi mumkin: If I were more organised, I would have remembered the meeting.\nMustaqil mashq: Write two examples linking a present characteristic to a past outcome.\nTekshiruv: javobingizni dalil, mazmun va grammatik aniqlik bo‘yicha baholang.",
+      "exercises": [
+        {
+          "question": "If he were more careful, he would have ___ the mistake.",
+          "options": [
+            "noticed",
+            "notice",
+            "noticing"
+          ],
+          "correctIndex": 0,
+          "explanation": "Hozirgi doimiy xususiyat o‘tmishdagi natijaga sabab bo‘lishi mumkin: If I were more organised, I would have remembered the meeting."
+        },
+        {
+          "question": "If I had taken the course, I would ___ more now.",
+          "options": [
+            "know",
+            "known",
+            "knowing"
+          ],
+          "correctIndex": 0,
+          "explanation": "Hozirgi doimiy xususiyat o‘tmishdagi natijaga sabab bo‘lishi mumkin: If I were more organised, I would have remembered the meeting."
+        }
+      ]
+    },
+    {
+      "day": 256,
+      "level": "B2",
+      "title": "Modal deduction — yo‘naltirilgan mashq",
+      "explanation": "Dalilning kuchiga qarab must, might yoki cannot tanlanadi. The lights are off; they might have gone home. Bu yagona izoh emas.\nMustaqil mashq: Give three plausible explanations for an empty classroom.\nTekshiruv: javobingizni dalil, mazmun va grammatik aniqlik bo‘yicha baholang.",
+      "exercises": [
+        {
+          "question": "They may have ___ early.",
+          "options": [
+            "left",
+            "leave",
+            "leaving"
+          ],
+          "correctIndex": 0,
+          "explanation": "Dalilning kuchiga qarab must, might yoki cannot tanlanadi. The lights are off; they might have gone home. Bu yagona izoh emas."
+        },
+        {
+          "question": "Which expresses uncertainty?",
+          "options": [
+            "Might have",
+            "Definitely did",
+            "Certainly was"
+          ],
+          "correctIndex": 0,
+          "explanation": "Dalilning kuchiga qarab must, might yoki cannot tanlanadi. The lights are off; they might have gone home. Bu yagona izoh emas."
+        }
+      ]
+    },
+    {
+      "day": 257,
+      "level": "B2",
+      "title": "Future perfect — yo‘naltirilgan mashq",
+      "explanation": "Future perfect continuous: will have been + -ing, kelajakdagi vaqtgacha davom etgan ishning muddatini bildiradi. By June, she will have been studying for a year.\nMustaqil mashq: Compare a completed project with an ongoing activity at a future deadline.\nTekshiruv: javobingizni dalil, mazmun va grammatik aniqlik bo‘yicha baholang.",
+      "exercises": [
+        {
+          "question": "By July, I will have been ___ here for two years.",
+          "options": [
+            "working",
+            "worked",
+            "work"
+          ],
+          "correctIndex": 0,
+          "explanation": "Future perfect continuous: will have been + -ing, kelajakdagi vaqtgacha davom etgan ishning muddatini bildiradi. By June, she will have been studying for a year."
+        },
+        {
+          "question": "By Friday, I will have ___ the book.",
+          "options": [
+            "finished",
+            "finishing",
+            "finish"
+          ],
+          "correctIndex": 0,
+          "explanation": "Future perfect continuous: will have been + -ing, kelajakdagi vaqtgacha davom etgan ishning muddatini bildiradi. By June, she will have been studying for a year."
+        }
+      ]
+    },
+    {
+      "day": 258,
+      "level": "B2",
+      "title": "Participle clauses — yo‘naltirilgan mashq",
+      "explanation": "Having + V3 oldin tugagan harakatni bildiradi. Having completed the form, he submitted it. Ikkala harakat egasi bir xil bo‘lishi kerak.\nMustaqil mashq: Combine: She finished her research. She wrote a report.\nTekshiruv: javobingizni dalil, mazmun va grammatik aniqlik bo‘yicha baholang.",
+      "exercises": [
+        {
+          "question": "___ the report, she sent it.",
+          "options": [
+            "Having checked",
+            "Have checking",
+            "Has checked"
+          ],
+          "correctIndex": 0,
+          "explanation": "Having + V3 oldin tugagan harakatni bildiradi. Having completed the form, he submitted it. Ikkala harakat egasi bir xil bo‘lishi kerak."
+        },
+        {
+          "question": "Which has a clear shared subject?",
+          "options": [
+            "Walking home, I saw a bird.",
+            "Walking home, the rain began.",
+            "Walking home, the road was wet."
+          ],
+          "correctIndex": 0,
+          "explanation": "Having + V3 oldin tugagan harakatni bildiradi. Having completed the form, he submitted it. Ikkala harakat egasi bir xil bo‘lishi kerak."
+        }
+      ]
+    },
+    {
+      "day": 259,
+      "level": "B2",
+      "title": "Causatives — yo‘naltirilgan mashq",
+      "explanation": "Get + person + to-infinitive: I got my friend to help. Get + object + V3: I got my screen fixed. Shakllarni aralashtirmang.\nMustaqil mashq: Write a dialogue arranging a fictional repair service.\nTekshiruv: javobingizni dalil, mazmun va grammatik aniqlik bo‘yicha baholang.",
+      "exercises": [
+        {
+          "question": "I got him ___ the document.",
+          "options": [
+            "to print",
+            "printed",
+            "print"
+          ],
+          "correctIndex": 0,
+          "explanation": "Get + person + to-infinitive: I got my friend to help. Get + object + V3: I got my screen fixed. Shakllarni aralashtirmang."
+        },
+        {
+          "question": "We got the door ___.",
+          "options": [
+            "painted",
+            "paint",
+            "to painting"
+          ],
+          "correctIndex": 0,
+          "explanation": "Get + person + to-infinitive: I got my friend to help. Get + object + V3: I got my screen fixed. Shakllarni aralashtirmang."
+        }
+      ]
+    },
+    {
+      "day": 260,
+      "level": "B2",
+      "title": "Discourse markers — yo‘naltirilgan mashq",
+      "explanation": "Nevertheless kutilmagan qarama-qarshilik, in addition qo‘shimcha, in contrast farq bildiradi. Bog‘lovchilarni ortiqcha takrorlamang.\nMustaqil mashq: Compare two fictional study methods in 80 words.\nTekshiruv: javobingizni dalil, mazmun va grammatik aniqlik bo‘yicha baholang.",
+      "exercises": [
+        {
+          "question": "It was difficult; ___, she completed it.",
+          "options": [
+            "nevertheless",
+            "for example",
+            "therefore"
+          ],
+          "correctIndex": 0,
+          "explanation": "Nevertheless kutilmagan qarama-qarshilik, in addition qo‘shimcha, in contrast farq bildiradi. Bog‘lovchilarni ortiqcha takrorlamang."
+        },
+        {
+          "question": "Which introduces an additional point?",
+          "options": [
+            "In addition",
+            "In contrast",
+            "Instead"
+          ],
+          "correctIndex": 0,
+          "explanation": "Nevertheless kutilmagan qarama-qarshilik, in addition qo‘shimcha, in contrast farq bildiradi. Bog‘lovchilarni ortiqcha takrorlamang."
+        }
+      ]
+    },
+    {
+      "day": 261,
+      "level": "B2",
+      "title": "Argumentation — yo‘naltirilgan mashq",
+      "explanation": "Dalil sifati manba, namuna hajmi va mavzuga moslikka bog‘liq. Bitta shaxsiy tajriba umumiy qonuniyatni isbotlamaydi.\nMustaqil mashq: Assess the claim: everyone learns better with videos. Identify evidence needed.\nTekshiruv: javobingizni dalil, mazmun va grammatik aniqlik bo‘yicha baholang.",
+      "exercises": [
+        {
+          "question": "Which is a cautious claim?",
+          "options": [
+            "Videos may help some learners.",
+            "Videos always help everyone.",
+            "Videos guarantee success."
+          ],
+          "correctIndex": 0,
+          "explanation": "Dalil sifati manba, namuna hajmi va mavzuga moslikka bog‘liq. Bitta shaxsiy tajriba umumiy qonuniyatni isbotlamaydi."
+        },
+        {
+          "question": "Which would strengthen a general claim?",
+          "options": [
+            "Relevant representative research",
+            "One unrelated story",
+            "A louder voice"
+          ],
+          "correctIndex": 0,
+          "explanation": "Dalil sifati manba, namuna hajmi va mavzuga moslikka bog‘liq. Bitta shaxsiy tajriba umumiy qonuniyatni isbotlamaydi."
+        }
+      ]
+    },
+    {
+      "day": 262,
+      "level": "B2",
+      "title": "Academic reading — yo‘naltirilgan mashq",
+      "explanation": "Matn: In a fictional trial, two classes used different revision methods. One class improved more, but the groups had different starting scores. Natijani sabab deb talqin qilishda ehtiyot bo‘ling.\nMustaqil mashq: Summarise the result and identify a confounding factor.\nTekshiruv: javobingizni dalil, mazmun va grammatik aniqlik bo‘yicha baholang.",
+      "exercises": [
+        {
+          "question": "What differed before the trial?",
+          "options": [
+            "Starting scores",
+            "School names",
+            "Lesson dates"
+          ],
+          "correctIndex": 0,
+          "explanation": "Matn: In a fictional trial, two classes used different revision methods. One class improved more, but the groups had different starting scores. Natijani sabab deb talqin qilishda ehtiyot bo‘ling."
+        },
+        {
+          "question": "What is a limitation?",
+          "options": [
+            "The groups were not equivalent initially.",
+            "No result was reported.",
+            "Both groups were identical."
+          ],
+          "correctIndex": 0,
+          "explanation": "Matn: In a fictional trial, two classes used different revision methods. One class improved more, but the groups had different starting scores. Natijani sabab deb talqin qilishda ehtiyot bo‘ling."
+        }
+      ]
+    },
+    {
+      "day": 263,
+      "level": "B2",
+      "title": "Inference — yo‘naltirilgan mashq",
+      "explanation": "Matn: Although the new timetable was convenient for most students, several requested earlier sessions. Most va several so‘zlari umumlashtirish chegarasini belgilaydi.\nMustaqil mashq: Explain what can and cannot be inferred about student preferences.\nTekshiruv: javobingizni dalil, mazmun va grammatik aniqlik bo‘yicha baholang.",
+      "exercises": [
+        {
+          "question": "Which inference is supported?",
+          "options": [
+            "Preferences were not identical.",
+            "Everyone disliked the timetable.",
+            "Nobody wanted changes."
+          ],
+          "correctIndex": 0,
+          "explanation": "Matn: Although the new timetable was convenient for most students, several requested earlier sessions. Most va several so‘zlari umumlashtirish chegarasini belgilaydi."
+        },
+        {
+          "question": "Which word signals contrast?",
+          "options": [
+            "Although",
+            "Several",
+            "Most"
+          ],
+          "correctIndex": 0,
+          "explanation": "Matn: Although the new timetable was convenient for most students, several requested earlier sessions. Most va several so‘zlari umumlashtirish chegarasini belgilaydi."
+        }
+      ]
+    },
+    {
+      "day": 264,
+      "level": "B2",
+      "title": "Debate — yo‘naltirilgan mashq",
+      "explanation": "Steelman — qarshi fikrni eng asosli shaklda ifodalash. Keyin dalil bilan javob berish munozarani sifatli qiladi.\nMustaqil mashq: Present both sides of a debate about digital textbooks, then give a balanced conclusion.\nTekshiruv: javobingizni dalil, mazmun va grammatik aniqlik bo‘yicha baholang.",
+      "exercises": [
+        {
+          "question": "Which is a fair rebuttal?",
+          "options": [
+            "That benefit is real, but access remains unequal.",
+            "Your opinion is worthless.",
+            "Nobody agrees with you."
+          ],
+          "correctIndex": 0,
+          "explanation": "Steelman — qarshi fikrni eng asosli shaklda ifodalash. Keyin dalil bilan javob berish munozarani sifatli qiladi."
+        },
+        {
+          "question": "A concession acknowledges ___.",
+          "options": [
+            "a valid opposing point",
+            "a spelling error",
+            "a personal insult"
+          ],
+          "correctIndex": 0,
+          "explanation": "Steelman — qarshi fikrni eng asosli shaklda ifodalash. Keyin dalil bilan javob berish munozarani sifatli qiladi."
+        }
+      ]
+    },
+    {
+      "day": 265,
+      "level": "B2",
+      "title": "Essay structure — yo‘naltirilgan mashq",
+      "explanation": "Paragrafni claim, explanation, example va link orqali rivojlantiring. Coherence fikrlarning mantiqiy bog‘lanishi, cohesion esa til vositalari bilan bog‘lanishidir.\nMustaqil mashq: Write a 150-word essay on public transport with two developed paragraphs.\nTekshiruv: javobingizni dalil, mazmun va grammatik aniqlik bo‘yicha baholang.",
+      "exercises": [
+        {
+          "question": "Which improves coherence?",
+          "options": [
+            "A logical sequence of ideas",
+            "Random examples",
+            "Unrelated sentences"
+          ],
+          "correctIndex": 0,
+          "explanation": "Paragrafni claim, explanation, example va link orqali rivojlantiring. Coherence fikrlarning mantiqiy bog‘lanishi, cohesion esa til vositalari bilan bog‘lanishidir."
+        },
+        {
+          "question": "Which develops a topic sentence?",
+          "options": [
+            "Explanation and relevant evidence",
+            "A new unrelated topic",
+            "Repeated greetings"
+          ],
+          "correctIndex": 0,
+          "explanation": "Paragrafni claim, explanation, example va link orqali rivojlantiring. Coherence fikrlarning mantiqiy bog‘lanishi, cohesion esa til vositalari bilan bog‘lanishidir."
+        }
+      ]
+    },
+    {
+      "day": 266,
+      "level": "B2",
+      "title": "Register — yo‘naltirilgan mashq",
+      "explanation": "Akademik uslubda hedging da’voni ehtiyotkor qiladi: may, tends to, appears to. Formal uslub har doim uzun so‘zlar degani emas.\nMustaqil mashq: Rewrite three absolute claims using cautious academic language.\nTekshiruv: javobingizni dalil, mazmun va grammatik aniqlik bo‘yicha baholang.",
+      "exercises": [
+        {
+          "question": "Choose a cautious academic claim.",
+          "options": [
+            "The findings suggest a possible benefit.",
+            "This proves everything forever.",
+            "It is obviously perfect."
+          ],
+          "correctIndex": 0,
+          "explanation": "Akademik uslubda hedging da’voni ehtiyotkor qiladi: may, tends to, appears to. Formal uslub har doim uzun so‘zlar degani emas."
+        },
+        {
+          "question": "Choose a formal equivalent of find out.",
+          "options": [
+            "Determine",
+            "Hang out",
+            "Chill"
+          ],
+          "correctIndex": 0,
+          "explanation": "Akademik uslubda hedging da’voni ehtiyotkor qiladi: may, tends to, appears to. Formal uslub har doim uzun so‘zlar degani emas."
+        }
+      ]
     }
   ]
 }
