@@ -63,7 +63,7 @@ class _HomeState extends State<Home>{
  final theme=Theme.of(context);
  return ListView(padding:const EdgeInsets.fromLTRB(16,8,16,24),children:[
  Card(child:Padding(padding:const EdgeInsets.all(18),child:Column(crossAxisAlignment:CrossAxisAlignment.start,children:[
- const Text('Umumiy o‘zlashtirish'),const SizedBox(height:6),Text('${(completed.length/365*100).toStringAsFixed(1)}%',style:theme.textTheme.headlineLarge?.copyWith(fontWeight:FontWeight.w800)),
+ Row(children:[const Expanded(child:Text('Umumiy o‘zlashtirish')),Text('${completed.length*10} XP',style:TextStyle(color:theme.colorScheme.primary,fontWeight:FontWeight.w600))]),const SizedBox(height:6),Text('${(completed.length/365*100).toStringAsFixed(1)}%',style:theme.textTheme.headlineLarge?.copyWith(fontWeight:FontWeight.w800)),
  Row(children:[Text('Kurs bosqichi · ${nextLesson?.level??"—"}'),const Spacer(),Text('${completed.length} / 365')]),const SizedBox(height:12),LinearProgressIndicator(value:completed.length/365,borderRadius:BorderRadius.circular(8))
  ]))),
  Card(child:Padding(padding:const EdgeInsets.all(16),child:Column(crossAxisAlignment:CrossAxisAlignment.start,children:[const Text('Navbatdagi dars'),const SizedBox(height:6),Text(nextLesson?.title??'Mavjud darslar yakunlandi',style:theme.textTheme.titleLarge),const SizedBox(height:12),DepthButton(onPressed:nextLesson==null?null:()=>start(nextLesson!),label:'Darsni boshlash')]))),
