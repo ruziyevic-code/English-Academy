@@ -12,6 +12,7 @@ class _CourseBrowserState extends State<CourseBrowser>{
  final lessonsByDay={for(final l in introductoryLessons) l.day:l};
  late final searchIndex={for(final p in curriculum) p.day:'${lessonsByDay[p.day]?.title??p.topic} ${p.day}'.toLowerCase()};
  @override Widget build(BuildContext context){
+ final nextDay=introductoryLessons.where((l)=>!widget.completed.contains(l.day)).firstOrNull?.day;
  final items=curriculum.where((p){
  final l=lessonsByDay[p.day];
  return (level=='Barchasi'||(l?.level??p.level)==level)&&(searchIndex[p.day]!.contains(query));
@@ -21,14 +22,14 @@ class _CourseBrowserState extends State<CourseBrowser>{
  SizedBox(height:48,child:ListView(scrollDirection:Axis.horizontal,padding:const EdgeInsets.symmetric(horizontal:16),children:['Barchasi','A0','A1','A2','B1','B2','C1'].map((v)=>Padding(padding:const EdgeInsets.only(right:8),child:ChoiceChip(label:Text(v),selected:level==v,onSelected:(_)=>setState(()=>level=v)))).toList())),
  Expanded(child:items.isEmpty?const Center(child:Text('Mavzu topilmadi')):ListView.builder(itemCount:items.length,itemBuilder:(context,i){
  final p=items[i];final l=lessonsByDay[p.day];
- final done=widget.completed.contains(p.day);final current=l!=null&&!done&&introductoryLessons.firstWhere((x)=>!widget.completed.contains(x.day),orElse:()=>introductoryLessons.last).day==p.day;
+ final done=widget.completed.contains(p.day);final current=l!=null&&!done&&nextDay==p.day;
  final colors=Theme.of(context).colorScheme;final active=done||current;final base=active?colors.primary:colors.surfaceContainerHighest;
  return Column(children:[
  if(i==0||items[i-1].level!=p.level) Padding(padding:const EdgeInsets.all(16),child:Row(children:[Text(p.level,style:Theme.of(context).textTheme.headlineSmall),const Spacer(),Text('${curriculum.where((x)=>x.level==p.level&&widget.completed.contains(x.day)).length}/${curriculum.where((x)=>x.level==p.level).length}')])),
  Padding(padding:const EdgeInsets.symmetric(horizontal:24,vertical:10),child:Row(mainAxisAlignment:i.isEven?MainAxisAlignment.start:MainAxisAlignment.end,children:[
- if(i.isOdd)const Expanded(child:Icon(Icons.auto_awesome,color:Colors.amber)),
- SizedBox(width:150,height:145,child:Material(color:base,borderRadius:BorderRadius.circular(28),elevation:active?6:2,clipBehavior:Clip.antiAlias,child:InkWell(onTap:active&&l!=null?()=>widget.onLesson(l):null,child:Stack(fit:StackFit.expand,children:[if(current)const _Wave(),Padding(padding:const EdgeInsets.all(12),child:Column(mainAxisAlignment:MainAxisAlignment.center,children:[Icon(done?Icons.check_circle:current?Icons.play_circle_fill:Icons.lock_outline,color:active?colors.onPrimary:colors.onSurfaceVariant,size:30),const SizedBox(height:8),Text('${p.day}-kun',style:TextStyle(fontWeight:FontWeight.bold,color:active?colors.onPrimary:colors.onSurfaceVariant)),Text(l?.title??p.topic,maxLines:2,overflow:TextOverflow.ellipsis,textAlign:TextAlign.center,style:TextStyle(color:active?colors.onPrimary:colors.onSurfaceVariant))]))])))),
- if(i.isEven)const Expanded(child:Icon(Icons.cloud_outlined,color:Colors.lightBlue))
+ if(i.isOdd)Expanded(child:Center(child:Text(done?'Yakunlandi':current?'Navbatdagi dars':l==null?'Material tayyorlanmoqda':'Qulflangan',textAlign:TextAlign.center,style:Theme.of(context).textTheme.bodySmall))),
+ SizedBox(width:150,height:145,child:Material(color:base,borderRadius:BorderRadius.circular(28),elevation:active?6:2,clipBehavior:Clip.antiAlias,child:InkWell(onTap:active&&l!=null?()=>widget.onLesson(l):null,child:Stack(fit:StackFit.expand,children:[if(current)const _Wave(),Padding(padding:const EdgeInsets.all(12),child:Column(mainAxisAlignment:MainAxisAlignment.center,children:[Icon(done?Icons.check_circle:current?Icons.play_circle_fill:Icons.lock_outline,color:active?colors.onPrimary:colors.onSurfaceVariant,size:30),const SizedBox(height:8),Text('${p.day}-kun',style:TextStyle(fontWeight:FontWeight.bold,color:active?colors.onPrimary:colors.onSurfaceVariant)),if(done)const Text('100%',style:TextStyle(color:Colors.white,fontSize:11)),Text(l?.title??p.topic,maxLines:2,overflow:TextOverflow.ellipsis,textAlign:TextAlign.center,style:TextStyle(color:active?colors.onPrimary:colors.onSurfaceVariant))]))])))),
+ if(i.isEven)Expanded(child:Center(child:Text(done?'Yakunlandi':current?'Navbatdagi dars':l==null?'Material tayyorlanmoqda':'Qulflangan',textAlign:TextAlign.center,style:Theme.of(context).textTheme.bodySmall)))
  ])),
  if(i+1<items.length) Row(mainAxisAlignment:MainAxisAlignment.center,children:List.generate(9,(_)=>Container(width:10,height:4,margin:const EdgeInsets.all(4),decoration:BoxDecoration(color:colors.outlineVariant,borderRadius:BorderRadius.circular(4)))))
  ]);
