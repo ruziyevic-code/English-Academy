@@ -7102,6 +7102,370 @@
           "explanation": "Rasmiy uslubda noaniq stuff, things kabi so‘zlarni aniq atamalar bilan almashtiring. Nominalisation ba’zan foydali, lekin ortiqcha ishlatilsa matn og‘irlashadi."
         }
       ]
+    },
+    {
+      "day": 280,
+      "level": "B2",
+      "title": "Third conditional — takrorlash va baholash",
+      "explanation": "O‘tmishdagi amalga oshmagan shartni if + had + V3 bilan ifodalang. Natijada would have + V3 ishlating.\nMustaqil vazifa: Correct three sentences containing incorrect past conditions.\nTekshiruv: avval javobni mustaqil yozing, keyin qoidaga solishtiring.",
+      "exercises": [
+        {
+          "question": "If I had seen the sign, I would have ___.",
+          "options": [
+            "stopped",
+            "stop",
+            "stopping"
+          ],
+          "correctIndex": 0,
+          "explanation": "O‘tmishdagi amalga oshmagan shartni if + had + V3 bilan ifodalang. Natijada would have + V3 ishlating."
+        },
+        {
+          "question": "Choose the correct clause.",
+          "options": [
+            "If they had arrived earlier",
+            "If they would have arrived earlier",
+            "If they had arrive earlier"
+          ],
+          "correctIndex": 0,
+          "explanation": "O‘tmishdagi amalga oshmagan shartni if + had + V3 bilan ifodalang. Natijada would have + V3 ishlating."
+        }
+      ]
+    },
+    {
+      "day": 281,
+      "level": "B2",
+      "title": "Mixed conditionals — takrorlash va baholash",
+      "explanation": "Shart va natija turli vaqtlarga tegishli bo‘lishi mumkin. If I had taken notes, I would remember the details now.\nMustaqil vazifa: Explain the time reference of four mixed conditional sentences.\nTekshiruv: avval javobni mustaqil yozing, keyin qoidaga solishtiring.",
+      "exercises": [
+        {
+          "question": "If I had practised, I would ___ more confident now.",
+          "options": [
+            "be",
+            "been",
+            "being"
+          ],
+          "correctIndex": 0,
+          "explanation": "Shart va natija turli vaqtlarga tegishli bo‘lishi mumkin. If I had taken notes, I would remember the details now."
+        },
+        {
+          "question": "If she were more organised, she would have ___ the deadline.",
+          "options": [
+            "met",
+            "meet",
+            "meeting"
+          ],
+          "correctIndex": 0,
+          "explanation": "Shart va natija turli vaqtlarga tegishli bo‘lishi mumkin. If I had taken notes, I would remember the details now."
+        }
+      ]
+    },
+    {
+      "day": 282,
+      "level": "B2",
+      "title": "Modal deduction — takrorlash va baholash",
+      "explanation": "Taxmin darajasini dalilga moslang: must have kuchli taxmin, might have ehtimol, cannot have kuchli inkor.\nMustaqil vazifa: Describe three possible explanations for a missing document without presenting guesses as facts.\nTekshiruv: avval javobni mustaqil yozing, keyin qoidaga solishtiring.",
+      "exercises": [
+        {
+          "question": "He might have ___ it at home.",
+          "options": [
+            "left",
+            "leave",
+            "leaving"
+          ],
+          "correctIndex": 0,
+          "explanation": "Taxmin darajasini dalilga moslang: must have kuchli taxmin, might have ehtimol, cannot have kuchli inkor."
+        },
+        {
+          "question": "Which expresses a strong negative deduction?",
+          "options": [
+            "Cannot have",
+            "Might have",
+            "Should have"
+          ],
+          "correctIndex": 0,
+          "explanation": "Taxmin darajasini dalilga moslang: must have kuchli taxmin, might have ehtimol, cannot have kuchli inkor."
+        }
+      ]
+    },
+    {
+      "day": 283,
+      "level": "B2",
+      "title": "Future perfect — takrorlash va baholash",
+      "explanation": "Kelajakdagi muddatgacha tugallangan ish uchun will have + V3, davomiylik uchun will have been + ing.\nMustaqil vazifa: Create a timeline with three completed and two ongoing activities.\nTekshiruv: avval javobni mustaqil yozing, keyin qoidaga solishtiring.",
+      "exercises": [
+        {
+          "question": "By May, we will have ___ the course.",
+          "options": [
+            "completed",
+            "complete",
+            "completing"
+          ],
+          "correctIndex": 0,
+          "explanation": "Kelajakdagi muddatgacha tugallangan ish uchun will have + V3, davomiylik uchun will have been + ing."
+        },
+        {
+          "question": "By June, she will have been ___ for six months.",
+          "options": [
+            "training",
+            "trained",
+            "train"
+          ],
+          "correctIndex": 0,
+          "explanation": "Kelajakdagi muddatgacha tugallangan ish uchun will have + V3, davomiylik uchun will have been + ing."
+        }
+      ]
+    },
+    {
+      "day": 284,
+      "level": "B2",
+      "title": "Participle clauses — takrorlash va baholash",
+      "explanation": "Qisqartirilgan gapning egasi asosiy gap egasiga mos bo‘lishi kerak. Having finished the task, Ali left.\nMustaqil vazifa: Correct three dangling participle clauses.\nTekshiruv: avval javobni mustaqil yozing, keyin qoidaga solishtiring.",
+      "exercises": [
+        {
+          "question": "Which sentence is correct?",
+          "options": [
+            "Having finished the task, Ali left.",
+            "Having finished the task, the door opened.",
+            "Having finished the task, the clock rang."
+          ],
+          "correctIndex": 0,
+          "explanation": "Qisqartirilgan gapning egasi asosiy gap egasiga mos bo‘lishi kerak. Having finished the task, Ali left."
+        },
+        {
+          "question": "___ by the news, she called her friend.",
+          "options": [
+            "Surprised",
+            "Surprise",
+            "Surprising it"
+          ],
+          "correctIndex": 0,
+          "explanation": "Qisqartirilgan gapning egasi asosiy gap egasiga mos bo‘lishi kerak. Having finished the task, Ali left."
+        }
+      ]
+    },
+    {
+      "day": 285,
+      "level": "B2",
+      "title": "Causatives — takrorlash va baholash",
+      "explanation": "Have/get + object + V3 xizmat natijasini, get + person + to-infinitive odamga ish topshirishni bildiradi.\nMustaqil vazifa: Write a dialogue arranging printing and translation services.\nTekshiruv: avval javobni mustaqil yozing, keyin qoidaga solishtiring.",
+      "exercises": [
+        {
+          "question": "I had the report ___.",
+          "options": [
+            "translated",
+            "translate",
+            "translating"
+          ],
+          "correctIndex": 0,
+          "explanation": "Have/get + object + V3 xizmat natijasini, get + person + to-infinitive odamga ish topshirishni bildiradi."
+        },
+        {
+          "question": "She got him ___ the report.",
+          "options": [
+            "to print",
+            "printed",
+            "print"
+          ],
+          "correctIndex": 0,
+          "explanation": "Have/get + object + V3 xizmat natijasini, get + person + to-infinitive odamga ish topshirishni bildiradi."
+        }
+      ]
+    },
+    {
+      "day": 286,
+      "level": "B2",
+      "title": "Discourse markers — takrorlash va baholash",
+      "explanation": "Bog‘lovchi ma’noga mos bo‘lsin: nevertheless qarama-qarshilik, consequently natija, furthermore qo‘shimcha.\nMustaqil vazifa: Revise a paragraph containing five incorrectly used connectors.\nTekshiruv: avval javobni mustaqil yozing, keyin qoidaga solishtiring.",
+      "exercises": [
+        {
+          "question": "The evidence was limited; ___, the conclusion was tentative.",
+          "options": [
+            "consequently",
+            "nevertheless",
+            "similarly"
+          ],
+          "correctIndex": 0,
+          "explanation": "Bog‘lovchi ma’noga mos bo‘lsin: nevertheless qarama-qarshilik, consequently natija, furthermore qo‘shimcha."
+        },
+        {
+          "question": "Which introduces additional evidence?",
+          "options": [
+            "Furthermore",
+            "Otherwise",
+            "In contrast"
+          ],
+          "correctIndex": 0,
+          "explanation": "Bog‘lovchi ma’noga mos bo‘lsin: nevertheless qarama-qarshilik, consequently natija, furthermore qo‘shimcha."
+        }
+      ]
+    },
+    {
+      "day": 287,
+      "level": "B2",
+      "title": "Argumentation — takrorlash va baholash",
+      "explanation": "Da’vo, dalil va izohni ajrating. Dalil yetarli bo‘lmasa xulosani cheklang.\nMustaqil vazifa: Evaluate a claim that one learning method suits every student.\nTekshiruv: avval javobni mustaqil yozing, keyin qoidaga solishtiring.",
+      "exercises": [
+        {
+          "question": "Which is a defensible conclusion from limited evidence?",
+          "options": [
+            "Further research is needed.",
+            "The claim is universally proven.",
+            "No exceptions exist."
+          ],
+          "correctIndex": 0,
+          "explanation": "Da’vo, dalil va izohni ajrating. Dalil yetarli bo‘lmasa xulosani cheklang."
+        },
+        {
+          "question": "Which connects evidence to a claim?",
+          "options": [
+            "Reasoning",
+            "A greeting",
+            "A title alone"
+          ],
+          "correctIndex": 0,
+          "explanation": "Da’vo, dalil va izohni ajrating. Dalil yetarli bo‘lmasa xulosani cheklang."
+        }
+      ]
+    },
+    {
+      "day": 288,
+      "level": "B2",
+      "title": "Academic reading — takrorlash va baholash",
+      "explanation": "Matn: A fictional pilot programme offered evening classes to 40 volunteers. Most completed the course, but no comparison group was used. Natijani ehtiyotkor talqin qiling.\nMustaqil vazifa: Write a two-sentence summary and identify two limitations.\nTekshiruv: avval javobni mustaqil yozing, keyin qoidaga solishtiring.",
+      "exercises": [
+        {
+          "question": "How many volunteers participated?",
+          "options": [
+            "40",
+            "14",
+            "400"
+          ],
+          "correctIndex": 0,
+          "explanation": "Matn: A fictional pilot programme offered evening classes to 40 volunteers. Most completed the course, but no comparison group was used. Natijani ehtiyotkor talqin qiling."
+        },
+        {
+          "question": "What was missing?",
+          "options": [
+            "A comparison group",
+            "Evening classes",
+            "Participants"
+          ],
+          "correctIndex": 0,
+          "explanation": "Matn: A fictional pilot programme offered evening classes to 40 volunteers. Most completed the course, but no comparison group was used. Natijani ehtiyotkor talqin qiling."
+        }
+      ]
+    },
+    {
+      "day": 289,
+      "level": "B2",
+      "title": "Inference — takrorlash va baholash",
+      "explanation": "Matn: The author describes the proposal as promising, provided that funding remains available. Provided that shartni bildiradi.\nMustaqil vazifa: Explain the author's position and its condition.\nTekshiruv: avval javobni mustaqil yozing, keyin qoidaga solishtiring.",
+      "exercises": [
+        {
+          "question": "What is the author's attitude?",
+          "options": [
+            "Conditionally positive",
+            "Completely opposed",
+            "Unconditionally certain"
+          ],
+          "correctIndex": 0,
+          "explanation": "Matn: The author describes the proposal as promising, provided that funding remains available. Provided that shartni bildiradi."
+        },
+        {
+          "question": "What condition is mentioned?",
+          "options": [
+            "Continued funding",
+            "A new building",
+            "A larger team"
+          ],
+          "correctIndex": 0,
+          "explanation": "Matn: The author describes the proposal as promising, provided that funding remains available. Provided that shartni bildiradi."
+        }
+      ]
+    },
+    {
+      "day": 290,
+      "level": "B2",
+      "title": "Debate — takrorlash va baholash",
+      "explanation": "Qarshi fikrni aniq ifodalang, dalil bilan javob bering va kelishuv nuqtasini toping.\nMustaqil vazifa: Record a two-minute balanced discussion about online and classroom learning.\nTekshiruv: avval javobni mustaqil yozing, keyin qoidaga solishtiring.",
+      "exercises": [
+        {
+          "question": "Which is a constructive response?",
+          "options": [
+            "That is a valid concern; however, another factor matters.",
+            "You are always wrong.",
+            "Stop speaking."
+          ],
+          "correctIndex": 0,
+          "explanation": "Qarshi fikrni aniq ifodalang, dalil bilan javob bering va kelishuv nuqtasini toping."
+        },
+        {
+          "question": "Which identifies common ground?",
+          "options": [
+            "We both agree that access matters.",
+            "Nobody agrees on anything.",
+            "Your argument is pointless."
+          ],
+          "correctIndex": 0,
+          "explanation": "Qarshi fikrni aniq ifodalang, dalil bilan javob bering va kelishuv nuqtasini toping."
+        }
+      ]
+    },
+    {
+      "day": 291,
+      "level": "B2",
+      "title": "Essay structure — takrorlash va baholash",
+      "explanation": "Tahrirda thesis, paragraf mavzusi, dalil, bog‘lanish va xulosani tekshiring. Har bir paragraf bitta asosiy fikrni rivojlantirsin.\nMustaqil vazifa: Write and revise a 200-word essay on the role of libraries.\nTekshiruv: avval javobni mustaqil yozing, keyin qoidaga solishtiring.",
+      "exercises": [
+        {
+          "question": "Which improves paragraph unity?",
+          "options": [
+            "Keep sentences relevant to one main idea.",
+            "Add unrelated arguments.",
+            "Repeat the introduction."
+          ],
+          "correctIndex": 0,
+          "explanation": "Tahrirda thesis, paragraf mavzusi, dalil, bog‘lanish va xulosani tekshiring. Har bir paragraf bitta asosiy fikrni rivojlantirsin."
+        },
+        {
+          "question": "Which is appropriate in a conclusion?",
+          "options": [
+            "Synthesis of the main arguments",
+            "An unrelated new topic",
+            "A greeting"
+          ],
+          "correctIndex": 0,
+          "explanation": "Tahrirda thesis, paragraf mavzusi, dalil, bog‘lanish va xulosani tekshiring. Har bir paragraf bitta asosiy fikrni rivojlantirsin."
+        }
+      ]
+    },
+    {
+      "day": 292,
+      "level": "B2",
+      "title": "Register — takrorlash va baholash",
+      "explanation": "Rasmiy va norasmiy tilni auditoriyaga moslang. Akademik da’volarda may, suggests va appears kabi ehtiyotkor shakllar foydali.\nMustaqil vazifa: Rewrite a casual complaint as a clear formal email.\nTekshiruv: avval javobni mustaqil yozing, keyin qoidaga solishtiring.",
+      "exercises": [
+        {
+          "question": "Choose a formal request.",
+          "options": [
+            "I would appreciate a response.",
+            "Text me back ASAP, mate.",
+            "Yo, answer."
+          ],
+          "correctIndex": 0,
+          "explanation": "Rasmiy va norasmiy tilni auditoriyaga moslang. Akademik da’volarda may, suggests va appears kabi ehtiyotkor shakllar foydali."
+        },
+        {
+          "question": "Choose a cautious academic statement.",
+          "options": [
+            "The evidence suggests a possible association.",
+            "This proves everything.",
+            "Everyone knows it is true."
+          ],
+          "correctIndex": 0,
+          "explanation": "Rasmiy va norasmiy tilni auditoriyaga moslang. Akademik da’volarda may, suggests va appears kabi ehtiyotkor shakllar foydali."
+        }
+      ]
     }
   ]
 }
