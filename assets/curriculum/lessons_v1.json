@@ -1,0 +1,5231 @@
+{
+  "schemaVersion": 1,
+  "lessons": [
+    {
+      "day": 1,
+      "level": "A0",
+      "title": "Salomlashish va tanishish",
+      "explanation": "Maqsad: salomlashish, ism so‘rash va xayrlashish.\nHello — salom (har qanday vaqtda).\nHi — norasmiy salom.\nGood morning — xayrli tong.\nGood afternoon — xayrli kun.\nGood evening — xayrli kech.\nGoodbye — xayr. Good night — xayrli tun, odatda xayrlashishda.\nThank you — rahmat. You’re welcome — arzimaydi.\nWhat is your name? — Ismingiz nima?\nMy name is Ali. — Mening ismim Ali.\nNice to meet you. — Tanishganimdan xursandman.\nDialog:\nA: Hello! What is your name?\nB: My name is Ali. Nice to meet you!\nA: Nice to meet you too.\nAmaliyot: dialogni ovoz chiqarib o‘qing, keyin o‘z ismingiz bilan takrorlang.",
+      "exercises": [
+        {
+          "question": "Ertalab qanday salomlashasiz?",
+          "options": [
+            "Good morning",
+            "Good night",
+            "Goodbye"
+          ],
+          "correctIndex": 0,
+          "explanation": "Good morning ertalab ishlatiladi."
+        },
+        {
+          "question": "Ismingizni qanday aytasiz?",
+          "options": [
+            "My name is Ali.",
+            "What is your name?",
+            "Thank you."
+          ],
+          "correctIndex": 0,
+          "explanation": "My name is ... o‘z ismingizni aytish uchun."
+        },
+        {
+          "question": "Rahmatga javob?",
+          "options": [
+            "You’re welcome.",
+            "Good morning.",
+            "Goodbye."
+          ],
+          "correctIndex": 0,
+          "explanation": "You’re welcome — arzimaydi."
+        },
+        {
+          "question": "Kechqurun uchrashganda?",
+          "options": [
+            "Good evening",
+            "Good night",
+            "Good morning"
+          ],
+          "correctIndex": 0,
+          "explanation": "Good evening uchrashganda ishlatiladi."
+        },
+        {
+          "question": "Ism so‘rash uchun?",
+          "options": [
+            "What is your name?",
+            "My name is Ali.",
+            "Nice to meet you."
+          ],
+          "correctIndex": 0,
+          "explanation": "What is your name? — ismingiz nima?"
+        },
+        {
+          "question": "Xayrlashish uchun?",
+          "options": [
+            "Goodbye",
+            "Hello",
+            "Hi"
+          ],
+          "correctIndex": 0,
+          "explanation": "Goodbye — xayr."
+        },
+        {
+          "question": "Nice to meet you nimani bildiradi?",
+          "options": [
+            "Tanishganimdan xursandman",
+            "Xayrli tong",
+            "Rahmat"
+          ],
+          "correctIndex": 0,
+          "explanation": "Yangi tanishuvda ishlatiladi."
+        },
+        {
+          "question": "Norasmiy salom?",
+          "options": [
+            "Hi",
+            "Good night",
+            "Thank you"
+          ],
+          "correctIndex": 0,
+          "explanation": "Hi do‘stona salomlashish."
+        }
+      ]
+    },
+    {
+      "day": 2,
+      "level": "A0",
+      "title": "Kishilik olmoshlari",
+      "explanation": "Maqsad: gap kim yoki nima haqida ekanini aytish.\nI — men; you — sen/siz; he — u (erkak); she — u (ayol); it — u (narsa yoki hayvon); we — biz; they — ular.\nIngliz tilida ega odatda tushirib qoldirilmaydi. I doim katta harf bilan yoziladi. You bir kishiga ham, ko‘p kishiga ham ishlatiladi.\nAli → he. Malika → she. A book → it. Ali and I → we. Ali and Malika → they.\nAmaliyot: atrofingizdagi odam va narsalarni mos olmosh bilan ifodalang.",
+      "exercises": [
+        {
+          "question": "Ali uchun olmosh?",
+          "options": [
+            "He",
+            "She",
+            "They"
+          ],
+          "correctIndex": 0,
+          "explanation": "He erkak kishi uchun."
+        },
+        {
+          "question": "Malika uchun?",
+          "options": [
+            "She",
+            "He",
+            "It"
+          ],
+          "correctIndex": 0,
+          "explanation": "She ayol kishi uchun."
+        },
+        {
+          "question": "A book uchun?",
+          "options": [
+            "It",
+            "We",
+            "He"
+          ],
+          "correctIndex": 0,
+          "explanation": "It narsa uchun."
+        },
+        {
+          "question": "Ali and I uchun?",
+          "options": [
+            "We",
+            "They",
+            "You"
+          ],
+          "correctIndex": 0,
+          "explanation": "O‘zingiz va boshqa kishi — we."
+        },
+        {
+          "question": "Ali and Malika uchun?",
+          "options": [
+            "They",
+            "We",
+            "It"
+          ],
+          "correctIndex": 0,
+          "explanation": "Ular — they."
+        },
+        {
+          "question": "Men qanday yoziladi?",
+          "options": [
+            "I",
+            "i",
+            "Me"
+          ],
+          "correctIndex": 0,
+          "explanation": "Ega sifatidagi I katta harf bilan yoziladi."
+        },
+        {
+          "question": "Siz qanday aytiladi?",
+          "options": [
+            "You",
+            "We",
+            "She"
+          ],
+          "correctIndex": 0,
+          "explanation": "You — sen yoki siz."
+        },
+        {
+          "question": "Biz qanday aytiladi?",
+          "options": [
+            "We",
+            "They",
+            "He"
+          ],
+          "correctIndex": 0,
+          "explanation": "We — biz."
+        }
+      ]
+    },
+    {
+      "day": 3,
+      "level": "A0",
+      "title": "Am, is, are",
+      "explanation": "Maqsad: kimligingiz, holatingiz va joyingiz haqida gapirish.\nTo be fe’li o‘zbekchada ko‘pincha alohida tarjima qilinmaydi: I am a student — Men talabaman.\nI + am; he/she/it + is; you/we/they + are.\nI am happy — Men xursandman. She is at home — U uyda. They are friends — Ular do‘stlar.\nInkor: am/is/are + not. I am not tired. He is not at home.\nSavol: am/is/are egadan oldinga chiqadi. Are you ready? Is she a teacher?\nQisqa javob: Yes, I am. No, I’m not.\nAmaliyot: o‘zingiz haqida uchta tasdiq, bitta inkor va bitta savol tuzing.",
+      "exercises": [
+        {
+          "question": "I ___ a student.",
+          "options": [
+            "am",
+            "is",
+            "are"
+          ],
+          "correctIndex": 0,
+          "explanation": "I bilan am."
+        },
+        {
+          "question": "She ___ happy.",
+          "options": [
+            "is",
+            "am",
+            "are"
+          ],
+          "correctIndex": 0,
+          "explanation": "She bilan is."
+        },
+        {
+          "question": "They ___ at home.",
+          "options": [
+            "are",
+            "is",
+            "am"
+          ],
+          "correctIndex": 0,
+          "explanation": "They bilan are."
+        },
+        {
+          "question": "We ___ friends.",
+          "options": [
+            "are",
+            "am",
+            "is"
+          ],
+          "correctIndex": 0,
+          "explanation": "We bilan are."
+        },
+        {
+          "question": "He ___ not tired.",
+          "options": [
+            "is",
+            "are",
+            "am"
+          ],
+          "correctIndex": 0,
+          "explanation": "He bilan is, inkor uchun not."
+        },
+        {
+          "question": "___ you ready?",
+          "options": [
+            "Are",
+            "Is",
+            "Am"
+          ],
+          "correctIndex": 0,
+          "explanation": "You bilan are, savolda oldinga chiqadi."
+        },
+        {
+          "question": "___ she a teacher?",
+          "options": [
+            "Is",
+            "Are",
+            "Am"
+          ],
+          "correctIndex": 0,
+          "explanation": "She bilan is."
+        },
+        {
+          "question": "Are you ready? — Yes, ___.",
+          "options": [
+            "I am",
+            "I is",
+            "I are"
+          ],
+          "correctIndex": 0,
+          "explanation": "Qisqa javobda I am."
+        }
+      ]
+    },
+    {
+      "day": 4,
+      "level": "A0",
+      "title": "Sonlar",
+      "explanation": "One — bir, two — ikki, three — uch.",
+      "exercises": [
+        {
+          "question": "Ikki qanday aytiladi?",
+          "options": [
+            "Two",
+            "One",
+            "Three"
+          ],
+          "correctIndex": 0,
+          "explanation": "One — bir, two — ikki, three — uch."
+        },
+        {
+          "question": "Three nimani anglatadi?",
+          "options": [
+            "Uch",
+            "Ikki",
+            "Bir"
+          ],
+          "correctIndex": 0,
+          "explanation": "To‘g‘ri javob: Uch"
+        }
+      ]
+    },
+    {
+      "day": 5,
+      "level": "A0",
+      "title": "Ranglar",
+      "explanation": "Red — qizil, blue — ko‘k, green — yashil.",
+      "exercises": [
+        {
+          "question": "Yashil qanday aytiladi?",
+          "options": [
+            "Red",
+            "Green",
+            "Blue"
+          ],
+          "correctIndex": 1,
+          "explanation": "Red — qizil, blue — ko‘k, green — yashil."
+        },
+        {
+          "question": "Blue qanday rang?",
+          "options": [
+            "Ko‘k",
+            "Qizil",
+            "Yashil"
+          ],
+          "correctIndex": 0,
+          "explanation": "To‘g‘ri javob: Ko‘k"
+        }
+      ]
+    },
+    {
+      "day": 6,
+      "level": "A0",
+      "title": "Oila",
+      "explanation": "Mother — ona, father — ota, sister — opa yoki singil.",
+      "exercises": [
+        {
+          "question": "Ona qanday aytiladi?",
+          "options": [
+            "Mother",
+            "Father",
+            "Sister"
+          ],
+          "correctIndex": 0,
+          "explanation": "Mother — ona, father — ota, sister — opa yoki singil."
+        },
+        {
+          "question": "Father nimani anglatadi?",
+          "options": [
+            "Ota",
+            "Ona",
+            "Singil"
+          ],
+          "correctIndex": 0,
+          "explanation": "To‘g‘ri javob: Ota"
+        }
+      ]
+    },
+    {
+      "day": 7,
+      "level": "A0",
+      "title": "A va an",
+      "explanation": "A book, an apple. An unli tovushdan oldin ishlatiladi.",
+      "exercises": [
+        {
+          "question": "___ apple",
+          "options": [
+            "A",
+            "An",
+            "Are"
+          ],
+          "correctIndex": 1,
+          "explanation": "A book, an apple. An unli tovushdan oldin ishlatiladi."
+        },
+        {
+          "question": "___ book",
+          "options": [
+            "A",
+            "An",
+            "Are"
+          ],
+          "correctIndex": 0,
+          "explanation": "To‘g‘ri javob: A"
+        }
+      ]
+    },
+    {
+      "day": 8,
+      "level": "A0",
+      "title": "Ko‘plik",
+      "explanation": "Book — books, pen — pens.",
+      "exercises": [
+        {
+          "question": "Kitoblar qanday aytiladi?",
+          "options": [
+            "Books",
+            "Book",
+            "Bookes"
+          ],
+          "correctIndex": 0,
+          "explanation": "Book — books, pen — pens."
+        },
+        {
+          "question": "Pen so‘zining ko‘pligi?",
+          "options": [
+            "Pens",
+            "Penes",
+            "Pen"
+          ],
+          "correctIndex": 0,
+          "explanation": "To‘g‘ri javob: Pens"
+        }
+      ]
+    },
+    {
+      "day": 9,
+      "level": "A0",
+      "title": "This va that",
+      "explanation": "This — bu, that — ana u.",
+      "exercises": [
+        {
+          "question": "Bu kitob",
+          "options": [
+            "That book",
+            "This book",
+            "These books"
+          ],
+          "correctIndex": 1,
+          "explanation": "This — bu, that — ana u."
+        },
+        {
+          "question": "Ana u uy",
+          "options": [
+            "That house",
+            "This house",
+            "These houses"
+          ],
+          "correctIndex": 0,
+          "explanation": "To‘g‘ri javob: That house"
+        }
+      ]
+    },
+    {
+      "day": 10,
+      "level": "A0",
+      "title": "Have va has",
+      "explanation": "I have a pen. She has a pen.",
+      "exercises": [
+        {
+          "question": "She ___ a pen.",
+          "options": [
+            "Has",
+            "Have",
+            "Are"
+          ],
+          "correctIndex": 0,
+          "explanation": "I have a pen. She has a pen."
+        },
+        {
+          "question": "We ___ a car.",
+          "options": [
+            "have",
+            "has",
+            "is"
+          ],
+          "correctIndex": 0,
+          "explanation": "To‘g‘ri javob: have"
+        }
+      ]
+    },
+    {
+      "day": 11,
+      "level": "A0",
+      "title": "Present Simple",
+      "explanation": "I work. He works.",
+      "exercises": [
+        {
+          "question": "He ___ every day.",
+          "options": [
+            "Work",
+            "Works",
+            "Working"
+          ],
+          "correctIndex": 1,
+          "explanation": "I work. He works."
+        },
+        {
+          "question": "I ___ English every day.",
+          "options": [
+            "study",
+            "studies",
+            "studying"
+          ],
+          "correctIndex": 0,
+          "explanation": "To‘g‘ri javob: study"
+        }
+      ]
+    },
+    {
+      "day": 12,
+      "level": "A0",
+      "title": "Inkor gap",
+      "explanation": "I do not work. She does not work.",
+      "exercises": [
+        {
+          "question": "She ___ not work.",
+          "options": [
+            "Does",
+            "Do",
+            "Is"
+          ],
+          "correctIndex": 0,
+          "explanation": "I do not work. She does not work."
+        },
+        {
+          "question": "I ___ not work on Sunday.",
+          "options": [
+            "do",
+            "does",
+            "am"
+          ],
+          "correctIndex": 0,
+          "explanation": "To‘g‘ri javob: do"
+        }
+      ]
+    },
+    {
+      "day": 13,
+      "level": "A0",
+      "title": "Savol gap",
+      "explanation": "Do you work? Does he work?",
+      "exercises": [
+        {
+          "question": "___ you study?",
+          "options": [
+            "Does",
+            "Do",
+            "Is"
+          ],
+          "correctIndex": 1,
+          "explanation": "Do you work? Does he work?"
+        },
+        {
+          "question": "___ she study English?",
+          "options": [
+            "Does",
+            "Do",
+            "Are"
+          ],
+          "correctIndex": 0,
+          "explanation": "To‘g‘ri javob: Does"
+        }
+      ]
+    },
+    {
+      "day": 14,
+      "level": "A0",
+      "title": "Vaqt",
+      "explanation": "Morning — tong, evening — kechqurun.",
+      "exercises": [
+        {
+          "question": "Tong qanday aytiladi?",
+          "options": [
+            "Morning",
+            "Evening",
+            "Night"
+          ],
+          "correctIndex": 0,
+          "explanation": "Morning — tong, evening — kechqurun."
+        },
+        {
+          "question": "Evening nimani anglatadi?",
+          "options": [
+            "Kechqurun",
+            "Tong",
+            "Tush"
+          ],
+          "correctIndex": 0,
+          "explanation": "To‘g‘ri javob: Kechqurun"
+        }
+      ]
+    },
+    {
+      "day": 15,
+      "level": "A0",
+      "title": "Hafta kunlari",
+      "explanation": "Monday — dushanba, Tuesday — seshanba.",
+      "exercises": [
+        {
+          "question": "Dushanba qanday aytiladi?",
+          "options": [
+            "Tuesday",
+            "Monday",
+            "Friday"
+          ],
+          "correctIndex": 1,
+          "explanation": "Monday — dushanba, Tuesday — seshanba."
+        },
+        {
+          "question": "Tuesday qaysi kun?",
+          "options": [
+            "Seshanba",
+            "Dushanba",
+            "Juma"
+          ],
+          "correctIndex": 0,
+          "explanation": "To‘g‘ri javob: Seshanba"
+        }
+      ]
+    },
+    {
+      "day": 16,
+      "level": "A1",
+      "title": "Can",
+      "explanation": "Can qobiliyatni bildiradi. I can swim.",
+      "exercises": [
+        {
+          "question": "Men suza olaman.",
+          "options": [
+            "I can swim",
+            "I am swim",
+            "I has swim"
+          ],
+          "correctIndex": 0,
+          "explanation": "Can qobiliyatni bildiradi. I can swim."
+        }
+      ]
+    },
+    {
+      "day": 17,
+      "level": "A1",
+      "title": "There is / are",
+      "explanation": "There is birlik, there are ko‘plik uchun.",
+      "exercises": [
+        {
+          "question": "___ two books.",
+          "options": [
+            "There is",
+            "There are",
+            "It is"
+          ],
+          "correctIndex": 1,
+          "explanation": "There is birlik, there are ko‘plik uchun."
+        }
+      ]
+    },
+    {
+      "day": 18,
+      "level": "A1",
+      "title": "Joy predloglari",
+      "explanation": "In — ichida, on — ustida, under — ostida.",
+      "exercises": [
+        {
+          "question": "Stol ostida",
+          "options": [
+            "Under the table",
+            "On the table",
+            "In the table"
+          ],
+          "correctIndex": 0,
+          "explanation": "In — ichida, on — ustida, under — ostida."
+        }
+      ]
+    },
+    {
+      "day": 19,
+      "level": "A1",
+      "title": "Some va any",
+      "explanation": "Some odatda tasdiq gapda, any inkor va savolda.",
+      "exercises": [
+        {
+          "question": "I don't have ___ milk.",
+          "options": [
+            "some",
+            "any",
+            "a"
+          ],
+          "correctIndex": 1,
+          "explanation": "Some odatda tasdiq gapda, any inkor va savolda."
+        }
+      ]
+    },
+    {
+      "day": 20,
+      "level": "A1",
+      "title": "Present Continuous",
+      "explanation": "Am/is/are + fe’l-ing hozir davom etayotgan ishni bildiradi.",
+      "exercises": [
+        {
+          "question": "She ___ reading now.",
+          "options": [
+            "is",
+            "are",
+            "does"
+          ],
+          "correctIndex": 0,
+          "explanation": "Am/is/are + fe’l-ing hozir davom etayotgan ishni bildiradi."
+        }
+      ]
+    },
+    {
+      "day": 21,
+      "level": "A1",
+      "title": "Past Simple",
+      "explanation": "Tugagan o‘tgan zamon harakati. Go — went.",
+      "exercises": [
+        {
+          "question": "I ___ home yesterday.",
+          "options": [
+            "go",
+            "went",
+            "going"
+          ],
+          "correctIndex": 1,
+          "explanation": "Tugagan o‘tgan zamon harakati. Go — went."
+        }
+      ]
+    },
+    {
+      "day": 22,
+      "level": "A1",
+      "title": "Was va were",
+      "explanation": "I/he/she/it was; you/we/they were.",
+      "exercises": [
+        {
+          "question": "They ___ at home.",
+          "options": [
+            "were",
+            "was",
+            "are"
+          ],
+          "correctIndex": 0,
+          "explanation": "I/he/she/it was; you/we/they were."
+        }
+      ]
+    },
+    {
+      "day": 23,
+      "level": "A1",
+      "title": "Kelasi zamon",
+      "explanation": "Will + fe’l kelajak haqidagi taxmin yoki qarorni bildiradi.",
+      "exercises": [
+        {
+          "question": "I ___ call you tomorrow.",
+          "options": [
+            "was",
+            "will",
+            "am"
+          ],
+          "correctIndex": 1,
+          "explanation": "Will + fe’l kelajak haqidagi taxmin yoki qarorni bildiradi."
+        }
+      ]
+    },
+    {
+      "day": 24,
+      "level": "A1",
+      "title": "Comparatives",
+      "explanation": "Short sifatlar: tall — taller. Long sifatlar: more interesting.",
+      "exercises": [
+        {
+          "question": "Ali is ___ than Bob.",
+          "options": [
+            "taller",
+            "tallest",
+            "tall"
+          ],
+          "correctIndex": 0,
+          "explanation": "Short sifatlar: tall — taller. Long sifatlar: more interesting."
+        }
+      ]
+    },
+    {
+      "day": 25,
+      "level": "A1",
+      "title": "Superlatives",
+      "explanation": "Tall — the tallest; good — the best.",
+      "exercises": [
+        {
+          "question": "She is the ___ student.",
+          "options": [
+            "better",
+            "best",
+            "good"
+          ],
+          "correctIndex": 1,
+          "explanation": "Tall — the tallest; good — the best."
+        }
+      ]
+    },
+    {
+      "day": 26,
+      "level": "A1",
+      "title": "Must",
+      "explanation": "Must majburiyatni bildiradi.",
+      "exercises": [
+        {
+          "question": "You ___ follow the rules.",
+          "options": [
+            "must",
+            "are",
+            "has"
+          ],
+          "correctIndex": 0,
+          "explanation": "Must majburiyatni bildiradi."
+        }
+      ]
+    },
+    {
+      "day": 27,
+      "level": "A1",
+      "title": "Adverbs of frequency",
+      "explanation": "Always — doim, often — tez-tez, never — hech qachon.",
+      "exercises": [
+        {
+          "question": "He ___ drinks tea. (doim)",
+          "options": [
+            "never",
+            "always",
+            "yesterday"
+          ],
+          "correctIndex": 1,
+          "explanation": "Always — doim, often — tez-tez, never — hech qachon."
+        }
+      ]
+    },
+    {
+      "day": 28,
+      "level": "A2",
+      "title": "Present Perfect",
+      "explanation": "Have/has + past participle: I have finished.",
+      "exercises": [
+        {
+          "question": "She ___ finished.",
+          "options": [
+            "has",
+            "have",
+            "is"
+          ],
+          "correctIndex": 0,
+          "explanation": "Have/has + past participle: I have finished."
+        }
+      ]
+    },
+    {
+      "day": 29,
+      "level": "A2",
+      "title": "Since va for",
+      "explanation": "Since boshlanish nuqtasi, for davomiylik.",
+      "exercises": [
+        {
+          "question": "___ two years",
+          "options": [
+            "since",
+            "for",
+            "at"
+          ],
+          "correctIndex": 1,
+          "explanation": "Since boshlanish nuqtasi, for davomiylik."
+        }
+      ]
+    },
+    {
+      "day": 30,
+      "level": "A2",
+      "title": "Going to",
+      "explanation": "Oldindan rejalashtirilgan ish: I am going to study.",
+      "exercises": [
+        {
+          "question": "I am going ___ study.",
+          "options": [
+            "to",
+            "at",
+            "for"
+          ],
+          "correctIndex": 0,
+          "explanation": "Oldindan rejalashtirilgan ish: I am going to study."
+        }
+      ]
+    },
+    {
+      "day": 31,
+      "level": "A2",
+      "title": "Should",
+      "explanation": "Should maslahat bildiradi.",
+      "exercises": [
+        {
+          "question": "You ___ rest.",
+          "options": [
+            "are",
+            "should",
+            "has"
+          ],
+          "correctIndex": 1,
+          "explanation": "Should maslahat bildiradi."
+        }
+      ]
+    },
+    {
+      "day": 32,
+      "level": "A2",
+      "title": "Countable nouns",
+      "explanation": "Sanash mumkin bo‘lgan otlar bilan many ishlatiladi.",
+      "exercises": [
+        {
+          "question": "How ___ books?",
+          "options": [
+            "many",
+            "much",
+            "any"
+          ],
+          "correctIndex": 0,
+          "explanation": "Sanash mumkin bo‘lgan otlar bilan many ishlatiladi."
+        }
+      ]
+    },
+    {
+      "day": 33,
+      "level": "A2",
+      "title": "Uncountable nouns",
+      "explanation": "Sanalmaydigan otlar bilan much ishlatiladi.",
+      "exercises": [
+        {
+          "question": "How ___ water?",
+          "options": [
+            "many",
+            "much",
+            "few"
+          ],
+          "correctIndex": 1,
+          "explanation": "Sanalmaydigan otlar bilan much ishlatiladi."
+        }
+      ]
+    },
+    {
+      "day": 34,
+      "level": "A2",
+      "title": "Past Continuous",
+      "explanation": "Was/were + ing o‘tmishda davom etayotgan ish.",
+      "exercises": [
+        {
+          "question": "I ___ reading at noon.",
+          "options": [
+            "was",
+            "were",
+            "am"
+          ],
+          "correctIndex": 0,
+          "explanation": "Was/were + ing o‘tmishda davom etayotgan ish."
+        }
+      ]
+    },
+    {
+      "day": 35,
+      "level": "A2",
+      "title": "Object pronouns",
+      "explanation": "Me, you, him, her, us, them to‘ldiruvchi olmoshlardir.",
+      "exercises": [
+        {
+          "question": "I know Ali. I know ___.",
+          "options": [
+            "he",
+            "him",
+            "his"
+          ],
+          "correctIndex": 1,
+          "explanation": "Me, you, him, her, us, them to‘ldiruvchi olmoshlardir."
+        }
+      ]
+    },
+    {
+      "day": 36,
+      "level": "A2",
+      "title": "Possessive pronouns",
+      "explanation": "Mine — meniki, yours — sizniki.",
+      "exercises": [
+        {
+          "question": "This book is ___. (meniki)",
+          "options": [
+            "mine",
+            "my",
+            "me"
+          ],
+          "correctIndex": 0,
+          "explanation": "Mine — meniki, yours — sizniki."
+        }
+      ]
+    },
+    {
+      "day": 37,
+      "level": "A2",
+      "title": "First conditional",
+      "explanation": "If + present simple, will + verb.",
+      "exercises": [
+        {
+          "question": "If it rains, I ___ stay home.",
+          "options": [
+            "would",
+            "will",
+            "was"
+          ],
+          "correctIndex": 1,
+          "explanation": "If + present simple, will + verb."
+        }
+      ]
+    },
+    {
+      "day": 38,
+      "level": "A2",
+      "title": "Too va enough",
+      "explanation": "Too — haddan tashqari, enough — yetarli.",
+      "exercises": [
+        {
+          "question": "This bag is ___ heavy to carry.",
+          "options": [
+            "too",
+            "enough",
+            "many"
+          ],
+          "correctIndex": 0,
+          "explanation": "Too — haddan tashqari, enough — yetarli."
+        }
+      ]
+    },
+    {
+      "day": 39,
+      "level": "A2",
+      "title": "Relative clauses",
+      "explanation": "Who odamga, which narsaga nisbatan ishlatiladi.",
+      "exercises": [
+        {
+          "question": "A person ___ teaches.",
+          "options": [
+            "which",
+            "who",
+            "where"
+          ],
+          "correctIndex": 1,
+          "explanation": "Who odamga, which narsaga nisbatan ishlatiladi."
+        }
+      ]
+    },
+    {
+      "day": 40,
+      "level": "B1",
+      "title": "Passive voice",
+      "explanation": "Majhul nisbat: be + past participle.",
+      "exercises": [
+        {
+          "question": "The letter was ___ yesterday.",
+          "options": [
+            "sent",
+            "send",
+            "sending"
+          ],
+          "correctIndex": 0,
+          "explanation": "Majhul nisbat: be + past participle."
+        }
+      ]
+    },
+    {
+      "day": 41,
+      "level": "B1",
+      "title": "Second conditional",
+      "explanation": "If + past simple, would + verb: faraziy holat.",
+      "exercises": [
+        {
+          "question": "If I had time, I ___ travel.",
+          "options": [
+            "will",
+            "would",
+            "am"
+          ],
+          "correctIndex": 1,
+          "explanation": "If + past simple, would + verb: faraziy holat."
+        }
+      ]
+    },
+    {
+      "day": 42,
+      "level": "B1",
+      "title": "Reported speech",
+      "explanation": "O‘tgan zamondagi xabarni bilvosita ifodalashda zamon ko‘pincha orqaga siljiydi.",
+      "exercises": [
+        {
+          "question": "He said he ___ tired.",
+          "options": [
+            "was",
+            "is being",
+            "be"
+          ],
+          "correctIndex": 0,
+          "explanation": "O‘tgan zamondagi xabarni bilvosita ifodalashda zamon ko‘pincha orqaga siljiydi."
+        }
+      ]
+    },
+    {
+      "day": 43,
+      "level": "B1",
+      "title": "Past Perfect",
+      "explanation": "Had + past participle oldinroq tugagan ishni bildiradi.",
+      "exercises": [
+        {
+          "question": "She had ___ before I arrived.",
+          "options": [
+            "leave",
+            "left",
+            "leaving"
+          ],
+          "correctIndex": 1,
+          "explanation": "Had + past participle oldinroq tugagan ishni bildiradi."
+        }
+      ]
+    },
+    {
+      "day": 44,
+      "level": "B1",
+      "title": "Used to",
+      "explanation": "O‘tmishdagi odat: used to + fe’l.",
+      "exercises": [
+        {
+          "question": "I used to ___ football.",
+          "options": [
+            "play",
+            "played",
+            "playing"
+          ],
+          "correctIndex": 0,
+          "explanation": "O‘tmishdagi odat: used to + fe’l."
+        }
+      ]
+    },
+    {
+      "day": 45,
+      "level": "B1",
+      "title": "Gerunds",
+      "explanation": "Enjoy fe’lidan keyin -ing shakli keladi.",
+      "exercises": [
+        {
+          "question": "I enjoy ___.",
+          "options": [
+            "read",
+            "reading",
+            "to read"
+          ],
+          "correctIndex": 1,
+          "explanation": "Enjoy fe’lidan keyin -ing shakli keladi."
+        }
+      ]
+    },
+    {
+      "day": 46,
+      "level": "B1",
+      "title": "Infinitives",
+      "explanation": "Decide fe’lidan keyin to + fe’l keladi.",
+      "exercises": [
+        {
+          "question": "We decided ___ home.",
+          "options": [
+            "to go",
+            "going",
+            "went"
+          ],
+          "correctIndex": 0,
+          "explanation": "Decide fe’lidan keyin to + fe’l keladi."
+        }
+      ]
+    },
+    {
+      "day": 47,
+      "level": "B1",
+      "title": "Question tags",
+      "explanation": "Tasdiq gapdan keyin odatda inkor so‘roq qo‘shimchasi.",
+      "exercises": [
+        {
+          "question": "You are ready, ___?",
+          "options": [
+            "are you",
+            "aren't you",
+            "do you"
+          ],
+          "correctIndex": 1,
+          "explanation": "Tasdiq gapdan keyin odatda inkor so‘roq qo‘shimchasi."
+        }
+      ]
+    },
+    {
+      "day": 48,
+      "level": "B2",
+      "title": "Third conditional",
+      "explanation": "If + past perfect, would have + participle: amalga oshmagan o‘tmish.",
+      "exercises": [
+        {
+          "question": "If I had studied, I would have ___.",
+          "options": [
+            "passed",
+            "pass",
+            "passing"
+          ],
+          "correctIndex": 0,
+          "explanation": "If + past perfect, would have + participle: amalga oshmagan o‘tmish."
+        }
+      ]
+    },
+    {
+      "day": 49,
+      "level": "B2",
+      "title": "Future Perfect",
+      "explanation": "Will have + participle kelajakdagi muddatgacha tugallanishni bildiradi.",
+      "exercises": [
+        {
+          "question": "By Friday, I will have ___ it.",
+          "options": [
+            "finish",
+            "finished",
+            "finishing"
+          ],
+          "correctIndex": 1,
+          "explanation": "Will have + participle kelajakdagi muddatgacha tugallanishni bildiradi."
+        }
+      ]
+    },
+    {
+      "day": 50,
+      "level": "B2",
+      "title": "Modal deduction",
+      "explanation": "Must have + participle o‘tmish haqidagi kuchli taxmin.",
+      "exercises": [
+        {
+          "question": "He must have ___ the train.",
+          "options": [
+            "missed",
+            "miss",
+            "missing"
+          ],
+          "correctIndex": 0,
+          "explanation": "Must have + participle o‘tmish haqidagi kuchli taxmin."
+        }
+      ]
+    },
+    {
+      "day": 51,
+      "level": "B2",
+      "title": "Inversion",
+      "explanation": "Never kabi inkor ravish boshida kelsa, yordamchi fe’l egadan oldin keladi.",
+      "exercises": [
+        {
+          "question": "Never ___ I seen this.",
+          "options": [
+            "I have",
+            "have",
+            "has"
+          ],
+          "correctIndex": 1,
+          "explanation": "Never kabi inkor ravish boshida kelsa, yordamchi fe’l egadan oldin keladi."
+        }
+      ]
+    },
+    {
+      "day": 52,
+      "level": "B2",
+      "title": "Wish",
+      "explanation": "Wish + past simple hozirgi holatga zid istakni bildiradi.",
+      "exercises": [
+        {
+          "question": "I wish I ___ more time.",
+          "options": [
+            "had",
+            "have",
+            "having"
+          ],
+          "correctIndex": 0,
+          "explanation": "Wish + past simple hozirgi holatga zid istakni bildiradi."
+        }
+      ]
+    },
+    {
+      "day": 53,
+      "level": "B2",
+      "title": "Concession",
+      "explanation": "Although qarama-qarshi fikrlarni bog‘laydi.",
+      "exercises": [
+        {
+          "question": "___ it rained, we went out.",
+          "options": [
+            "Because of",
+            "Although",
+            "Despite of"
+          ],
+          "correctIndex": 1,
+          "explanation": "Although qarama-qarshi fikrlarni bog‘laydi."
+        }
+      ]
+    },
+    {
+      "day": 54,
+      "level": "B2",
+      "title": "Causative",
+      "explanation": "Have + object + participle xizmatni boshqa odam bajarishini bildiradi.",
+      "exercises": [
+        {
+          "question": "I had my phone ___.",
+          "options": [
+            "repaired",
+            "repair",
+            "repairing"
+          ],
+          "correctIndex": 0,
+          "explanation": "Have + object + participle xizmatni boshqa odam bajarishini bildiradi."
+        }
+      ]
+    },
+    {
+      "day": 55,
+      "level": "B2",
+      "title": "Participle clauses",
+      "explanation": "Having + participle oldin bajarilgan ishni ifodalaydi.",
+      "exercises": [
+        {
+          "question": "Having ___ the work, she left.",
+          "options": [
+            "finish",
+            "finished",
+            "finishing"
+          ],
+          "correctIndex": 1,
+          "explanation": "Having + participle oldin bajarilgan ishni ifodalaydi."
+        }
+      ]
+    },
+    {
+      "day": 56,
+      "level": "C1",
+      "title": "Formal register",
+      "explanation": "Formal yozuvda norasmiy qisqartmalardan qochish mumkin.",
+      "exercises": [
+        {
+          "question": "Which is more formal?",
+          "options": [
+            "I would appreciate your assistance.",
+            "Help me out.",
+            "Gimme a hand."
+          ],
+          "correctIndex": 0,
+          "explanation": "Formal yozuvda norasmiy qisqartmalardan qochish mumkin."
+        }
+      ]
+    },
+    {
+      "day": 57,
+      "level": "C1",
+      "title": "Hedging",
+      "explanation": "May va appears to fikrni ehtiyotkor ifodalaydi.",
+      "exercises": [
+        {
+          "question": "The evidence ___ suggest a link.",
+          "options": [
+            "may",
+            "must always",
+            "never can"
+          ],
+          "correctIndex": 0,
+          "explanation": "May va appears to fikrni ehtiyotkor ifodalaydi."
+        }
+      ]
+    },
+    {
+      "day": 58,
+      "level": "C1",
+      "title": "Nominalisation",
+      "explanation": "Fe’lni otga aylantirish: analyse — analysis.",
+      "exercises": [
+        {
+          "question": "The ___ of the data took hours.",
+          "options": [
+            "analysis",
+            "analyse",
+            "analysing it"
+          ],
+          "correctIndex": 0,
+          "explanation": "Fe’lni otga aylantirish: analyse — analysis."
+        }
+      ]
+    },
+    {
+      "day": 59,
+      "level": "C1",
+      "title": "Cleft sentences",
+      "explanation": "It was ... that konstruksiyasi urg‘u beradi.",
+      "exercises": [
+        {
+          "question": "It was yesterday ___ we met.",
+          "options": [
+            "that",
+            "what",
+            "which it"
+          ],
+          "correctIndex": 0,
+          "explanation": "It was ... that konstruksiyasi urg‘u beradi."
+        }
+      ]
+    },
+    {
+      "day": 60,
+      "level": "C1",
+      "title": "Academic connectors",
+      "explanation": "Nevertheless qarama-qarshi fikrni bog‘laydi.",
+      "exercises": [
+        {
+          "question": "It was difficult. ___, we succeeded.",
+          "options": [
+            "Nevertheless",
+            "For example",
+            "Similarly"
+          ],
+          "correctIndex": 0,
+          "explanation": "Nevertheless qarama-qarshi fikrni bog‘laydi."
+        }
+      ]
+    },
+    {
+      "day": 61,
+      "level": "C1",
+      "title": "Paraphrasing",
+      "explanation": "Mazmunni saqlab, boshqa so‘zlar bilan ifodalash.",
+      "exercises": [
+        {
+          "question": "A synonym for significant in academic writing?",
+          "options": [
+            "Substantial",
+            "Tiny",
+            "Unrelated"
+          ],
+          "correctIndex": 0,
+          "explanation": "Mazmunni saqlab, boshqa so‘zlar bilan ifodalash."
+        }
+      ]
+    },
+    {
+      "day": 62,
+      "level": "C1",
+      "title": "Critical reading",
+      "explanation": "Da’vo va dalilni ajratish kerak.",
+      "exercises": [
+        {
+          "question": "Which best supports a factual claim?",
+          "options": [
+            "Relevant verified evidence",
+            "An unrelated opinion",
+            "A repeated slogan"
+          ],
+          "correctIndex": 0,
+          "explanation": "Da’vo va dalilni ajratish kerak."
+        }
+      ]
+    },
+    {
+      "day": 63,
+      "level": "C1",
+      "title": "IELTS writing structure",
+      "explanation": "Paragrafda asosiy fikr, izoh va dalil bo‘lishi foydali.",
+      "exercises": [
+        {
+          "question": "What should a topic sentence introduce?",
+          "options": [
+            "The paragraph's main idea",
+            "An unrelated detail",
+            "Only a greeting"
+          ],
+          "correctIndex": 0,
+          "explanation": "Paragrafda asosiy fikr, izoh va dalil bo‘lishi foydali."
+        }
+      ]
+    },
+    {
+      "day": 64,
+      "level": "A0",
+      "title": "Salomlashuv dialogi",
+      "explanation": "How are you? — Ahvolingiz qanday?",
+      "exercises": [
+        {
+          "question": "How are you?",
+          "options": [
+            "Ahvolingiz qanday?",
+            "Ismingiz nima?",
+            "Qayerdasiz?"
+          ],
+          "correctIndex": 0,
+          "explanation": "How are you? — Ahvolingiz qanday?"
+        }
+      ]
+    },
+    {
+      "day": 65,
+      "level": "A0",
+      "title": "Ism aytish",
+      "explanation": "My name is ... — Mening ismim ...",
+      "exercises": [
+        {
+          "question": "My name ___ Ali.",
+          "options": [
+            "is",
+            "are",
+            "am"
+          ],
+          "correctIndex": 0,
+          "explanation": "My name is ... — Mening ismim ..."
+        }
+      ]
+    },
+    {
+      "day": 66,
+      "level": "A0",
+      "title": "Yosh",
+      "explanation": "I am fifteen years old — Men o‘n besh yoshdaman.",
+      "exercises": [
+        {
+          "question": "I ___ fifteen years old.",
+          "options": [
+            "am",
+            "is",
+            "have"
+          ],
+          "correctIndex": 0,
+          "explanation": "I am fifteen years old — Men o‘n besh yoshdaman."
+        }
+      ]
+    },
+    {
+      "day": 67,
+      "level": "A1",
+      "title": "Do‘konda",
+      "explanation": "How much is it? — Narxi qancha?",
+      "exercises": [
+        {
+          "question": "Narxi qancha?",
+          "options": [
+            "How much is it?",
+            "Where is it?",
+            "Who is it?"
+          ],
+          "correctIndex": 0,
+          "explanation": "How much is it? — Narxi qancha?"
+        }
+      ]
+    },
+    {
+      "day": 68,
+      "level": "A1",
+      "title": "Yo‘l so‘rash",
+      "explanation": "Where is the station? — Bekat qayerda?",
+      "exercises": [
+        {
+          "question": "Bekat qayerda?",
+          "options": [
+            "Where is the station?",
+            "When is lunch?",
+            "What is your name?"
+          ],
+          "correctIndex": 0,
+          "explanation": "Where is the station? — Bekat qayerda?"
+        }
+      ]
+    },
+    {
+      "day": 69,
+      "level": "A1",
+      "title": "Ob-havo",
+      "explanation": "It is raining — Yomg‘ir yog‘moqda.",
+      "exercises": [
+        {
+          "question": "It is ___ outside. (yomg‘ir)",
+          "options": [
+            "raining",
+            "reading",
+            "running"
+          ],
+          "correctIndex": 0,
+          "explanation": "It is raining — Yomg‘ir yog‘moqda."
+        }
+      ]
+    },
+    {
+      "day": 70,
+      "level": "A2",
+      "title": "Taklif",
+      "explanation": "Would you like ...? muloyim taklif bildiradi.",
+      "exercises": [
+        {
+          "question": "Would you ___ some tea?",
+          "options": [
+            "like",
+            "likes",
+            "liked"
+          ],
+          "correctIndex": 0,
+          "explanation": "Would you like ...? muloyim taklif bildiradi."
+        }
+      ]
+    },
+    {
+      "day": 71,
+      "level": "A2",
+      "title": "Kechirim",
+      "explanation": "I am sorry for being late — Kechikkanim uchun uzr.",
+      "exercises": [
+        {
+          "question": "I am sorry ___ being late.",
+          "options": [
+            "for",
+            "at",
+            "on"
+          ],
+          "correctIndex": 0,
+          "explanation": "I am sorry for being late — Kechikkanim uchun uzr."
+        }
+      ]
+    },
+    {
+      "day": 72,
+      "level": "B1",
+      "title": "Fikr bildirish",
+      "explanation": "In my opinion — mening fikrimcha.",
+      "exercises": [
+        {
+          "question": "___ my opinion, it is useful.",
+          "options": [
+            "In",
+            "At",
+            "On"
+          ],
+          "correctIndex": 0,
+          "explanation": "In my opinion — mening fikrimcha."
+        }
+      ]
+    },
+    {
+      "day": 73,
+      "level": "B1",
+      "title": "Sabab va natija",
+      "explanation": "Therefore — shuning uchun.",
+      "exercises": [
+        {
+          "question": "It was late; ___, we left.",
+          "options": [
+            "therefore",
+            "although",
+            "unless"
+          ],
+          "correctIndex": 0,
+          "explanation": "Therefore — shuning uchun."
+        }
+      ]
+    },
+    {
+      "day": 74,
+      "level": "B2",
+      "title": "Dalil keltirish",
+      "explanation": "For instance — masalan.",
+      "exercises": [
+        {
+          "question": "Which introduces an example?",
+          "options": [
+            "For instance",
+            "Nevertheless",
+            "Otherwise"
+          ],
+          "correctIndex": 0,
+          "explanation": "For instance — masalan."
+        }
+      ]
+    },
+    {
+      "day": 75,
+      "level": "B2",
+      "title": "Xulosa",
+      "explanation": "Overall — umumiy xulosa bildirish uchun.",
+      "exercises": [
+        {
+          "question": "Which introduces a summary?",
+          "options": [
+            "Overall",
+            "Meanwhile",
+            "Unless"
+          ],
+          "correctIndex": 0,
+          "explanation": "Overall — umumiy xulosa bildirish uchun."
+        }
+      ]
+    },
+    {
+      "day": 76,
+      "level": "A1",
+      "title": "Present simple",
+      "explanation": "He, she, it bilan odatda fe’lga -s qo‘shiladi.",
+      "exercises": [
+        {
+          "question": "She ___ every morning.",
+          "options": [
+            "walks",
+            "walk",
+            "walking"
+          ],
+          "correctIndex": 0,
+          "explanation": "He, she, it bilan odatda fe’lga -s qo‘shiladi."
+        }
+      ]
+    },
+    {
+      "day": 77,
+      "level": "A1",
+      "title": "Questions",
+      "explanation": "Do va does hozirgi oddiy zamonda savol yasaydi.",
+      "exercises": [
+        {
+          "question": "___ you like music?",
+          "options": [
+            "Do",
+            "Does",
+            "Is"
+          ],
+          "correctIndex": 0,
+          "explanation": "Do va does hozirgi oddiy zamonda savol yasaydi."
+        }
+      ]
+    },
+    {
+      "day": 78,
+      "level": "A1",
+      "title": "Negatives",
+      "explanation": "Does not dan keyin fe’lning asosiy shakli keladi.",
+      "exercises": [
+        {
+          "question": "He does not ___ coffee.",
+          "options": [
+            "drink",
+            "drinks",
+            "drinking"
+          ],
+          "correctIndex": 0,
+          "explanation": "Does not dan keyin fe’lning asosiy shakli keladi."
+        }
+      ]
+    },
+    {
+      "day": 79,
+      "level": "A1",
+      "title": "Possessives",
+      "explanation": "Their — ularning.",
+      "exercises": [
+        {
+          "question": "They live with ___ parents.",
+          "options": [
+            "their",
+            "his",
+            "our"
+          ],
+          "correctIndex": 0,
+          "explanation": "Their — ularning."
+        }
+      ]
+    },
+    {
+      "day": 80,
+      "level": "A1",
+      "title": "Can",
+      "explanation": "Can dan keyin asosiy fe’l keladi.",
+      "exercises": [
+        {
+          "question": "She can ___ well.",
+          "options": [
+            "swim",
+            "swims",
+            "swimming"
+          ],
+          "correctIndex": 0,
+          "explanation": "Can dan keyin asosiy fe’l keladi."
+        }
+      ]
+    },
+    {
+      "day": 81,
+      "level": "A1",
+      "title": "Directions",
+      "explanation": "Turn left — chapga buriling.",
+      "exercises": [
+        {
+          "question": "Chapga buriling.",
+          "options": [
+            "Turn left",
+            "Turn right",
+            "Go back"
+          ],
+          "correctIndex": 0,
+          "explanation": "Turn left — chapga buriling."
+        }
+      ]
+    },
+    {
+      "day": 82,
+      "level": "A1",
+      "title": "Shopping",
+      "explanation": "How much narxni so‘rash uchun ishlatiladi.",
+      "exercises": [
+        {
+          "question": "___ is this shirt?",
+          "options": [
+            "How much",
+            "How many",
+            "How old"
+          ],
+          "correctIndex": 0,
+          "explanation": "How much narxni so‘rash uchun ishlatiladi."
+        }
+      ]
+    },
+    {
+      "day": 83,
+      "level": "A1",
+      "title": "Weather",
+      "explanation": "Cloudy — bulutli.",
+      "exercises": [
+        {
+          "question": "The sky is full of clouds. It is ___.",
+          "options": [
+            "cloudy",
+            "sunny",
+            "dry"
+          ],
+          "correctIndex": 0,
+          "explanation": "Cloudy — bulutli."
+        }
+      ]
+    },
+    {
+      "day": 84,
+      "level": "A1",
+      "title": "Present continuous",
+      "explanation": "Am/is/are + fe’l-ing hozir davom etayotgan ishni bildiradi.",
+      "exercises": [
+        {
+          "question": "They ___ studying now.",
+          "options": [
+            "are",
+            "is",
+            "am"
+          ],
+          "correctIndex": 0,
+          "explanation": "Am/is/are + fe’l-ing hozir davom etayotgan ishni bildiradi."
+        }
+      ]
+    },
+    {
+      "day": 85,
+      "level": "A1",
+      "title": "Past simple",
+      "explanation": "Go fe’lining o‘tgan zamoni went.",
+      "exercises": [
+        {
+          "question": "Yesterday I ___ home.",
+          "options": [
+            "went",
+            "go",
+            "going"
+          ],
+          "correctIndex": 0,
+          "explanation": "Go fe’lining o‘tgan zamoni went."
+        }
+      ]
+    },
+    {
+      "day": 86,
+      "level": "A1",
+      "title": "Future plans",
+      "explanation": "Be going to rejalashtirilgan ishni bildiradi.",
+      "exercises": [
+        {
+          "question": "I am going to ___ tomorrow.",
+          "options": [
+            "study",
+            "studied",
+            "studies"
+          ],
+          "correctIndex": 0,
+          "explanation": "Be going to rejalashtirilgan ishni bildiradi."
+        }
+      ]
+    },
+    {
+      "day": 87,
+      "level": "A1",
+      "title": "Prepositions",
+      "explanation": "At aniq vaqt bilan ishlatiladi.",
+      "exercises": [
+        {
+          "question": "We meet ___ six.",
+          "options": [
+            "at",
+            "on",
+            "in"
+          ],
+          "correctIndex": 0,
+          "explanation": "At aniq vaqt bilan ishlatiladi."
+        }
+      ]
+    },
+    {
+      "day": 88,
+      "level": "A1",
+      "title": "Frequency",
+      "explanation": "Usually — odatda.",
+      "exercises": [
+        {
+          "question": "I ___ walk to school. (odatda)",
+          "options": [
+            "usually",
+            "never",
+            "tomorrow"
+          ],
+          "correctIndex": 0,
+          "explanation": "Usually — odatda."
+        }
+      ]
+    },
+    {
+      "day": 89,
+      "level": "A1",
+      "title": "Descriptions",
+      "explanation": "Tall — baland bo‘yli.",
+      "exercises": [
+        {
+          "question": "A person who is not short is ___.",
+          "options": [
+            "tall",
+            "cold",
+            "young"
+          ],
+          "correctIndex": 0,
+          "explanation": "Tall — baland bo‘yli."
+        }
+      ]
+    },
+    {
+      "day": 90,
+      "level": "A1",
+      "title": "Travel",
+      "explanation": "Return ticket — borish va qaytish chiptasi.",
+      "exercises": [
+        {
+          "question": "Which ticket includes the journey back?",
+          "options": [
+            "Return ticket",
+            "Single ticket",
+            "Bus stop"
+          ],
+          "correctIndex": 0,
+          "explanation": "Return ticket — borish va qaytish chiptasi."
+        }
+      ]
+    },
+    {
+      "day": 91,
+      "level": "A1",
+      "title": "At the café",
+      "explanation": "I would like ... muloyim buyurtma berish uchun ishlatiladi.",
+      "exercises": [
+        {
+          "question": "I would like ___ tea.",
+          "options": [
+            "some",
+            "many",
+            "any"
+          ],
+          "correctIndex": 0,
+          "explanation": "I would like ... muloyim buyurtma berish uchun ishlatiladi."
+        },
+        {
+          "question": "Could I have the menu, please?",
+          "options": [
+            "Menyuni so‘rash",
+            "Hisobni so‘rash",
+            "Yo‘l so‘rash"
+          ],
+          "correctIndex": 0,
+          "explanation": "Menyuni so‘rash"
+        }
+      ]
+    },
+    {
+      "day": 92,
+      "level": "A1",
+      "title": "Appointments",
+      "explanation": "On kunlar bilan, at aniq soat bilan ishlatiladi.",
+      "exercises": [
+        {
+          "question": "See you ___ Monday.",
+          "options": [
+            "on",
+            "at",
+            "in"
+          ],
+          "correctIndex": 0,
+          "explanation": "On kunlar bilan, at aniq soat bilan ishlatiladi."
+        },
+        {
+          "question": "The meeting is at nine.",
+          "options": [
+            "Uchrashuv soat to‘qqizda",
+            "Uchrashuv dushanba kuni",
+            "Uchrashuv tugadi"
+          ],
+          "correctIndex": 0,
+          "explanation": "Uchrashuv soat to‘qqizda"
+        }
+      ]
+    },
+    {
+      "day": 93,
+      "level": "A1",
+      "title": "Asking for help",
+      "explanation": "Could you ...? muloyim iltimos bildiradi.",
+      "exercises": [
+        {
+          "question": "Could you ___ me?",
+          "options": [
+            "help",
+            "helps",
+            "helping"
+          ],
+          "correctIndex": 0,
+          "explanation": "Could you ...? muloyim iltimos bildiradi."
+        },
+        {
+          "question": "Could you repeat that?",
+          "options": [
+            "Qaytarib ayta olasizmi?",
+            "Qayerga borasiz?",
+            "Bu qancha?"
+          ],
+          "correctIndex": 0,
+          "explanation": "Qaytarib ayta olasizmi?"
+        }
+      ]
+    },
+    {
+      "day": 94,
+      "level": "A1",
+      "title": "Food quantities",
+      "explanation": "How many sanaladigan, how much sanalmaydigan otlar bilan ishlatiladi.",
+      "exercises": [
+        {
+          "question": "How ___ apples do we need?",
+          "options": [
+            "many",
+            "much",
+            "any"
+          ],
+          "correctIndex": 0,
+          "explanation": "How many sanaladigan, how much sanalmaydigan otlar bilan ishlatiladi."
+        },
+        {
+          "question": "How much water do we need?",
+          "options": [
+            "Qancha suv kerak?",
+            "Nechta olma kerak?",
+            "Suv qayerda?"
+          ],
+          "correctIndex": 0,
+          "explanation": "Qancha suv kerak?"
+        }
+      ]
+    },
+    {
+      "day": 95,
+      "level": "A1",
+      "title": "Invitations",
+      "explanation": "Would you like to + fe’l taklif bildiradi.",
+      "exercises": [
+        {
+          "question": "Would you like to ___ us?",
+          "options": [
+            "join",
+            "joins",
+            "joining"
+          ],
+          "correctIndex": 0,
+          "explanation": "Would you like to + fe’l taklif bildiradi."
+        },
+        {
+          "question": "Sorry, I cannot come.",
+          "options": [
+            "Uzr, kela olmayman",
+            "Albatta kelaman",
+            "Men shu yerdaman"
+          ],
+          "correctIndex": 0,
+          "explanation": "Uzr, kela olmayman"
+        }
+      ]
+    },
+    {
+      "day": 96,
+      "level": "A1",
+      "title": "Personal information",
+      "explanation": "Where do you live? yashash joyini so‘raydi.",
+      "exercises": [
+        {
+          "question": "Where ___ you live?",
+          "options": [
+            "do",
+            "does",
+            "are"
+          ],
+          "correctIndex": 0,
+          "explanation": "Where do you live? yashash joyini so‘raydi."
+        },
+        {
+          "question": "I live in a small town.",
+          "options": [
+            "Men kichik shaharda yashayman",
+            "Men shaharga ketyapman",
+            "Men shaharda ishladim"
+          ],
+          "correctIndex": 0,
+          "explanation": "Men kichik shaharda yashayman"
+        }
+      ]
+    },
+    {
+      "day": 97,
+      "level": "A1",
+      "title": "Hobbies",
+      "explanation": "Like + fe’l-ing yoqtirgan mashg‘ulotni bildiradi.",
+      "exercises": [
+        {
+          "question": "I like ___ books.",
+          "options": [
+            "reading",
+            "reads",
+            "readed"
+          ],
+          "correctIndex": 0,
+          "explanation": "Like + fe’l-ing yoqtirgan mashg‘ulotni bildiradi."
+        },
+        {
+          "question": "What do you do in your free time?",
+          "options": [
+            "Bo‘sh vaqtingizda nima qilasiz?",
+            "Soat necha?",
+            "Qayerda yashaysiz?"
+          ],
+          "correctIndex": 0,
+          "explanation": "Bo‘sh vaqtingizda nima qilasiz?"
+        }
+      ]
+    },
+    {
+      "day": 98,
+      "level": "A1",
+      "title": "Simple messages",
+      "explanation": "See you at six — soat oltida ko‘rishamiz.",
+      "exercises": [
+        {
+          "question": "See you ___ six.",
+          "options": [
+            "at",
+            "on",
+            "in"
+          ],
+          "correctIndex": 0,
+          "explanation": "See you at six — soat oltida ko‘rishamiz."
+        },
+        {
+          "question": "Thanks for your message.",
+          "options": [
+            "Xabaringiz uchun rahmat",
+            "Xabar yuboring",
+            "Kechirasiz"
+          ],
+          "correctIndex": 0,
+          "explanation": "Xabaringiz uchun rahmat"
+        }
+      ]
+    },
+    {
+      "day": 99,
+      "level": "A1",
+      "title": "Classroom instructions",
+      "explanation": "Open, close, listen kabi asosiy fe’llar ko‘rsatma beradi.",
+      "exercises": [
+        {
+          "question": "___ your book, please.",
+          "options": [
+            "Open",
+            "Opens",
+            "Opened"
+          ],
+          "correctIndex": 0,
+          "explanation": "Open, close, listen kabi asosiy fe’llar ko‘rsatma beradi."
+        },
+        {
+          "question": "Listen and repeat.",
+          "options": [
+            "Tinglang va takrorlang",
+            "Yozing va o‘qing",
+            "Kitobni yoping"
+          ],
+          "correctIndex": 0,
+          "explanation": "Tinglang va takrorlang"
+        }
+      ]
+    },
+    {
+      "day": 100,
+      "level": "A1",
+      "title": "Prices",
+      "explanation": "How much is this? bitta narsaning narxini so‘raydi.",
+      "exercises": [
+        {
+          "question": "How much ___ these shoes?",
+          "options": [
+            "are",
+            "is",
+            "am"
+          ],
+          "correctIndex": 0,
+          "explanation": "How much is this? bitta narsaning narxini so‘raydi."
+        },
+        {
+          "question": "They are ten dollars.",
+          "options": [
+            "Ular o‘n dollar",
+            "Ular o‘nta",
+            "Ular yangi"
+          ],
+          "correctIndex": 0,
+          "explanation": "Ular o‘n dollar"
+        }
+      ]
+    },
+    {
+      "day": 101,
+      "level": "A1",
+      "title": "Weekend plans",
+      "explanation": "Going to + fe’l reja bildiradi.",
+      "exercises": [
+        {
+          "question": "I am going to ___ my aunt.",
+          "options": [
+            "visit",
+            "visited",
+            "visits"
+          ],
+          "correctIndex": 0,
+          "explanation": "Going to + fe’l reja bildiradi."
+        },
+        {
+          "question": "Are you free on Sunday?",
+          "options": [
+            "Yakshanba kuni bo‘shmisiz?",
+            "Yakshanba kuni ishladingizmi?",
+            "Bugun dushanbami?"
+          ],
+          "correctIndex": 0,
+          "explanation": "Yakshanba kuni bo‘shmisiz?"
+        }
+      ]
+    },
+    {
+      "day": 102,
+      "level": "A1",
+      "title": "Yesterday",
+      "explanation": "Did dan keyin asosiy fe’l keladi.",
+      "exercises": [
+        {
+          "question": "Did you ___ the film?",
+          "options": [
+            "watch",
+            "watched",
+            "watching"
+          ],
+          "correctIndex": 0,
+          "explanation": "Did dan keyin asosiy fe’l keladi."
+        },
+        {
+          "question": "I stayed at home yesterday.",
+          "options": [
+            "Kecha uyda qoldim",
+            "Bugun uyga boraman",
+            "Men uy sotib oldim"
+          ],
+          "correctIndex": 0,
+          "explanation": "Kecha uyda qoldim"
+        }
+      ]
+    },
+    {
+      "day": 103,
+      "level": "A1",
+      "title": "Comparisons",
+      "explanation": "Qisqa sifatlarda -er + than taqqoslash bildiradi.",
+      "exercises": [
+        {
+          "question": "This bag is cheaper ___ that one.",
+          "options": [
+            "than",
+            "then",
+            "as"
+          ],
+          "correctIndex": 0,
+          "explanation": "Qisqa sifatlarda -er + than taqqoslash bildiradi."
+        },
+        {
+          "question": "The blue bag is smaller.",
+          "options": [
+            "Ko‘k sumka kichikroq",
+            "Ko‘k sumka qimmatroq",
+            "Sumka yangi"
+          ],
+          "correctIndex": 0,
+          "explanation": "Ko‘k sumka kichikroq"
+        }
+      ]
+    },
+    {
+      "day": 104,
+      "level": "A1",
+      "title": "Transport",
+      "explanation": "By bus transport usulini bildiradi.",
+      "exercises": [
+        {
+          "question": "I go to school ___ bus.",
+          "options": [
+            "by",
+            "at",
+            "on"
+          ],
+          "correctIndex": 0,
+          "explanation": "By bus transport usulini bildiradi."
+        },
+        {
+          "question": "When does the train leave?",
+          "options": [
+            "Poyezd qachon jo‘naydi?",
+            "Poyezd qayerda?",
+            "Chipta qancha?"
+          ],
+          "correctIndex": 0,
+          "explanation": "Poyezd qachon jo‘naydi?"
+        }
+      ]
+    },
+    {
+      "day": 105,
+      "level": "A1",
+      "title": "Clarification",
+      "explanation": "Could you say that again? takrorlashni so‘raydi.",
+      "exercises": [
+        {
+          "question": "Could you speak more ___?",
+          "options": [
+            "slowly",
+            "slow",
+            "slowerly"
+          ],
+          "correctIndex": 0,
+          "explanation": "Could you say that again? takrorlashni so‘raydi."
+        },
+        {
+          "question": "I do not understand.",
+          "options": [
+            "Tushunmadim",
+            "Roziman",
+            "Bilaman"
+          ],
+          "correctIndex": 0,
+          "explanation": "Tushunmadim"
+        }
+      ]
+    },
+    {
+      "day": 106,
+      "level": "A2",
+      "title": "Past experiences",
+      "explanation": "Past simple tugagan voqealarni tasvirlaydi.",
+      "exercises": [
+        {
+          "question": "Last weekend we ___ a museum.",
+          "options": [
+            "visited",
+            "visit",
+            "visiting"
+          ],
+          "correctIndex": 0,
+          "explanation": "Past simple tugagan voqealarni tasvirlaydi."
+        },
+        {
+          "question": "We enjoyed the exhibition.",
+          "options": [
+            "Ko‘rgazma bizga yoqdi",
+            "Ko‘rgazma yopildi",
+            "Biz ko‘rgazma ochdik"
+          ],
+          "correctIndex": 0,
+          "explanation": "Ko‘rgazma bizga yoqdi"
+        }
+      ]
+    },
+    {
+      "day": 107,
+      "level": "A2",
+      "title": "Making arrangements",
+      "explanation": "Shall we ...? birgalikdagi rejani taklif qiladi.",
+      "exercises": [
+        {
+          "question": "Shall we ___ at the library?",
+          "options": [
+            "meet",
+            "met",
+            "meeting"
+          ],
+          "correctIndex": 0,
+          "explanation": "Shall we ...? birgalikdagi rejani taklif qiladi."
+        },
+        {
+          "question": "That works for me.",
+          "options": [
+            "Bu menga mos",
+            "Men ishlayapman",
+            "Bu buzilgan"
+          ],
+          "correctIndex": 0,
+          "explanation": "Bu menga mos"
+        }
+      ]
+    },
+    {
+      "day": 108,
+      "level": "A2",
+      "title": "Giving directions",
+      "explanation": "First, then, next ketma-ketlikni bildiradi.",
+      "exercises": [
+        {
+          "question": "First turn left, ___ go straight.",
+          "options": [
+            "then",
+            "than",
+            "because"
+          ],
+          "correctIndex": 0,
+          "explanation": "First, then, next ketma-ketlikni bildiradi."
+        },
+        {
+          "question": "The library is opposite the park.",
+          "options": [
+            "Kutubxona bog‘ qarshisida",
+            "Kutubxona bog‘ ichida",
+            "Bog‘ yopiq"
+          ],
+          "correctIndex": 0,
+          "explanation": "Kutubxona bog‘ qarshisida"
+        }
+      ]
+    },
+    {
+      "day": 109,
+      "level": "A2",
+      "title": "Describing places",
+      "explanation": "There are ko‘plikdagi narsalar mavjudligini bildiradi.",
+      "exercises": [
+        {
+          "question": "There ___ two shops nearby.",
+          "options": [
+            "are",
+            "is",
+            "am"
+          ],
+          "correctIndex": 0,
+          "explanation": "There are ko‘plikdagi narsalar mavjudligini bildiradi."
+        },
+        {
+          "question": "The street is quiet but busy in the morning.",
+          "options": [
+            "Ko‘cha tinch, lekin ertalab gavjum",
+            "Ko‘cha doim bo‘sh",
+            "Ko‘cha ertalab yopiq"
+          ],
+          "correctIndex": 0,
+          "explanation": "Ko‘cha tinch, lekin ertalab gavjum"
+        }
+      ]
+    },
+    {
+      "day": 110,
+      "level": "A2",
+      "title": "Preferences and reasons",
+      "explanation": "Because sababni ifodalaydi.",
+      "exercises": [
+        {
+          "question": "I prefer walking ___ it is relaxing.",
+          "options": [
+            "because",
+            "but",
+            "or"
+          ],
+          "correctIndex": 0,
+          "explanation": "Because sababni ifodalaydi."
+        },
+        {
+          "question": "I like both options.",
+          "options": [
+            "Ikkala variant ham yoqadi",
+            "Hech biri yoqmaydi",
+            "Faqat bittasi bor"
+          ],
+          "correctIndex": 0,
+          "explanation": "Ikkala variant ham yoqadi"
+        }
+      ]
+    },
+    {
+      "day": 111,
+      "level": "A2",
+      "title": "Lost property",
+      "explanation": "Past simple savolida did + asosiy fe’l ishlatiladi.",
+      "exercises": [
+        {
+          "question": "Where did you ___ your bag?",
+          "options": [
+            "leave",
+            "left",
+            "leaving"
+          ],
+          "correctIndex": 0,
+          "explanation": "Past simple savolida did + asosiy fe’l ishlatiladi."
+        },
+        {
+          "question": "I left it on the bus.",
+          "options": [
+            "Uni avtobusda qoldirdim",
+            "Uni avtobusdan oldim",
+            "Avtobusni kutdim"
+          ],
+          "correctIndex": 0,
+          "explanation": "Uni avtobusda qoldirdim"
+        }
+      ]
+    },
+    {
+      "day": 112,
+      "level": "A2",
+      "title": "Travel problems",
+      "explanation": "Have to majburiyatni bildiradi.",
+      "exercises": [
+        {
+          "question": "We have to ___ another train.",
+          "options": [
+            "take",
+            "took",
+            "taking"
+          ],
+          "correctIndex": 0,
+          "explanation": "Have to majburiyatni bildiradi."
+        },
+        {
+          "question": "The train was cancelled.",
+          "options": [
+            "Poyezd qatnovi bekor qilindi",
+            "Poyezd yetib keldi",
+            "Poyezd tez yurdi"
+          ],
+          "correctIndex": 0,
+          "explanation": "Poyezd qatnovi bekor qilindi"
+        }
+      ]
+    },
+    {
+      "day": 113,
+      "level": "A2",
+      "title": "Making suggestions",
+      "explanation": "How about + fe’l-ing taklif bildiradi.",
+      "exercises": [
+        {
+          "question": "How about ___ at home?",
+          "options": [
+            "cooking",
+            "cook",
+            "cooked"
+          ],
+          "correctIndex": 0,
+          "explanation": "How about + fe’l-ing taklif bildiradi."
+        },
+        {
+          "question": "That sounds good.",
+          "options": [
+            "Yaxshi fikr ekan",
+            "Ovoz baland",
+            "Men eshitmadim"
+          ],
+          "correctIndex": 0,
+          "explanation": "Yaxshi fikr ekan"
+        }
+      ]
+    },
+    {
+      "day": 114,
+      "level": "A2",
+      "title": "Comparing services",
+      "explanation": "More + uzun sifat + than taqqoslash bildiradi.",
+      "exercises": [
+        {
+          "question": "This route is more convenient ___ the other one.",
+          "options": [
+            "than",
+            "then",
+            "that"
+          ],
+          "correctIndex": 0,
+          "explanation": "More + uzun sifat + than taqqoslash bildiradi."
+        },
+        {
+          "question": "The bus is less expensive.",
+          "options": [
+            "Avtobus arzonroq",
+            "Avtobus tezroq",
+            "Avtobus to‘la"
+          ],
+          "correctIndex": 0,
+          "explanation": "Avtobus arzonroq"
+        }
+      ]
+    },
+    {
+      "day": 115,
+      "level": "A2",
+      "title": "Describing a problem",
+      "explanation": "Something is wrong with ... muammoni ifodalaydi.",
+      "exercises": [
+        {
+          "question": "Something is wrong ___ my phone.",
+          "options": [
+            "with",
+            "at",
+            "on"
+          ],
+          "correctIndex": 0,
+          "explanation": "Something is wrong with ... muammoni ifodalaydi."
+        },
+        {
+          "question": "The screen does not work.",
+          "options": [
+            "Ekran ishlamayapti",
+            "Ekran katta",
+            "Telefon yangi"
+          ],
+          "correctIndex": 0,
+          "explanation": "Ekran ishlamayapti"
+        }
+      ]
+    },
+    {
+      "day": 116,
+      "level": "A2",
+      "title": "Giving advice",
+      "explanation": "Should + asosiy fe’l maslahat bildiradi.",
+      "exercises": [
+        {
+          "question": "You should ___ the instructions.",
+          "options": [
+            "read",
+            "reads",
+            "reading"
+          ],
+          "correctIndex": 0,
+          "explanation": "Should + asosiy fe’l maslahat bildiradi."
+        },
+        {
+          "question": "You should ask for help.",
+          "options": [
+            "Yordam so‘rashingiz kerak",
+            "Yordam berdingiz",
+            "Yordam kerak emas"
+          ],
+          "correctIndex": 0,
+          "explanation": "Yordam so‘rashingiz kerak"
+        }
+      ]
+    },
+    {
+      "day": 117,
+      "level": "A2",
+      "title": "Telling a story",
+      "explanation": "While davom etayotgan ikki hodisani bog‘laydi.",
+      "exercises": [
+        {
+          "question": "I was reading while she ___ cooking.",
+          "options": [
+            "was",
+            "were",
+            "is"
+          ],
+          "correctIndex": 0,
+          "explanation": "While davom etayotgan ikki hodisani bog‘laydi."
+        },
+        {
+          "question": "Then we went home.",
+          "options": [
+            "Keyin uyga ketdik",
+            "Avval uyda edik",
+            "Uyga bormadik"
+          ],
+          "correctIndex": 0,
+          "explanation": "Keyin uyga ketdik"
+        }
+      ]
+    },
+    {
+      "day": 118,
+      "level": "A2",
+      "title": "Future possibilities",
+      "explanation": "Might ehtimolni bildiradi.",
+      "exercises": [
+        {
+          "question": "It might ___ tomorrow.",
+          "options": [
+            "rain",
+            "rains",
+            "raining"
+          ],
+          "correctIndex": 0,
+          "explanation": "Might ehtimolni bildiradi."
+        },
+        {
+          "question": "We might arrive late.",
+          "options": [
+            "Kechroq yetib borishimiz mumkin",
+            "Biz kecha keldik",
+            "Biz albatta erta kelamiz"
+          ],
+          "correctIndex": 0,
+          "explanation": "Kechroq yetib borishimiz mumkin"
+        }
+      ]
+    },
+    {
+      "day": 119,
+      "level": "A2",
+      "title": "Making requests",
+      "explanation": "Would you mind + fe’l-ing muloyim iltimos.",
+      "exercises": [
+        {
+          "question": "Would you mind ___ the window?",
+          "options": [
+            "opening",
+            "open",
+            "opened"
+          ],
+          "correctIndex": 0,
+          "explanation": "Would you mind + fe’l-ing muloyim iltimos."
+        },
+        {
+          "question": "Of course, no problem.",
+          "options": [
+            "Albatta, muammo yo‘q",
+            "Men bilmayman",
+            "Deraza yopiq"
+          ],
+          "correctIndex": 0,
+          "explanation": "Albatta, muammo yo‘q"
+        }
+      ]
+    },
+    {
+      "day": 120,
+      "level": "A2",
+      "title": "Explaining choices",
+      "explanation": "Although qarama-qarshi fikrlarni bog‘laydi.",
+      "exercises": [
+        {
+          "question": "Although it was cold, we ___ outside.",
+          "options": [
+            "walked",
+            "walking",
+            "walks"
+          ],
+          "correctIndex": 0,
+          "explanation": "Although qarama-qarshi fikrlarni bog‘laydi."
+        },
+        {
+          "question": "I chose it because it was cheaper.",
+          "options": [
+            "Arzonroq bo‘lgani uchun tanladim",
+            "Qimmat bo‘lgani uchun tanladim",
+            "Uni tanlamadim"
+          ],
+          "correctIndex": 0,
+          "explanation": "Arzonroq bo‘lgani uchun tanladim"
+        }
+      ]
+    },
+    {
+      "day": 121,
+      "level": "A2",
+      "title": "Returning a purchase",
+      "explanation": "Would like to + fe’l istak bildiradi.",
+      "exercises": [
+        {
+          "question": "I would like to ___ this shirt.",
+          "options": [
+            "return",
+            "returned",
+            "returns"
+          ],
+          "correctIndex": 0,
+          "explanation": "Would like to + fe’l istak bildiradi."
+        },
+        {
+          "question": "Do you have the receipt?",
+          "options": [
+            "Chekingiz bormi?",
+            "Narxi qancha?",
+            "Do‘kon ochiqmi?"
+          ],
+          "correctIndex": 0,
+          "explanation": "Chekingiz bormi?"
+        }
+      ]
+    },
+    {
+      "day": 122,
+      "level": "A2",
+      "title": "Making a complaint",
+      "explanation": "Too + sifat ortiqcha darajani bildiradi.",
+      "exercises": [
+        {
+          "question": "The room is too ___.",
+          "options": [
+            "noisy",
+            "noise",
+            "noisily"
+          ],
+          "correctIndex": 0,
+          "explanation": "Too + sifat ortiqcha darajani bildiradi."
+        },
+        {
+          "question": "Could I change rooms?",
+          "options": [
+            "Xonani almashtirsam bo‘ladimi?",
+            "Xonani tozalaysizmi?",
+            "Xona qayerda?"
+          ],
+          "correctIndex": 0,
+          "explanation": "Xonani almashtirsam bo‘ladimi?"
+        }
+      ]
+    },
+    {
+      "day": 123,
+      "level": "A2",
+      "title": "Personal achievements",
+      "explanation": "Have/has + past participle tajribani ifodalaydi.",
+      "exercises": [
+        {
+          "question": "I have ___ this course.",
+          "options": [
+            "finished",
+            "finish",
+            "finishing"
+          ],
+          "correctIndex": 0,
+          "explanation": "Have/has + past participle tajribani ifodalaydi."
+        },
+        {
+          "question": "She has learned a lot.",
+          "options": [
+            "U ko‘p narsa o‘rgandi",
+            "U o‘qishni boshlamadi",
+            "U ko‘p kitob sotdi"
+          ],
+          "correctIndex": 0,
+          "explanation": "U ko‘p narsa o‘rgandi"
+        }
+      ]
+    },
+    {
+      "day": 124,
+      "level": "A2",
+      "title": "Work schedules",
+      "explanation": "Until ishning tugash vaqtini bildiradi.",
+      "exercises": [
+        {
+          "question": "I work ___ five.",
+          "options": [
+            "until",
+            "on",
+            "between"
+          ],
+          "correctIndex": 0,
+          "explanation": "Until ishning tugash vaqtini bildiradi."
+        },
+        {
+          "question": "My shift starts at eight.",
+          "options": [
+            "Ish navbatim sakkizda boshlanadi",
+            "Ishim sakkizda tugaydi",
+            "Sakkiz soat uxlayman"
+          ],
+          "correctIndex": 0,
+          "explanation": "Ish navbatim sakkizda boshlanadi"
+        }
+      ]
+    },
+    {
+      "day": 125,
+      "level": "A2",
+      "title": "Making a phone call",
+      "explanation": "May I speak to ...? muloyim so‘rov.",
+      "exercises": [
+        {
+          "question": "May I ___ to Anna?",
+          "options": [
+            "speak",
+            "speaks",
+            "speaking"
+          ],
+          "correctIndex": 0,
+          "explanation": "May I speak to ...? muloyim so‘rov."
+        },
+        {
+          "question": "Can I leave a message?",
+          "options": [
+            "Xabar qoldirsam bo‘ladimi?",
+            "Telefonni olsam bo‘ladimi?",
+            "Xabarni o‘chirsam bo‘ladimi?"
+          ],
+          "correctIndex": 0,
+          "explanation": "Xabar qoldirsam bo‘ladimi?"
+        }
+      ]
+    },
+    {
+      "day": 126,
+      "level": "A2",
+      "title": "Planning a trip",
+      "explanation": "If + present simple, will + fe’l kelajak shartini bildiradi.",
+      "exercises": [
+        {
+          "question": "If it rains, we will ___ inside.",
+          "options": [
+            "stay",
+            "stayed",
+            "stays"
+          ],
+          "correctIndex": 0,
+          "explanation": "If + present simple, will + fe’l kelajak shartini bildiradi."
+        },
+        {
+          "question": "We will book tickets tomorrow.",
+          "options": [
+            "Ertaga chipta band qilamiz",
+            "Kecha chipta oldik",
+            "Chipta kerak emas"
+          ],
+          "correctIndex": 0,
+          "explanation": "Ertaga chipta band qilamiz"
+        }
+      ]
+    },
+    {
+      "day": 127,
+      "level": "A2",
+      "title": "Describing changes",
+      "explanation": "Used to + fe’l oldingi odatni bildiradi.",
+      "exercises": [
+        {
+          "question": "I used to ___ near the station.",
+          "options": [
+            "live",
+            "lived",
+            "living"
+          ],
+          "correctIndex": 0,
+          "explanation": "Used to + fe’l oldingi odatni bildiradi."
+        },
+        {
+          "question": "Now I walk to work.",
+          "options": [
+            "Hozir ishga piyoda boraman",
+            "Ilgari ishga borardim",
+            "Ishdan qaytdim"
+          ],
+          "correctIndex": 0,
+          "explanation": "Hozir ishga piyoda boraman"
+        }
+      ]
+    },
+    {
+      "day": 128,
+      "level": "A2",
+      "title": "Giving instructions",
+      "explanation": "Before + fe’l-ing oldin bajariladigan ishni bildiradi.",
+      "exercises": [
+        {
+          "question": "Wash your hands before ___.",
+          "options": [
+            "eating",
+            "eat",
+            "ate"
+          ],
+          "correctIndex": 0,
+          "explanation": "Before + fe’l-ing oldin bajariladigan ishni bildiradi."
+        },
+        {
+          "question": "Follow the instructions carefully.",
+          "options": [
+            "Ko‘rsatmalarga diqqat bilan amal qiling",
+            "Ko‘rsatmalarni yozing",
+            "Ko‘rsatmalarni o‘chiring"
+          ],
+          "correctIndex": 0,
+          "explanation": "Ko‘rsatmalarga diqqat bilan amal qiling"
+        }
+      ]
+    },
+    {
+      "day": 129,
+      "level": "A2",
+      "title": "Expressing agreement",
+      "explanation": "So do I present simple tasdiq gapiga qo‘shilishni bildiradi.",
+      "exercises": [
+        {
+          "question": "I like music. — So ___ I.",
+          "options": [
+            "do",
+            "am",
+            "have"
+          ],
+          "correctIndex": 0,
+          "explanation": "So do I present simple tasdiq gapiga qo‘shilishni bildiradi."
+        },
+        {
+          "question": "I agree with you.",
+          "options": [
+            "Sizga qo‘shilaman",
+            "Sizni tushunmadim",
+            "Sizni kutaman"
+          ],
+          "correctIndex": 0,
+          "explanation": "Sizga qo‘shilaman"
+        }
+      ]
+    },
+    {
+      "day": 130,
+      "level": "A2",
+      "title": "Reading notices",
+      "explanation": "Must not taqiqni bildiradi.",
+      "exercises": [
+        {
+          "question": "Visitors must not ___ here.",
+          "options": [
+            "park",
+            "parks",
+            "parking"
+          ],
+          "correctIndex": 0,
+          "explanation": "Must not taqiqni bildiradi."
+        },
+        {
+          "question": "Closed until Monday.",
+          "options": [
+            "Dushanbagacha yopiq",
+            "Dushanba kuni ochiq emas",
+            "Har kuni ochiq"
+          ],
+          "correctIndex": 0,
+          "explanation": "Dushanbagacha yopiq"
+        }
+      ]
+    },
+    {
+      "day": 131,
+      "level": "A2",
+      "title": "Aniqlik so‘rash",
+      "explanation": "Could you repeat that? — tushunmagan ma’lumotni qayta so‘rash.",
+      "exercises": [
+        {
+          "question": "You missed a time. What do you say?",
+          "options": [
+            "Could you repeat the time?",
+            "I know everything.",
+            "See you yesterday."
+          ],
+          "correctIndex": 0,
+          "explanation": "Could you repeat that? — tushunmagan ma’lumotni qayta so‘rash."
+        },
+        {
+          "question": "The meeting is at nine.",
+          "options": [
+            "Uchrashuv soat to‘qqizda.",
+            "Uchrashuv tugadi.",
+            "Uchrashuv ertaga emas."
+          ],
+          "correctIndex": 0,
+          "explanation": "Uchrashuv soat to‘qqizda."
+        }
+      ]
+    },
+    {
+      "day": 132,
+      "level": "A2",
+      "title": "Uzr so‘rash",
+      "explanation": "Sorry for + -ing: Sorry for arriving late.",
+      "exercises": [
+        {
+          "question": "You arrive late. Say sorry.",
+          "options": [
+            "Sorry for arriving late.",
+            "Sorry for arrive late.",
+            "I late sorry."
+          ],
+          "correctIndex": 0,
+          "explanation": "Sorry for + -ing: Sorry for arriving late."
+        },
+        {
+          "question": "It won't happen again.",
+          "options": [
+            "Bu boshqa takrorlanmaydi.",
+            "Bu har kuni bo‘ladi.",
+            "Men kecha keldim."
+          ],
+          "correctIndex": 0,
+          "explanation": "Bu boshqa takrorlanmaydi."
+        }
+      ]
+    },
+    {
+      "day": 133,
+      "level": "A2",
+      "title": "Qiziqish bildirish",
+      "explanation": "Really? va How was it? suhbatni davom ettiradi.",
+      "exercises": [
+        {
+          "question": "A friend visited a museum. Ask about it.",
+          "options": [
+            "How was it?",
+            "Where is my pen?",
+            "I am a museum."
+          ],
+          "correctIndex": 0,
+          "explanation": "Really? va How was it? suhbatni davom ettiradi."
+        },
+        {
+          "question": "That sounds interesting.",
+          "options": [
+            "Bu qiziqarli ekan.",
+            "Bu juda qimmat.",
+            "Men tushunmadim."
+          ],
+          "correctIndex": 0,
+          "explanation": "Bu qiziqarli ekan."
+        }
+      ]
+    },
+    {
+      "day": 134,
+      "level": "A2",
+      "title": "Uchrashuv vaqtini kelishish",
+      "explanation": "Does Friday work for you? vaqt mosligini so‘raydi.",
+      "exercises": [
+        {
+          "question": "Ask if 4 p.m. is convenient.",
+          "options": [
+            "Does four work for you?",
+            "Four works yesterday?",
+            "Do four you?"
+          ],
+          "correctIndex": 0,
+          "explanation": "Does Friday work for you? vaqt mosligini so‘raydi."
+        },
+        {
+          "question": "I'm free after lunch.",
+          "options": [
+            "Tushlikdan keyin bo‘shman.",
+            "Tushlikdan oldin band emasman.",
+            "Men tushlik qildim."
+          ],
+          "correctIndex": 0,
+          "explanation": "Tushlikdan keyin bo‘shman."
+        }
+      ]
+    },
+    {
+      "day": 135,
+      "level": "A2",
+      "title": "Xabar yozish",
+      "explanation": "But qarama-qarshi fikrlarni bog‘laydi.",
+      "exercises": [
+        {
+          "question": "I'm busy today, ___ I'm free tomorrow.",
+          "options": [
+            "but",
+            "because",
+            "or"
+          ],
+          "correctIndex": 0,
+          "explanation": "But qarama-qarshi fikrlarni bog‘laydi."
+        },
+        {
+          "question": "Let's meet outside the library.",
+          "options": [
+            "Kutubxona tashqarisida uchrashaylik.",
+            "Kutubxonani yopaylik.",
+            "Kutubxonada kitob yo‘q."
+          ],
+          "correctIndex": 0,
+          "explanation": "Kutubxona tashqarisida uchrashaylik."
+        }
+      ]
+    },
+    {
+      "day": 136,
+      "level": "A2",
+      "title": "Modal fe’llar",
+      "explanation": "Should maslahat, must majburiyatni bildiradi.",
+      "exercises": [
+        {
+          "question": "You ___ see a doctor if you feel ill.",
+          "options": [
+            "should",
+            "would",
+            "did"
+          ],
+          "correctIndex": 0,
+          "explanation": "Should maslahat, must majburiyatni bildiradi."
+        },
+        {
+          "question": "You ___ wear a seat belt. It is required.",
+          "options": [
+            "must",
+            "might",
+            "could"
+          ],
+          "correctIndex": 0,
+          "explanation": "Should maslahat, must majburiyatni bildiradi."
+        }
+      ]
+    },
+    {
+      "day": 137,
+      "level": "A2",
+      "title": "First conditional",
+      "explanation": "If + present simple, will + fe’l kelajakdagi ehtimoliy natijani bildiradi.",
+      "exercises": [
+        {
+          "question": "If it rains, we ___ stay home.",
+          "options": [
+            "will",
+            "did",
+            "would"
+          ],
+          "correctIndex": 0,
+          "explanation": "If + present simple, will + fe’l kelajakdagi ehtimoliy natijani bildiradi."
+        },
+        {
+          "question": "If she ___ early, we will start.",
+          "options": [
+            "arrives",
+            "arrived",
+            "arriving"
+          ],
+          "correctIndex": 0,
+          "explanation": "If + present simple, will + fe’l kelajakdagi ehtimoliy natijani bildiradi."
+        }
+      ]
+    },
+    {
+      "day": 138,
+      "level": "A2",
+      "title": "Relative clauses",
+      "explanation": "Who odamga, which narsaga nisbatan ishlatiladi.",
+      "exercises": [
+        {
+          "question": "A teacher is someone ___ helps students.",
+          "options": [
+            "who",
+            "which",
+            "where"
+          ],
+          "correctIndex": 0,
+          "explanation": "Who odamga, which narsaga nisbatan ishlatiladi."
+        },
+        {
+          "question": "This is the book ___ I bought.",
+          "options": [
+            "which",
+            "who",
+            "where"
+          ],
+          "correctIndex": 0,
+          "explanation": "Who odamga, which narsaga nisbatan ishlatiladi."
+        }
+      ]
+    },
+    {
+      "day": 139,
+      "level": "A2",
+      "title": "Salomatlik lug‘ati",
+      "explanation": "Appointment — oldindan belgilangan uchrashuv; symptom — kasallik belgisi.",
+      "exercises": [
+        {
+          "question": "I have a doctor's ___.",
+          "options": [
+            "appointment",
+            "ticket",
+            "recipe"
+          ],
+          "correctIndex": 0,
+          "explanation": "Appointment — oldindan belgilangan uchrashuv; symptom — kasallik belgisi."
+        },
+        {
+          "question": "A cough is a ___.",
+          "options": [
+            "symptom",
+            "schedule",
+            "journey"
+          ],
+          "correctIndex": 0,
+          "explanation": "Appointment — oldindan belgilangan uchrashuv; symptom — kasallik belgisi."
+        }
+      ]
+    },
+    {
+      "day": 140,
+      "level": "A2",
+      "title": "Ish lug‘ati",
+      "explanation": "Apply for — ishga ariza bermoq; experience — tajriba.",
+      "exercises": [
+        {
+          "question": "I want to ___ for a job.",
+          "options": [
+            "apply",
+            "borrow",
+            "repair"
+          ],
+          "correctIndex": 0,
+          "explanation": "Apply for — ishga ariza bermoq; experience — tajriba."
+        },
+        {
+          "question": "She has five years of work ___.",
+          "options": [
+            "experience",
+            "weather",
+            "traffic"
+          ],
+          "correctIndex": 0,
+          "explanation": "Apply for — ishga ariza bermoq; experience — tajriba."
+        }
+      ]
+    },
+    {
+      "day": 141,
+      "level": "A2",
+      "title": "Ta’lim",
+      "explanation": "Pass an exam — imtihondan o‘tmoq; attend — qatnashmoq.",
+      "exercises": [
+        {
+          "question": "He studied hard and ___ the exam.",
+          "options": [
+            "passed",
+            "caught",
+            "spent"
+          ],
+          "correctIndex": 0,
+          "explanation": "Pass an exam — imtihondan o‘tmoq; attend — qatnashmoq."
+        },
+        {
+          "question": "We ___ classes every Monday.",
+          "options": [
+            "attend",
+            "lend",
+            "sell"
+          ],
+          "correctIndex": 0,
+          "explanation": "Pass an exam — imtihondan o‘tmoq; attend — qatnashmoq."
+        }
+      ]
+    },
+    {
+      "day": 142,
+      "level": "A2",
+      "title": "Transport",
+      "explanation": "Miss a bus — avtobusga kechikmoq; fare — yo‘l haqi.",
+      "exercises": [
+        {
+          "question": "Hurry up or we will ___ the bus.",
+          "options": [
+            "miss",
+            "lose",
+            "forget"
+          ],
+          "correctIndex": 0,
+          "explanation": "Miss a bus — avtobusga kechikmoq; fare — yo‘l haqi."
+        },
+        {
+          "question": "How much is the bus ___?",
+          "options": [
+            "fare",
+            "salary",
+            "rent"
+          ],
+          "correctIndex": 0,
+          "explanation": "Miss a bus — avtobusga kechikmoq; fare — yo‘l haqi."
+        }
+      ]
+    },
+    {
+      "day": 143,
+      "level": "A2",
+      "title": "Email yozish",
+      "explanation": "Could you please — muloyim so‘rov; Kind regards — xat yakuni.",
+      "exercises": [
+        {
+          "question": "___ send me the details?",
+          "options": [
+            "Could you please",
+            "You must to",
+            "Do you can"
+          ],
+          "correctIndex": 0,
+          "explanation": "Could you please — muloyim so‘rov; Kind regards — xat yakuni."
+        },
+        {
+          "question": "Choose a polite email ending.",
+          "options": [
+            "Kind regards",
+            "Go away",
+            "What now"
+          ],
+          "correctIndex": 0,
+          "explanation": "Could you please — muloyim so‘rov; Kind regards — xat yakuni."
+        }
+      ]
+    },
+    {
+      "day": 144,
+      "level": "A2",
+      "title": "Hikoya qilish",
+      "explanation": "First, then, finally voqealar ketma-ketligini bildiradi.",
+      "exercises": [
+        {
+          "question": "First we ate, ___ we left.",
+          "options": [
+            "then",
+            "because",
+            "although"
+          ],
+          "correctIndex": 0,
+          "explanation": "First, then, finally voqealar ketma-ketligini bildiradi."
+        },
+        {
+          "question": "___, we arrived home after a long journey.",
+          "options": [
+            "Finally",
+            "Usually",
+            "Never"
+          ],
+          "correctIndex": 0,
+          "explanation": "First, then, finally voqealar ketma-ketligini bildiradi."
+        }
+      ]
+    },
+    {
+      "day": 145,
+      "level": "A2",
+      "title": "Present perfect",
+      "explanation": "Have/has + past participle tajribani bildiradi.",
+      "exercises": [
+        {
+          "question": "I have never ___ to London.",
+          "options": [
+            "been",
+            "went",
+            "go"
+          ],
+          "correctIndex": 0,
+          "explanation": "Have/has + past participle tajribani bildiradi."
+        },
+        {
+          "question": "She ___ finished her homework.",
+          "options": [
+            "has",
+            "is",
+            "does"
+          ],
+          "correctIndex": 0,
+          "explanation": "Have/has + past participle tajribani bildiradi."
+        }
+      ]
+    },
+    {
+      "day": 146,
+      "level": "A2",
+      "title": "Past continuous",
+      "explanation": "Was/were + ing o‘tmishda davom etgan harakat.",
+      "exercises": [
+        {
+          "question": "I ___ reading when you called.",
+          "options": [
+            "was",
+            "am",
+            "have"
+          ],
+          "correctIndex": 0,
+          "explanation": "Was/were + ing o‘tmishda davom etgan harakat."
+        },
+        {
+          "question": "They were ___ football.",
+          "options": [
+            "playing",
+            "played",
+            "play"
+          ],
+          "correctIndex": 0,
+          "explanation": "Was/were + ing o‘tmishda davom etgan harakat."
+        }
+      ]
+    },
+    {
+      "day": 147,
+      "level": "A2",
+      "title": "Comparisons",
+      "explanation": "Qisqa sifatga -er, uzun sifatga more qo‘shiladi.",
+      "exercises": [
+        {
+          "question": "This bag is ___ than mine.",
+          "options": [
+            "heavier",
+            "heaviest",
+            "heavy"
+          ],
+          "correctIndex": 0,
+          "explanation": "Qisqa sifatga -er, uzun sifatga more qo‘shiladi."
+        },
+        {
+          "question": "This book is ___ interesting than that one.",
+          "options": [
+            "more",
+            "most",
+            "much"
+          ],
+          "correctIndex": 0,
+          "explanation": "Qisqa sifatga -er, uzun sifatga more qo‘shiladi."
+        }
+      ]
+    },
+    {
+      "day": 148,
+      "level": "A2",
+      "title": "Quantifiers",
+      "explanation": "Much sanalmaydigan, many sanaladigan otlar bilan.",
+      "exercises": [
+        {
+          "question": "How ___ water do you need?",
+          "options": [
+            "much",
+            "many",
+            "few"
+          ],
+          "correctIndex": 0,
+          "explanation": "Much sanalmaydigan, many sanaladigan otlar bilan."
+        },
+        {
+          "question": "How ___ books are there?",
+          "options": [
+            "many",
+            "much",
+            "little"
+          ],
+          "correctIndex": 0,
+          "explanation": "Much sanalmaydigan, many sanaladigan otlar bilan."
+        }
+      ]
+    },
+    {
+      "day": 149,
+      "level": "A2",
+      "title": "Modals: ehtimol",
+      "explanation": "Might ehtimolni, can qobiliyatni bildiradi.",
+      "exercises": [
+        {
+          "question": "It ___ rain later.",
+          "options": [
+            "might",
+            "does",
+            "was"
+          ],
+          "correctIndex": 0,
+          "explanation": "Might ehtimolni, can qobiliyatni bildiradi."
+        },
+        {
+          "question": "She ___ swim very well.",
+          "options": [
+            "can",
+            "has",
+            "is"
+          ],
+          "correctIndex": 0,
+          "explanation": "Might ehtimolni, can qobiliyatni bildiradi."
+        }
+      ]
+    },
+    {
+      "day": 150,
+      "level": "A2",
+      "title": "Shartli gaplar",
+      "explanation": "If dan keyin present simple ishlatiladi.",
+      "exercises": [
+        {
+          "question": "If you study, you ___ improve.",
+          "options": [
+            "will",
+            "were",
+            "did"
+          ],
+          "correctIndex": 0,
+          "explanation": "If dan keyin present simple ishlatiladi."
+        },
+        {
+          "question": "If he ___, call me.",
+          "options": [
+            "arrives",
+            "will arrives",
+            "arriving"
+          ],
+          "correctIndex": 0,
+          "explanation": "If dan keyin present simple ishlatiladi."
+        }
+      ]
+    },
+    {
+      "day": 151,
+      "level": "A2",
+      "title": "Relative clauses: joy",
+      "explanation": "Where joyni izohlash uchun ishlatiladi.",
+      "exercises": [
+        {
+          "question": "This is the café ___ we met.",
+          "options": [
+            "where",
+            "who",
+            "when"
+          ],
+          "correctIndex": 0,
+          "explanation": "Where joyni izohlash uchun ishlatiladi."
+        },
+        {
+          "question": "A nurse is someone ___ helps patients.",
+          "options": [
+            "who",
+            "where",
+            "when"
+          ],
+          "correctIndex": 0,
+          "explanation": "Where joyni izohlash uchun ishlatiladi."
+        }
+      ]
+    },
+    {
+      "day": 152,
+      "level": "A2",
+      "title": "Salomatlik: suhbat",
+      "explanation": "Feel better — o‘zini yaxshiroq his qilmoq.",
+      "exercises": [
+        {
+          "question": "I hope you feel ___ soon.",
+          "options": [
+            "better",
+            "best than",
+            "gooder"
+          ],
+          "correctIndex": 0,
+          "explanation": "Feel better — o‘zini yaxshiroq his qilmoq."
+        },
+        {
+          "question": "I have a sore ___.",
+          "options": [
+            "throat",
+            "ticket",
+            "desk"
+          ],
+          "correctIndex": 0,
+          "explanation": "Feel better — o‘zini yaxshiroq his qilmoq."
+        }
+      ]
+    },
+    {
+      "day": 153,
+      "level": "A2",
+      "title": "Ish: suhbat",
+      "explanation": "Responsible for — biror ishga mas’ul.",
+      "exercises": [
+        {
+          "question": "I am responsible ___ sales.",
+          "options": [
+            "for",
+            "at",
+            "on"
+          ],
+          "correctIndex": 0,
+          "explanation": "Responsible for — biror ishga mas’ul."
+        },
+        {
+          "question": "I work ___ a small company.",
+          "options": [
+            "for",
+            "from to",
+            "onto"
+          ],
+          "correctIndex": 0,
+          "explanation": "Responsible for — biror ishga mas’ul."
+        }
+      ]
+    },
+    {
+      "day": 154,
+      "level": "A2",
+      "title": "Ta’lim: rejalar",
+      "explanation": "Learn to + fe’l, practise + ing.",
+      "exercises": [
+        {
+          "question": "I want to learn ___ drive.",
+          "options": [
+            "to",
+            "for",
+            "at"
+          ],
+          "correctIndex": 0,
+          "explanation": "Learn to + fe’l, practise + ing."
+        },
+        {
+          "question": "She practises ___ English.",
+          "options": [
+            "speaking",
+            "speak",
+            "spoke"
+          ],
+          "correctIndex": 0,
+          "explanation": "Learn to + fe’l, practise + ing."
+        }
+      ]
+    },
+    {
+      "day": 155,
+      "level": "A2",
+      "title": "Transport: yo‘nalish",
+      "explanation": "Get off — transportdan tushmoq.",
+      "exercises": [
+        {
+          "question": "Get ___ at the next stop.",
+          "options": [
+            "off",
+            "over",
+            "above"
+          ],
+          "correctIndex": 0,
+          "explanation": "Get off — transportdan tushmoq."
+        },
+        {
+          "question": "The train leaves ___ nine.",
+          "options": [
+            "at",
+            "on",
+            "in"
+          ],
+          "correctIndex": 0,
+          "explanation": "Get off — transportdan tushmoq."
+        }
+      ]
+    },
+    {
+      "day": 156,
+      "level": "A2",
+      "title": "Email: javob",
+      "explanation": "Thank you for + ot yoki ing shakli.",
+      "exercises": [
+        {
+          "question": "Thank you for ___ me.",
+          "options": [
+            "helping",
+            "help",
+            "helped"
+          ],
+          "correctIndex": 0,
+          "explanation": "Thank you for + ot yoki ing shakli."
+        },
+        {
+          "question": "I look forward to ___ from you.",
+          "options": [
+            "hearing",
+            "hear",
+            "heard"
+          ],
+          "correctIndex": 0,
+          "explanation": "Thank you for + ot yoki ing shakli."
+        }
+      ]
+    },
+    {
+      "day": 157,
+      "level": "A2",
+      "title": "Hikoya: sabab",
+      "explanation": "Because sababni, so natijani bildiradi.",
+      "exercises": [
+        {
+          "question": "I stayed home ___ I was tired.",
+          "options": [
+            "because",
+            "so",
+            "but"
+          ],
+          "correctIndex": 0,
+          "explanation": "Because sababni, so natijani bildiradi."
+        },
+        {
+          "question": "It was late, ___ we left.",
+          "options": [
+            "so",
+            "because",
+            "although"
+          ],
+          "correctIndex": 0,
+          "explanation": "Because sababni, so natijani bildiradi."
+        }
+      ]
+    },
+    {
+      "day": 158,
+      "level": "A2",
+      "title": "Present perfect",
+      "explanation": "Since boshlanish vaqtini, for davomiylikni bildiradi.",
+      "exercises": [
+        {
+          "question": "I have lived here ___ 2020.",
+          "options": [
+            "since",
+            "for",
+            "during"
+          ],
+          "correctIndex": 0,
+          "explanation": "Since boshlanish vaqtini, for davomiylikni bildiradi."
+        },
+        {
+          "question": "We have waited ___ two hours.",
+          "options": [
+            "for",
+            "since",
+            "at"
+          ],
+          "correctIndex": 0,
+          "explanation": "Since boshlanish vaqtini, for davomiylikni bildiradi."
+        }
+      ]
+    },
+    {
+      "day": 159,
+      "level": "A2",
+      "title": "Past continuous",
+      "explanation": "While davom etayotgan harakatlarni bog‘laydi.",
+      "exercises": [
+        {
+          "question": "While I was cooking, he ___ studying.",
+          "options": [
+            "was",
+            "has",
+            "does"
+          ],
+          "correctIndex": 0,
+          "explanation": "While davom etayotgan harakatlarni bog‘laydi."
+        },
+        {
+          "question": "They ___ sleeping when I arrived.",
+          "options": [
+            "were",
+            "are",
+            "have"
+          ],
+          "correctIndex": 0,
+          "explanation": "While davom etayotgan harakatlarni bog‘laydi."
+        }
+      ]
+    },
+    {
+      "day": 160,
+      "level": "A2",
+      "title": "Comparisons",
+      "explanation": "As ... as tenglikni bildiradi.",
+      "exercises": [
+        {
+          "question": "She is as tall ___ her sister.",
+          "options": [
+            "as",
+            "than",
+            "like"
+          ],
+          "correctIndex": 0,
+          "explanation": "As ... as tenglikni bildiradi."
+        },
+        {
+          "question": "This road is ___ than that one.",
+          "options": [
+            "safer",
+            "safest",
+            "safe"
+          ],
+          "correctIndex": 0,
+          "explanation": "As ... as tenglikni bildiradi."
+        }
+      ]
+    },
+    {
+      "day": 161,
+      "level": "A2",
+      "title": "Quantifiers",
+      "explanation": "A few sanaladigan, a little sanalmaydigan otlar bilan.",
+      "exercises": [
+        {
+          "question": "I have ___ friends here.",
+          "options": [
+            "a few",
+            "a little",
+            "much"
+          ],
+          "correctIndex": 0,
+          "explanation": "A few sanaladigan, a little sanalmaydigan otlar bilan."
+        },
+        {
+          "question": "Add ___ salt.",
+          "options": [
+            "a little",
+            "a few",
+            "many"
+          ],
+          "correctIndex": 0,
+          "explanation": "A few sanaladigan, a little sanalmaydigan otlar bilan."
+        }
+      ]
+    },
+    {
+      "day": 162,
+      "level": "A2",
+      "title": "Modals",
+      "explanation": "Mustn't taqiq, don't have to majburiyat yo‘qligini bildiradi.",
+      "exercises": [
+        {
+          "question": "You ___ enter this restricted room.",
+          "options": [
+            "mustn't",
+            "don't have to",
+            "might"
+          ],
+          "correctIndex": 0,
+          "explanation": "Mustn't taqiq, don't have to majburiyat yo‘qligini bildiradi."
+        },
+        {
+          "question": "Attendance is optional. You ___ come.",
+          "options": [
+            "don't have to",
+            "must",
+            "mustn't"
+          ],
+          "correctIndex": 0,
+          "explanation": "Mustn't taqiq, don't have to majburiyat yo‘qligini bildiradi."
+        }
+      ]
+    },
+    {
+      "day": 163,
+      "level": "A2",
+      "title": "First conditional",
+      "explanation": "Haqiqiy kelajak ehtimoli uchun if + present simple.",
+      "exercises": [
+        {
+          "question": "If we leave now, we ___ arrive early.",
+          "options": [
+            "will",
+            "would",
+            "did"
+          ],
+          "correctIndex": 0,
+          "explanation": "Haqiqiy kelajak ehtimoli uchun if + present simple."
+        },
+        {
+          "question": "If the shop ___ closed, we will go home.",
+          "options": [
+            "is",
+            "will be",
+            "being"
+          ],
+          "correctIndex": 0,
+          "explanation": "Haqiqiy kelajak ehtimoli uchun if + present simple."
+        }
+      ]
+    },
+    {
+      "day": 164,
+      "level": "A2",
+      "title": "Relative clauses",
+      "explanation": "Whose egalikni bildiradi.",
+      "exercises": [
+        {
+          "question": "The boy ___ bike is red is my friend.",
+          "options": [
+            "whose",
+            "which",
+            "where"
+          ],
+          "correctIndex": 0,
+          "explanation": "Whose egalikni bildiradi."
+        },
+        {
+          "question": "The place ___ we study is quiet.",
+          "options": [
+            "where",
+            "who",
+            "whose"
+          ],
+          "correctIndex": 0,
+          "explanation": "Whose egalikni bildiradi."
+        }
+      ]
+    },
+    {
+      "day": 165,
+      "level": "A2",
+      "title": "Health vocabulary",
+      "explanation": "Recover — sog‘aymoq; rest — dam olmoq.",
+      "exercises": [
+        {
+          "question": "She needs time to ___ from her illness.",
+          "options": [
+            "recover",
+            "borrow",
+            "arrive"
+          ],
+          "correctIndex": 0,
+          "explanation": "Recover — sog‘aymoq; rest — dam olmoq."
+        },
+        {
+          "question": "I feel tired and need some ___.",
+          "options": [
+            "rest",
+            "fare",
+            "rent"
+          ],
+          "correctIndex": 0,
+          "explanation": "Recover — sog‘aymoq; rest — dam olmoq."
+        }
+      ]
+    },
+    {
+      "day": 166,
+      "level": "A2",
+      "title": "Work vocabulary",
+      "explanation": "Colleague — hamkasb; shift — ish smenasi.",
+      "exercises": [
+        {
+          "question": "My ___ works at the next desk.",
+          "options": [
+            "colleague",
+            "customer",
+            "journey"
+          ],
+          "correctIndex": 0,
+          "explanation": "Colleague — hamkasb; shift — ish smenasi."
+        },
+        {
+          "question": "My morning ___ starts at eight.",
+          "options": [
+            "shift",
+            "ticket",
+            "recipe"
+          ],
+          "correctIndex": 0,
+          "explanation": "Colleague — hamkasb; shift — ish smenasi."
+        }
+      ]
+    },
+    {
+      "day": 167,
+      "level": "A2",
+      "title": "Education",
+      "explanation": "Improve — yaxshilamoq; revise — takrorlamoq.",
+      "exercises": [
+        {
+          "question": "I revise my notes before an ___.",
+          "options": [
+            "exam",
+            "airport",
+            "meal"
+          ],
+          "correctIndex": 0,
+          "explanation": "Improve — yaxshilamoq; revise — takrorlamoq."
+        },
+        {
+          "question": "Practice helps me ___ my English.",
+          "options": [
+            "improve",
+            "forget",
+            "lose"
+          ],
+          "correctIndex": 0,
+          "explanation": "Improve — yaxshilamoq; revise — takrorlamoq."
+        }
+      ]
+    },
+    {
+      "day": 168,
+      "level": "A2",
+      "title": "Transport",
+      "explanation": "Delay — kechikish; destination — manzil.",
+      "exercises": [
+        {
+          "question": "The train has a thirty-minute ___.",
+          "options": [
+            "delay",
+            "fare",
+            "seat"
+          ],
+          "correctIndex": 0,
+          "explanation": "Delay — kechikish; destination — manzil."
+        },
+        {
+          "question": "Our final ___ is Samarkand.",
+          "options": [
+            "destination",
+            "driver",
+            "ticket"
+          ],
+          "correctIndex": 0,
+          "explanation": "Delay — kechikish; destination — manzil."
+        }
+      ]
+    },
+    {
+      "day": 169,
+      "level": "A2",
+      "title": "Email writing",
+      "explanation": "I am writing to ... xat maqsadini bildiradi.",
+      "exercises": [
+        {
+          "question": "I am writing ___ ask about the course.",
+          "options": [
+            "to",
+            "for",
+            "at"
+          ],
+          "correctIndex": 0,
+          "explanation": "I am writing to ... xat maqsadini bildiradi."
+        },
+        {
+          "question": "Please let me ___ if you are available.",
+          "options": [
+            "know",
+            "knowing",
+            "knew"
+          ],
+          "correctIndex": 0,
+          "explanation": "I am writing to ... xat maqsadini bildiradi."
+        }
+      ]
+    },
+    {
+      "day": 170,
+      "level": "A2",
+      "title": "Narratives",
+      "explanation": "After va before voqealar vaqtini bog‘laydi.",
+      "exercises": [
+        {
+          "question": "___ finishing dinner, we went outside.",
+          "options": [
+            "After",
+            "During",
+            "Until"
+          ],
+          "correctIndex": 0,
+          "explanation": "After va before voqealar vaqtini bog‘laydi."
+        },
+        {
+          "question": "I checked my bag ___ leaving home.",
+          "options": [
+            "before",
+            "while was",
+            "since"
+          ],
+          "correctIndex": 0,
+          "explanation": "After va before voqealar vaqtini bog‘laydi."
+        }
+      ]
+    },
+    {
+      "day": 171,
+      "level": "B1",
+      "title": "Passive voice",
+      "explanation": "Be + past participle majhul nisbatni hosil qiladi.",
+      "exercises": [
+        {
+          "question": "The bridge was ___ in 1990.",
+          "options": [
+            "built",
+            "build",
+            "building"
+          ],
+          "correctIndex": 0,
+          "explanation": "Be + past participle majhul nisbatni hosil qiladi."
+        },
+        {
+          "question": "English ___ spoken here.",
+          "options": [
+            "is",
+            "does",
+            "has"
+          ],
+          "correctIndex": 0,
+          "explanation": "Be + past participle majhul nisbatni hosil qiladi."
+        }
+      ]
+    },
+    {
+      "day": 172,
+      "level": "B1",
+      "title": "Reported speech",
+      "explanation": "O‘tgan zamondagi xabarni yetkazishda zamon ko‘pincha orqaga siljiydi.",
+      "exercises": [
+        {
+          "question": "He said he ___ tired.",
+          "options": [
+            "was",
+            "be",
+            "were"
+          ],
+          "correctIndex": 0,
+          "explanation": "O‘tgan zamondagi xabarni yetkazishda zamon ko‘pincha orqaga siljiydi."
+        },
+        {
+          "question": "She said she ___ the answer.",
+          "options": [
+            "knew",
+            "know",
+            "knowing"
+          ],
+          "correctIndex": 0,
+          "explanation": "O‘tgan zamondagi xabarni yetkazishda zamon ko‘pincha orqaga siljiydi."
+        }
+      ]
+    },
+    {
+      "day": 173,
+      "level": "B1",
+      "title": "Second conditional",
+      "explanation": "If + past simple, would + fe’l farazni bildiradi.",
+      "exercises": [
+        {
+          "question": "If I had time, I ___ travel.",
+          "options": [
+            "would",
+            "will",
+            "did"
+          ],
+          "correctIndex": 0,
+          "explanation": "If + past simple, would + fe’l farazni bildiradi."
+        },
+        {
+          "question": "If she ___ here, she would help.",
+          "options": [
+            "were",
+            "is",
+            "will be"
+          ],
+          "correctIndex": 0,
+          "explanation": "If + past simple, would + fe’l farazni bildiradi."
+        }
+      ]
+    },
+    {
+      "day": 174,
+      "level": "B1",
+      "title": "Past perfect",
+      "explanation": "Had + past participle avvalroq tugagan o‘tgan harakatni bildiradi.",
+      "exercises": [
+        {
+          "question": "The train had ___ before we arrived.",
+          "options": [
+            "left",
+            "leave",
+            "leaving"
+          ],
+          "correctIndex": 0,
+          "explanation": "Had + past participle avvalroq tugagan o‘tgan harakatni bildiradi."
+        },
+        {
+          "question": "She ___ finished before noon.",
+          "options": [
+            "had",
+            "was",
+            "did"
+          ],
+          "correctIndex": 0,
+          "explanation": "Had + past participle avvalroq tugagan o‘tgan harakatni bildiradi."
+        }
+      ]
+    },
+    {
+      "day": 175,
+      "level": "B1",
+      "title": "Gerunds",
+      "explanation": "Enjoy dan keyin fe’lning ing shakli keladi.",
+      "exercises": [
+        {
+          "question": "I enjoy ___ books.",
+          "options": [
+            "reading",
+            "read",
+            "to read"
+          ],
+          "correctIndex": 0,
+          "explanation": "Enjoy dan keyin fe’lning ing shakli keladi."
+        },
+        {
+          "question": "He avoids ___ late.",
+          "options": [
+            "arriving",
+            "arrive",
+            "to arrive"
+          ],
+          "correctIndex": 0,
+          "explanation": "Enjoy dan keyin fe’lning ing shakli keladi."
+        }
+      ]
+    },
+    {
+      "day": 176,
+      "level": "B1",
+      "title": "Infinitives",
+      "explanation": "Decide va hope dan keyin to + fe’l keladi.",
+      "exercises": [
+        {
+          "question": "We decided ___ home.",
+          "options": [
+            "to go",
+            "going",
+            "went"
+          ],
+          "correctIndex": 0,
+          "explanation": "Decide va hope dan keyin to + fe’l keladi."
+        },
+        {
+          "question": "I hope ___ you soon.",
+          "options": [
+            "to see",
+            "seeing",
+            "saw"
+          ],
+          "correctIndex": 0,
+          "explanation": "Decide va hope dan keyin to + fe’l keladi."
+        }
+      ]
+    },
+    {
+      "day": 177,
+      "level": "B1",
+      "title": "Phrasal verbs",
+      "explanation": "Look after — g‘amxo‘rlik qilmoq; find out — bilib olmoq.",
+      "exercises": [
+        {
+          "question": "She looks ___ her younger brother.",
+          "options": [
+            "after",
+            "up",
+            "out"
+          ],
+          "correctIndex": 0,
+          "explanation": "Look after — g‘amxo‘rlik qilmoq; find out — bilib olmoq."
+        },
+        {
+          "question": "I want to find ___ the truth.",
+          "options": [
+            "out",
+            "after",
+            "over"
+          ],
+          "correctIndex": 0,
+          "explanation": "Look after — g‘amxo‘rlik qilmoq; find out — bilib olmoq."
+        }
+      ]
+    },
+    {
+      "day": 178,
+      "level": "B1",
+      "title": "Collocations",
+      "explanation": "Make a decision va take a break tabiiy so‘z birikmalaridir.",
+      "exercises": [
+        {
+          "question": "We need to ___ a decision.",
+          "options": [
+            "make",
+            "do",
+            "put"
+          ],
+          "correctIndex": 0,
+          "explanation": "Make a decision va take a break tabiiy so‘z birikmalaridir."
+        },
+        {
+          "question": "Let's ___ a break.",
+          "options": [
+            "take",
+            "make",
+            "do"
+          ],
+          "correctIndex": 0,
+          "explanation": "Make a decision va take a break tabiiy so‘z birikmalaridir."
+        }
+      ]
+    },
+    {
+      "day": 179,
+      "level": "B1",
+      "title": "Opinions",
+      "explanation": "In my opinion fikrni, I agree rozilikni bildiradi.",
+      "exercises": [
+        {
+          "question": "___ my opinion, this is useful.",
+          "options": [
+            "In",
+            "On",
+            "At"
+          ],
+          "correctIndex": 0,
+          "explanation": "In my opinion fikrni, I agree rozilikni bildiradi."
+        },
+        {
+          "question": "I agree ___ your point.",
+          "options": [
+            "with",
+            "to at",
+            "on to"
+          ],
+          "correctIndex": 0,
+          "explanation": "In my opinion fikrni, I agree rozilikni bildiradi."
+        }
+      ]
+    },
+    {
+      "day": 180,
+      "level": "B1",
+      "title": "Narrative writing",
+      "explanation": "Suddenly kutilmagan voqeani, eventually yakuniy natijani bildiradi.",
+      "exercises": [
+        {
+          "question": "___, the lights went out.",
+          "options": [
+            "Suddenly",
+            "Usually",
+            "Every"
+          ],
+          "correctIndex": 0,
+          "explanation": "Suddenly kutilmagan voqeani, eventually yakuniy natijani bildiradi."
+        },
+        {
+          "question": "After several attempts, we ___ succeeded.",
+          "options": [
+            "eventually",
+            "rarely",
+            "never"
+          ],
+          "correctIndex": 0,
+          "explanation": "Suddenly kutilmagan voqeani, eventually yakuniy natijani bildiradi."
+        }
+      ]
+    },
+    {
+      "day": 181,
+      "level": "B1",
+      "title": "News reading",
+      "explanation": "Headline — sarlavha; according to — manbaga ko‘ra.",
+      "exercises": [
+        {
+          "question": "According ___ the report, prices fell.",
+          "options": [
+            "to",
+            "at",
+            "for"
+          ],
+          "correctIndex": 0,
+          "explanation": "Headline — sarlavha; according to — manbaga ko‘ra."
+        },
+        {
+          "question": "A news article's title is its ___.",
+          "options": [
+            "headline",
+            "deadline",
+            "outline"
+          ],
+          "correctIndex": 0,
+          "explanation": "Headline — sarlavha; according to — manbaga ko‘ra."
+        }
+      ]
+    },
+    {
+      "day": 182,
+      "level": "B1",
+      "title": "Discussion",
+      "explanation": "However qarama-qarshi fikrni, moreover qo‘shimcha dalilni bildiradi.",
+      "exercises": [
+        {
+          "question": "It is expensive. ___, it is useful.",
+          "options": [
+            "However",
+            "Therefore",
+            "Similarly"
+          ],
+          "correctIndex": 0,
+          "explanation": "However qarama-qarshi fikrni, moreover qo‘shimcha dalilni bildiradi."
+        },
+        {
+          "question": "It is cheap. ___, it is easy to use.",
+          "options": [
+            "Moreover",
+            "Nevertheless",
+            "Instead"
+          ],
+          "correctIndex": 0,
+          "explanation": "However qarama-qarshi fikrni, moreover qo‘shimcha dalilni bildiradi."
+        }
+      ]
+    },
+    {
+      "day": 183,
+      "level": "B1",
+      "title": "Summarising",
+      "explanation": "Xulosa asosiy fikrlarni qisqa va o‘z so‘zlari bilan beradi.",
+      "exercises": [
+        {
+          "question": "A summary should include ___.",
+          "options": [
+            "main ideas",
+            "every detail",
+            "unrelated opinions"
+          ],
+          "correctIndex": 0,
+          "explanation": "Xulosa asosiy fikrlarni qisqa va o‘z so‘zlari bilan beradi."
+        },
+        {
+          "question": "Choose a concise restatement of: The event was cancelled because of rain.",
+          "options": [
+            "Rain caused the cancellation.",
+            "The event was successful.",
+            "Rain stopped after the event."
+          ],
+          "correctIndex": 0,
+          "explanation": "Xulosa asosiy fikrlarni qisqa va o‘z so‘zlari bilan beradi."
+        }
+      ]
+    },
+    {
+      "day": 184,
+      "level": "B1",
+      "title": "Formal email",
+      "explanation": "I would appreciate ... rasmiy muloyim so‘rov.",
+      "exercises": [
+        {
+          "question": "I would appreciate ___ reply.",
+          "options": [
+            "your",
+            "you",
+            "yours to"
+          ],
+          "correctIndex": 0,
+          "explanation": "I would appreciate ... rasmiy muloyim so‘rov."
+        },
+        {
+          "question": "Choose a formal greeting.",
+          "options": [
+            "Dear Sir or Madam",
+            "Hey buddy",
+            "What's up"
+          ],
+          "correctIndex": 0,
+          "explanation": "I would appreciate ... rasmiy muloyim so‘rov."
+        }
+      ]
+    },
+    {
+      "day": 185,
+      "level": "B1",
+      "title": "Passive voice",
+      "explanation": "Majhul nisbatda ish bajaruvchisi emas, natija muhim.",
+      "exercises": [
+        {
+          "question": "The letters were ___ yesterday.",
+          "options": [
+            "sent",
+            "send",
+            "sending"
+          ],
+          "correctIndex": 0,
+          "explanation": "Majhul nisbatda ish bajaruvchisi emas, natija muhim."
+        },
+        {
+          "question": "The room is ___ every day.",
+          "options": [
+            "cleaned",
+            "clean",
+            "cleaning"
+          ],
+          "correctIndex": 0,
+          "explanation": "Majhul nisbatda ish bajaruvchisi emas, natija muhim."
+        }
+      ]
+    },
+    {
+      "day": 186,
+      "level": "B1",
+      "title": "Reported speech",
+      "explanation": "Tell dan keyin odatda tinglovchi ko‘rsatiladi.",
+      "exercises": [
+        {
+          "question": "She told ___ that she was busy.",
+          "options": [
+            "me",
+            "to me",
+            "I"
+          ],
+          "correctIndex": 0,
+          "explanation": "Tell dan keyin odatda tinglovchi ko‘rsatiladi."
+        },
+        {
+          "question": "He said that he ___ help.",
+          "options": [
+            "would",
+            "will to",
+            "can to"
+          ],
+          "correctIndex": 0,
+          "explanation": "Tell dan keyin odatda tinglovchi ko‘rsatiladi."
+        }
+      ]
+    },
+    {
+      "day": 187,
+      "level": "B1",
+      "title": "Second conditional",
+      "explanation": "Faraziy maslahat: If I were you, I would ...",
+      "exercises": [
+        {
+          "question": "If I were you, I ___ apologise.",
+          "options": [
+            "would",
+            "will",
+            "am"
+          ],
+          "correctIndex": 0,
+          "explanation": "Faraziy maslahat: If I were you, I would ..."
+        },
+        {
+          "question": "If we had a car, we would ___ there.",
+          "options": [
+            "drive",
+            "drove",
+            "driving"
+          ],
+          "correctIndex": 0,
+          "explanation": "Faraziy maslahat: If I were you, I would ..."
+        }
+      ]
+    },
+    {
+      "day": 188,
+      "level": "B1",
+      "title": "Past perfect",
+      "explanation": "Had + uchinchi shakl oldin tugagan voqeani bildiradi.",
+      "exercises": [
+        {
+          "question": "By the time I called, she had ___.",
+          "options": [
+            "gone",
+            "went",
+            "go"
+          ],
+          "correctIndex": 0,
+          "explanation": "Had + uchinchi shakl oldin tugagan voqeani bildiradi."
+        },
+        {
+          "question": "They had ___ dinner before we arrived.",
+          "options": [
+            "eaten",
+            "ate",
+            "eat"
+          ],
+          "correctIndex": 0,
+          "explanation": "Had + uchinchi shakl oldin tugagan voqeani bildiradi."
+        }
+      ]
+    },
+    {
+      "day": 189,
+      "level": "B1",
+      "title": "Gerunds",
+      "explanation": "Mind va finish dan keyin -ing ishlatiladi.",
+      "exercises": [
+        {
+          "question": "Do you mind ___ the window?",
+          "options": [
+            "opening",
+            "open",
+            "to open"
+          ],
+          "correctIndex": 0,
+          "explanation": "Mind va finish dan keyin -ing ishlatiladi."
+        },
+        {
+          "question": "He finished ___ the report.",
+          "options": [
+            "writing",
+            "write",
+            "to write"
+          ],
+          "correctIndex": 0,
+          "explanation": "Mind va finish dan keyin -ing ishlatiladi."
+        }
+      ]
+    },
+    {
+      "day": 190,
+      "level": "B1",
+      "title": "Infinitives",
+      "explanation": "Promise va refuse dan keyin to + fe’l ishlatiladi.",
+      "exercises": [
+        {
+          "question": "She promised ___ early.",
+          "options": [
+            "to arrive",
+            "arriving",
+            "arrived"
+          ],
+          "correctIndex": 0,
+          "explanation": "Promise va refuse dan keyin to + fe’l ishlatiladi."
+        },
+        {
+          "question": "He refused ___ the document.",
+          "options": [
+            "to sign",
+            "signing",
+            "signed"
+          ],
+          "correctIndex": 0,
+          "explanation": "Promise va refuse dan keyin to + fe’l ishlatiladi."
+        }
+      ]
+    },
+    {
+      "day": 191,
+      "level": "B1",
+      "title": "Phrasal verbs",
+      "explanation": "Put off — kechiktirmoq; turn down — rad etmoq.",
+      "exercises": [
+        {
+          "question": "We put ___ the meeting until Friday.",
+          "options": [
+            "off",
+            "in",
+            "up"
+          ],
+          "correctIndex": 0,
+          "explanation": "Put off — kechiktirmoq; turn down — rad etmoq."
+        },
+        {
+          "question": "She turned ___ the offer.",
+          "options": [
+            "down",
+            "on",
+            "into"
+          ],
+          "correctIndex": 0,
+          "explanation": "Put off — kechiktirmoq; turn down — rad etmoq."
+        }
+      ]
+    },
+    {
+      "day": 192,
+      "level": "B1",
+      "title": "Collocations",
+      "explanation": "Pay attention va meet a deadline odatiy birikmalar.",
+      "exercises": [
+        {
+          "question": "Please ___ attention to the instructions.",
+          "options": [
+            "pay",
+            "make",
+            "take"
+          ],
+          "correctIndex": 0,
+          "explanation": "Pay attention va meet a deadline odatiy birikmalar."
+        },
+        {
+          "question": "We must ___ the deadline.",
+          "options": [
+            "meet",
+            "do",
+            "catch"
+          ],
+          "correctIndex": 0,
+          "explanation": "Pay attention va meet a deadline odatiy birikmalar."
+        }
+      ]
+    },
+    {
+      "day": 193,
+      "level": "B1",
+      "title": "Opinions",
+      "explanation": "From my perspective — mening nuqtai nazarimdan.",
+      "exercises": [
+        {
+          "question": "___ my perspective, the plan is practical.",
+          "options": [
+            "From",
+            "At",
+            "On"
+          ],
+          "correctIndex": 0,
+          "explanation": "From my perspective — mening nuqtai nazarimdan."
+        },
+        {
+          "question": "I see your point, ___ I disagree.",
+          "options": [
+            "but",
+            "because",
+            "so"
+          ],
+          "correctIndex": 0,
+          "explanation": "From my perspective — mening nuqtai nazarimdan."
+        }
+      ]
+    },
+    {
+      "day": 194,
+      "level": "B1",
+      "title": "Narrative writing",
+      "explanation": "Meanwhile bir vaqtda sodir bo‘lgan boshqa voqeani bildiradi.",
+      "exercises": [
+        {
+          "question": "I cooked dinner. ___, my brother set the table.",
+          "options": [
+            "Meanwhile",
+            "Therefore",
+            "Eventually"
+          ],
+          "correctIndex": 0,
+          "explanation": "Meanwhile bir vaqtda sodir bo‘lgan boshqa voqeani bildiradi."
+        },
+        {
+          "question": "The story begins with a description of the ___.",
+          "options": [
+            "setting",
+            "summary only",
+            "reference list"
+          ],
+          "correctIndex": 0,
+          "explanation": "Meanwhile bir vaqtda sodir bo‘lgan boshqa voqeani bildiradi."
+        }
+      ]
+    },
+    {
+      "day": 195,
+      "level": "B1",
+      "title": "News reading",
+      "explanation": "Reliable source — ishonchli manba.",
+      "exercises": [
+        {
+          "question": "Before sharing news, check the ___.",
+          "options": [
+            "source",
+            "font",
+            "colour"
+          ],
+          "correctIndex": 0,
+          "explanation": "Reliable source — ishonchli manba."
+        },
+        {
+          "question": "An eyewitness is someone who ___ an event.",
+          "options": [
+            "saw",
+            "invented",
+            "forgot"
+          ],
+          "correctIndex": 0,
+          "explanation": "Reliable source — ishonchli manba."
+        }
+      ]
+    },
+    {
+      "day": 196,
+      "level": "B1",
+      "title": "Discussion",
+      "explanation": "On the other hand muqobil nuqtai nazarni bildiradi.",
+      "exercises": [
+        {
+          "question": "Online learning is flexible. ___, it requires discipline.",
+          "options": [
+            "On the other hand",
+            "For example",
+            "Similarly"
+          ],
+          "correctIndex": 0,
+          "explanation": "On the other hand muqobil nuqtai nazarni bildiradi."
+        },
+        {
+          "question": "Which phrase politely invites another opinion?",
+          "options": [
+            "What do you think?",
+            "You are wrong.",
+            "Stop talking."
+          ],
+          "correctIndex": 0,
+          "explanation": "On the other hand muqobil nuqtai nazarni bildiradi."
+        }
+      ]
+    },
+    {
+      "day": 197,
+      "level": "B1",
+      "title": "Summarising",
+      "explanation": "Paraphrase ma’noni saqlab boshqa so‘zlarda ifodalaydi.",
+      "exercises": [
+        {
+          "question": "Choose the paraphrase: The shop closed early.",
+          "options": [
+            "The shop shut before its usual time.",
+            "The shop opened late.",
+            "The shop stayed open longer."
+          ],
+          "correctIndex": 0,
+          "explanation": "Paraphrase ma’noni saqlab boshqa so‘zlarda ifodalaydi."
+        },
+        {
+          "question": "A summary should avoid ___.",
+          "options": [
+            "unnecessary details",
+            "main points",
+            "clear language"
+          ],
+          "correctIndex": 0,
+          "explanation": "Paraphrase ma’noni saqlab boshqa so‘zlarda ifodalaydi."
+        }
+      ]
+    },
+    {
+      "day": 198,
+      "level": "B1",
+      "title": "Formal email",
+      "explanation": "Rasmiy xatda muloyim va aniq so‘rov ishlatiladi.",
+      "exercises": [
+        {
+          "question": "I would be grateful if you ___ reply.",
+          "options": [
+            "could",
+            "must to",
+            "can to"
+          ],
+          "correctIndex": 0,
+          "explanation": "Rasmiy xatda muloyim va aniq so‘rov ishlatiladi."
+        },
+        {
+          "question": "Choose a formal closing.",
+          "options": [
+            "Yours faithfully",
+            "See ya",
+            "Bye mate"
+          ],
+          "correctIndex": 0,
+          "explanation": "Rasmiy xatda muloyim va aniq so‘rov ishlatiladi."
+        }
+      ]
+    },
+    {
+      "day": 199,
+      "level": "B1",
+      "title": "Passive voice",
+      "explanation": "Modal fe’llar bilan be + past participle ishlatiladi.",
+      "exercises": [
+        {
+          "question": "The form must be ___.",
+          "options": [
+            "signed",
+            "sign",
+            "signing"
+          ],
+          "correctIndex": 0,
+          "explanation": "Modal fe’llar bilan be + past participle ishlatiladi."
+        }
+      ]
+    },
+    {
+      "day": 200,
+      "level": "B1",
+      "title": "Reported speech",
+      "explanation": "Bilvosita savolda darak gap tartibi saqlanadi.",
+      "exercises": [
+        {
+          "question": "She asked where I ___.",
+          "options": [
+            "lived",
+            "did live",
+            "do live"
+          ],
+          "correctIndex": 0,
+          "explanation": "Bilvosita savolda darak gap tartibi saqlanadi."
+        }
+      ]
+    },
+    {
+      "day": 201,
+      "level": "B1",
+      "title": "Second conditional",
+      "explanation": "Would + asosiy fe’l faraziy natijani bildiradi.",
+      "exercises": [
+        {
+          "question": "If I knew his number, I would ___ him.",
+          "options": [
+            "call",
+            "called",
+            "calling"
+          ],
+          "correctIndex": 0,
+          "explanation": "Would + asosiy fe’l faraziy natijani bildiradi."
+        }
+      ]
+    },
+    {
+      "day": 202,
+      "level": "B1",
+      "title": "Past perfect",
+      "explanation": "Oldin tugagan harakat had bilan ifodalanadi.",
+      "exercises": [
+        {
+          "question": "He had already ___ when I arrived.",
+          "options": [
+            "departed",
+            "depart",
+            "departing"
+          ],
+          "correctIndex": 0,
+          "explanation": "Oldin tugagan harakat had bilan ifodalanadi."
+        }
+      ]
+    },
+    {
+      "day": 203,
+      "level": "B1",
+      "title": "Gerunds",
+      "explanation": "Predlogdan keyin fe’lning ing shakli keladi.",
+      "exercises": [
+        {
+          "question": "She is interested in ___ English.",
+          "options": [
+            "learning",
+            "learn",
+            "to learn"
+          ],
+          "correctIndex": 0,
+          "explanation": "Predlogdan keyin fe’lning ing shakli keladi."
+        }
+      ]
+    },
+    {
+      "day": 204,
+      "level": "B1",
+      "title": "Infinitives",
+      "explanation": "Maqsadni ifodalash uchun to + fe’l ishlatiladi.",
+      "exercises": [
+        {
+          "question": "I went to the library ___ study.",
+          "options": [
+            "to",
+            "for",
+            "at"
+          ],
+          "correctIndex": 0,
+          "explanation": "Maqsadni ifodalash uchun to + fe’l ishlatiladi."
+        }
+      ]
+    },
+    {
+      "day": 205,
+      "level": "B1",
+      "title": "Phrasal verbs",
+      "explanation": "Run out of — tugab qolmoq.",
+      "exercises": [
+        {
+          "question": "We ran out ___ milk.",
+          "options": [
+            "of",
+            "at",
+            "on"
+          ],
+          "correctIndex": 0,
+          "explanation": "Run out of — tugab qolmoq."
+        }
+      ]
+    },
+    {
+      "day": 206,
+      "level": "B1",
+      "title": "Collocations",
+      "explanation": "Heavy rain tabiiy birikma.",
+      "exercises": [
+        {
+          "question": "There was ___ rain yesterday.",
+          "options": [
+            "heavy",
+            "strongly",
+            "large"
+          ],
+          "correctIndex": 0,
+          "explanation": "Heavy rain tabiiy birikma."
+        }
+      ]
+    },
+    {
+      "day": 207,
+      "level": "B1",
+      "title": "Opinions",
+      "explanation": "Dalil fikrni asoslaydi.",
+      "exercises": [
+        {
+          "question": "Which phrase introduces a reason?",
+          "options": [
+            "This is because",
+            "In contrast",
+            "To conclude"
+          ],
+          "correctIndex": 0,
+          "explanation": "Dalil fikrni asoslaydi."
+        }
+      ]
+    },
+    {
+      "day": 208,
+      "level": "B1",
+      "title": "Narrative writing",
+      "explanation": "Past continuous davom etayotgan fon harakatini bildiradi.",
+      "exercises": [
+        {
+          "question": "I ___ walking when it started raining.",
+          "options": [
+            "was",
+            "have",
+            "did"
+          ],
+          "correctIndex": 0,
+          "explanation": "Past continuous davom etayotgan fon harakatini bildiradi."
+        }
+      ]
+    },
+    {
+      "day": 209,
+      "level": "B1",
+      "title": "News reading",
+      "explanation": "Fact tekshiriladigan ma’lumotdir.",
+      "exercises": [
+        {
+          "question": "Which is a verifiable fact?",
+          "options": [
+            "The meeting began at noon.",
+            "The meeting was boring.",
+            "It was the best meeting."
+          ],
+          "correctIndex": 0,
+          "explanation": "Fact tekshiriladigan ma’lumotdir."
+        }
+      ]
+    },
+    {
+      "day": 210,
+      "level": "B1",
+      "title": "Discussion",
+      "explanation": "Muloyim e’tiroz fikrga qaratiladi.",
+      "exercises": [
+        {
+          "question": "Choose a polite disagreement.",
+          "options": [
+            "I see it differently.",
+            "You know nothing.",
+            "Be quiet."
+          ],
+          "correctIndex": 0,
+          "explanation": "Muloyim e’tiroz fikrga qaratiladi."
+        }
+      ]
+    },
+    {
+      "day": 211,
+      "level": "B1",
+      "title": "Summarising",
+      "explanation": "Xulosada yangi dalil kiritilmaydi.",
+      "exercises": [
+        {
+          "question": "A summary should preserve the original ___.",
+          "options": [
+            "meaning",
+            "font",
+            "length"
+          ],
+          "correctIndex": 0,
+          "explanation": "Xulosada yangi dalil kiritilmaydi."
+        }
+      ]
+    },
+    {
+      "day": 212,
+      "level": "B1",
+      "title": "Formal email",
+      "explanation": "Could you please muloyim so‘rovdir.",
+      "exercises": [
+        {
+          "question": "Could you please ___ the schedule?",
+          "options": [
+            "confirm",
+            "confirmed",
+            "confirming"
+          ],
+          "correctIndex": 0,
+          "explanation": "Could you please muloyim so‘rovdir."
+        }
+      ]
+    }
+  ]
+}
