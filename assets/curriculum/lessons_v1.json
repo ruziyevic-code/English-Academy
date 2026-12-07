@@ -8250,6 +8250,426 @@
           "explanation": "Sinovdan keyin xatolarni ko‘nikma bo‘yicha ajrating: savolni tushunish, grammatika, lug‘at, vaqt va dalil. O‘z-o‘zini baholash rasmiy IELTS band score emas."
         }
       ]
+    },
+    {
+      "day": 321,
+      "level": "C1",
+      "title": "Advanced collocations — yo‘naltirilgan mashq",
+      "explanation": "Reach a consensus — kelishuvga erishmoq; substantiate a claim — da’voni dalillamoq; mitigate a risk — xavfni kamaytirmoq.\nMustaqil vazifa: Write a paragraph about a fictional committee using these expressions.\nTekshiruv: javobingizni dalil, mazmun va til aniqligi bo‘yicha qayta ko‘rib chiqing.",
+      "exercises": [
+        {
+          "question": "The committee reached a ___.",
+          "options": [
+            "consensus",
+            "consentingly",
+            "consensual"
+          ],
+          "correctIndex": 0,
+          "explanation": "Reach a consensus — kelishuvga erishmoq; substantiate a claim — da’voni dalillamoq; mitigate a risk — xavfni kamaytirmoq."
+        },
+        {
+          "question": "Evidence can ___ a claim.",
+          "options": [
+            "substantiate",
+            "speak",
+            "utter"
+          ],
+          "correctIndex": 0,
+          "explanation": "Reach a consensus — kelishuvga erishmoq; substantiate a claim — da’voni dalillamoq; mitigate a risk — xavfni kamaytirmoq."
+        }
+      ]
+    },
+    {
+      "day": 322,
+      "level": "C1",
+      "title": "Hedging — yo‘naltirilgan mashq",
+      "explanation": "Dalil chegarasini ko‘rsatish uchun to some extent, arguably, is consistent with ishlatiladi. Consistent with sababni isbotlamaydi.\nMustaqil vazifa: Rewrite three exaggerated research conclusions.\nTekshiruv: javobingizni dalil, mazmun va til aniqligi bo‘yicha qayta ko‘rib chiqing.",
+      "exercises": [
+        {
+          "question": "The result is consistent ___ the hypothesis.",
+          "options": [
+            "with",
+            "at",
+            "for"
+          ],
+          "correctIndex": 0,
+          "explanation": "Dalil chegarasini ko‘rsatish uchun to some extent, arguably, is consistent with ishlatiladi. Consistent with sababni isbotlamaydi."
+        },
+        {
+          "question": "Which is cautious?",
+          "options": [
+            "The approach may be useful in some contexts.",
+            "It works universally.",
+            "It cannot fail."
+          ],
+          "correctIndex": 0,
+          "explanation": "Dalil chegarasini ko‘rsatish uchun to some extent, arguably, is consistent with ishlatiladi. Consistent with sababni isbotlamaydi."
+        }
+      ]
+    },
+    {
+      "day": 323,
+      "level": "C1",
+      "title": "Nominalisation — yo‘naltirilgan mashq",
+      "explanation": "The team evaluated the plan → The evaluation of the plan. Otli shakl mavzuni davom ettirishga yordam beradi; bajaruvchini yashirib qo‘ymaslik kerak.\nMustaqil vazifa: Rewrite four sentences and identify the actor in each.\nTekshiruv: javobingizni dalil, mazmun va til aniqligi bo‘yicha qayta ko‘rib chiqing.",
+      "exercises": [
+        {
+          "question": "The ___ of the policy continued.",
+          "options": [
+            "implementation",
+            "implement",
+            "implemented"
+          ],
+          "correctIndex": 0,
+          "explanation": "The team evaluated the plan → The evaluation of the plan. Otli shakl mavzuni davom ettirishga yordam beradi; bajaruvchini yashirib qo‘ymaslik kerak."
+        },
+        {
+          "question": "Choose the clearer sentence.",
+          "options": [
+            "The team revised the plan.",
+            "The undertaking of revision was effectuated.",
+            "Revision stuff happened."
+          ],
+          "correctIndex": 0,
+          "explanation": "The team evaluated the plan → The evaluation of the plan. Otli shakl mavzuni davom ettirishga yordam beradi; bajaruvchini yashirib qo‘ymaslik kerak."
+        }
+      ]
+    },
+    {
+      "day": 324,
+      "level": "C1",
+      "title": "Inversion — yo‘naltirilgan mashq",
+      "explanation": "Only after va not until bilan boshlanuvchi gapda asosiy gap inversiyalanadi: Only after the meeting did we understand.\nMustaqil vazifa: Rewrite three sentences beginning with only after or not until.\nTekshiruv: javobingizni dalil, mazmun va til aniqligi bo‘yicha qayta ko‘rib chiqing.",
+      "exercises": [
+        {
+          "question": "Only then ___ she understand.",
+          "options": [
+            "did",
+            "was",
+            "has"
+          ],
+          "correctIndex": 0,
+          "explanation": "Only after va not until bilan boshlanuvchi gapda asosiy gap inversiyalanadi: Only after the meeting did we understand."
+        },
+        {
+          "question": "Not until noon ___ they arrive.",
+          "options": [
+            "did",
+            "were",
+            "had been"
+          ],
+          "correctIndex": 0,
+          "explanation": "Only after va not until bilan boshlanuvchi gapda asosiy gap inversiyalanadi: Only after the meeting did we understand."
+        }
+      ]
+    },
+    {
+      "day": 325,
+      "level": "C1",
+      "title": "Cleft sentences — yo‘naltirilgan mashq",
+      "explanation": "What surprised me was the result. It was the method, not the equipment, that made the difference. Ta’kid kontekstga mos bo‘lsin.\nMustaqil vazifa: Create three cleft sentences emphasising time, reason and object.\nTekshiruv: javobingizni dalil, mazmun va til aniqligi bo‘yicha qayta ko‘rib chiqing.",
+      "exercises": [
+        {
+          "question": "It was yesterday ___ we met.",
+          "options": [
+            "that",
+            "what",
+            "which it"
+          ],
+          "correctIndex": 0,
+          "explanation": "What surprised me was the result. It was the method, not the equipment, that made the difference. Ta’kid kontekstga mos bo‘lsin."
+        },
+        {
+          "question": "What surprised us ___ the cost.",
+          "options": [
+            "was",
+            "were being",
+            "be"
+          ],
+          "correctIndex": 0,
+          "explanation": "What surprised me was the result. It was the method, not the equipment, that made the difference. Ta’kid kontekstga mos bo‘lsin."
+        }
+      ]
+    },
+    {
+      "day": 326,
+      "level": "C1",
+      "title": "Academic synthesis — yo‘naltirilgan mashq",
+      "explanation": "Manba A (mashq): online courses improve flexibility. Manba B (mashq): learners may lack feedback online. Sintez ikkala fikrni bog‘laydi.\nMustaqil vazifa: Write 100 words integrating both fictional sources without inventing statistics.\nTekshiruv: javobingizni dalil, mazmun va til aniqligi bo‘yicha qayta ko‘rib chiqing.",
+      "exercises": [
+        {
+          "question": "Which integrates both views?",
+          "options": [
+            "Online learning offers flexibility but may limit feedback.",
+            "Online learning has no drawbacks.",
+            "Both sources oppose online courses."
+          ],
+          "correctIndex": 0,
+          "explanation": "Manba A (mashq): online courses improve flexibility. Manba B (mashq): learners may lack feedback online. Sintez ikkala fikrni bog‘laydi."
+        },
+        {
+          "question": "What should be avoided?",
+          "options": [
+            "Misrepresenting a source",
+            "Comparing claims",
+            "Acknowledging limitations"
+          ],
+          "correctIndex": 0,
+          "explanation": "Manba A (mashq): online courses improve flexibility. Manba B (mashq): learners may lack feedback online. Sintez ikkala fikrni bog‘laydi."
+        }
+      ]
+    },
+    {
+      "day": 327,
+      "level": "C1",
+      "title": "Critical reading — yo‘naltirilgan mashq",
+      "explanation": "Matn: A fictional company surveyed its own customers and reported high satisfaction, then claimed its service was best nationwide. Namuna va taqqoslash yetarliligini tekshiring.\nMustaqil vazifa: Identify two limitations and propose a stronger study.\nTekshiruv: javobingizni dalil, mazmun va til aniqligi bo‘yicha qayta ko‘rib chiqing.",
+      "exercises": [
+        {
+          "question": "Which comparison is missing?",
+          "options": [
+            "Other providers",
+            "Customer satisfaction",
+            "The company's own customers"
+          ],
+          "correctIndex": 0,
+          "explanation": "Matn: A fictional company surveyed its own customers and reported high satisfaction, then claimed its service was best nationwide. Namuna va taqqoslash yetarliligini tekshiring."
+        },
+        {
+          "question": "Which conclusion is supported?",
+          "options": [
+            "Surveyed customers reported satisfaction.",
+            "The company is best nationwide.",
+            "Every customer is satisfied."
+          ],
+          "correctIndex": 0,
+          "explanation": "Matn: A fictional company surveyed its own customers and reported high satisfaction, then claimed its service was best nationwide. Namuna va taqqoslash yetarliligini tekshiring."
+        }
+      ]
+    },
+    {
+      "day": 328,
+      "level": "C1",
+      "title": "Lecture notes — yo‘naltirilgan mashq",
+      "explanation": "Matn: A fictional lecture distinguishes renewable energy sources from energy storage. Solar generation varies with sunlight; batteries can store energy for later use. Asosiy fikrlarni qisqa belgilar bilan yozing.\nMustaqil vazifa: Listen using a reader, then reconstruct the main distinction from notes.\nTekshiruv: javobingizni dalil, mazmun va til aniqligi bo‘yicha qayta ko‘rib chiqing.",
+      "exercises": [
+        {
+          "question": "What affects solar generation?",
+          "options": [
+            "Sunlight",
+            "Book prices",
+            "Language level"
+          ],
+          "correctIndex": 0,
+          "explanation": "Matn: A fictional lecture distinguishes renewable energy sources from energy storage. Solar generation varies with sunlight; batteries can store energy for later use. Asosiy fikrlarni qisqa belgilar bilan yozing."
+        },
+        {
+          "question": "What can batteries do?",
+          "options": [
+            "Store energy",
+            "Create sunlight",
+            "Eliminate every energy cost"
+          ],
+          "correctIndex": 0,
+          "explanation": "Matn: A fictional lecture distinguishes renewable energy sources from energy storage. Solar generation varies with sunlight; batteries can store energy for later use. Asosiy fikrlarni qisqa belgilar bilan yozing."
+        }
+      ]
+    },
+    {
+      "day": 329,
+      "level": "C1",
+      "title": "Extended speaking — yo‘naltirilgan mashq",
+      "explanation": "Fikrni rivojlantirish uchun sabab, aniq misol, muqobil nuqtai nazar va xulosa bering. Pauzalar tabiiy bo‘lishi mumkin.\nMustaqil vazifa: Speak for two minutes about a community project and discuss one limitation.\nTekshiruv: javobingizni dalil, mazmun va til aniqligi bo‘yicha qayta ko‘rib chiqing.",
+      "exercises": [
+        {
+          "question": "Which expands an answer meaningfully?",
+          "options": [
+            "A relevant concrete example",
+            "An unrelated idiom",
+            "Repeating one word"
+          ],
+          "correctIndex": 0,
+          "explanation": "Fikrni rivojlantirish uchun sabab, aniq misol, muqobil nuqtai nazar va xulosa bering. Pauzalar tabiiy bo‘lishi mumkin."
+        },
+        {
+          "question": "Which is useful during self-review?",
+          "options": [
+            "Checking whether ideas connect logically",
+            "Counting pauses as automatic failures",
+            "Forcing an unfamiliar accent"
+          ],
+          "correctIndex": 0,
+          "explanation": "Fikrni rivojlantirish uchun sabab, aniq misol, muqobil nuqtai nazar va xulosa bering. Pauzalar tabiiy bo‘lishi mumkin."
+        }
+      ]
+    },
+    {
+      "day": 330,
+      "level": "C1",
+      "title": "IELTS listening — yo‘naltirilgan mashq",
+      "explanation": "Savolni oldindan o‘qing va yakuniy tuzatishni tinglang. Mashq matni: Registration costs twelve pounds, but students pay eight. The venue has changed from Room 4 to Room 7.\nMustaqil vazifa: Have the text read aloud without looking; write the student fee and final room.\nTekshiruv: javobingizni dalil, mazmun va til aniqligi bo‘yicha qayta ko‘rib chiqing.",
+      "exercises": [
+        {
+          "question": "What is the student fee?",
+          "options": [
+            "Eight pounds",
+            "Twelve pounds",
+            "Four pounds"
+          ],
+          "correctIndex": 0,
+          "explanation": "Savolni oldindan o‘qing va yakuniy tuzatishni tinglang. Mashq matni: Registration costs twelve pounds, but students pay eight. The venue has changed from Room 4 to Room 7."
+        },
+        {
+          "question": "Which room is the final venue?",
+          "options": [
+            "Room 7",
+            "Room 4",
+            "Room 8"
+          ],
+          "correctIndex": 0,
+          "explanation": "Savolni oldindan o‘qing va yakuniy tuzatishni tinglang. Mashq matni: Registration costs twelve pounds, but students pay eight. The venue has changed from Room 4 to Room 7."
+        }
+      ]
+    },
+    {
+      "day": 331,
+      "level": "C1",
+      "title": "IELTS reading — yo‘naltirilgan mashq",
+      "explanation": "Matching headings mashqida paragrafning asosiy fikrini toping. Matn: Community gardens provide shared spaces for growing food. Participants also exchange gardening knowledge and meet neighbours.\nMustaqil vazifa: Choose a heading and justify it using the whole paragraph.\nTekshiruv: javobingizni dalil, mazmun va til aniqligi bo‘yicha qayta ko‘rib chiqing.",
+      "exercises": [
+        {
+          "question": "Which heading fits best?",
+          "options": [
+            "Social and practical benefits of community gardens",
+            "The cost of imported food",
+            "History of farming machinery"
+          ],
+          "correctIndex": 0,
+          "explanation": "Matching headings mashqida paragrafning asosiy fikrini toping. Matn: Community gardens provide shared spaces for growing food. Participants also exchange gardening knowledge and meet neighbours."
+        },
+        {
+          "question": "Which benefit is stated?",
+          "options": [
+            "Sharing gardening knowledge",
+            "Guaranteed employment",
+            "Free housing"
+          ],
+          "correctIndex": 0,
+          "explanation": "Matching headings mashqida paragrafning asosiy fikrini toping. Matn: Community gardens provide shared spaces for growing food. Participants also exchange gardening knowledge and meet neighbours."
+        }
+      ]
+    },
+    {
+      "day": 332,
+      "level": "C1",
+      "title": "IELTS writing task 1 — yo‘naltirilgan mashq",
+      "explanation": "Academic Task 1 da raqamlarni taqqoslang va sabablarni taxmin qilmang. Mashq: A shahri velosiped ulushi 2015: 10%, 2025: 25%; B shahri 20%, 30%.\nMustaqil vazifa: Write at least 150 words describing the fictional figures, with an overview.\nTekshiruv: javobingizni dalil, mazmun va til aniqligi bo‘yicha qayta ko‘rib chiqing.",
+      "exercises": [
+        {
+          "question": "Which city had the larger increase?",
+          "options": [
+            "City A",
+            "City B",
+            "Both equal"
+          ],
+          "correctIndex": 0,
+          "explanation": "Academic Task 1 da raqamlarni taqqoslang va sabablarni taxmin qilmang. Mashq: A shahri velosiped ulushi 2015: 10%, 2025: 25%; B shahri 20%, 30%."
+        },
+        {
+          "question": "Which claim is unsupported?",
+          "options": [
+            "New laws caused the increase.",
+            "Both shares increased.",
+            "City B had a higher final share."
+          ],
+          "correctIndex": 0,
+          "explanation": "Academic Task 1 da raqamlarni taqqoslang va sabablarni taxmin qilmang. Mashq: A shahri velosiped ulushi 2015: 10%, 2025: 25%; B shahri 20%, 30%."
+        }
+      ]
+    },
+    {
+      "day": 333,
+      "level": "C1",
+      "title": "IELTS writing task 2 — yo‘naltirilgan mashq",
+      "explanation": "Discuss both views savolida ikkala pozitsiyani izohlang va o‘z fikringizni asoslang. Task response uchun savolning barcha qismlari muhim.\nMustaqil vazifa: Write at least 250 words: Some prefer studying alone, others in groups. Discuss both views and give your opinion.\nTekshiruv: javobingizni dalil, mazmun va til aniqligi bo‘yicha qayta ko‘rib chiqing.",
+      "exercises": [
+        {
+          "question": "What must this prompt address?",
+          "options": [
+            "Both views and your opinion",
+            "Only one view",
+            "Only definitions"
+          ],
+          "correctIndex": 0,
+          "explanation": "Discuss both views savolida ikkala pozitsiyani izohlang va o‘z fikringizni asoslang. Task response uchun savolning barcha qismlari muhim."
+        },
+        {
+          "question": "Which supports a position?",
+          "options": [
+            "A relevant explanation and example",
+            "An unrelated quotation",
+            "Repeating the prompt"
+          ],
+          "correctIndex": 0,
+          "explanation": "Discuss both views savolida ikkala pozitsiyani izohlang va o‘z fikringizni asoslang. Task response uchun savolning barcha qismlari muhim."
+        }
+      ]
+    },
+    {
+      "day": 334,
+      "level": "C1",
+      "title": "IELTS speaking — yo‘naltirilgan mashq",
+      "explanation": "Part 2 mashqida bir daqiqa tayyorgarlik va 1–2 daqiqa nutq; Part 3 da umumiyroq savollarni rivojlantiring.\nMustaqil vazifa: Describe a place where people can learn; then discuss how public learning spaces could improve.\nTekshiruv: javobingizni dalil, mazmun va til aniqligi bo‘yicha qayta ko‘rib chiqing.",
+      "exercises": [
+        {
+          "question": "Which fits Part 3?",
+          "options": [
+            "Why are public learning spaces important?",
+            "What is your first name?",
+            "Spell this isolated word."
+          ],
+          "correctIndex": 0,
+          "explanation": "Part 2 mashqida bir daqiqa tayyorgarlik va 1–2 daqiqa nutq; Part 3 da umumiyroq savollarni rivojlantiring."
+        },
+        {
+          "question": "Which preparation is useful?",
+          "options": [
+            "Brief notes of key ideas",
+            "Memorising a fixed essay",
+            "Writing every sentence in advance"
+          ],
+          "correctIndex": 0,
+          "explanation": "Part 2 mashqida bir daqiqa tayyorgarlik va 1–2 daqiqa nutq; Part 3 da umumiyroq savollarni rivojlantiring."
+        }
+      ]
+    },
+    {
+      "day": 335,
+      "level": "C1",
+      "title": "Mock review — yo‘naltirilgan mashq",
+      "explanation": "Mashq natijasini ko‘nikma va xato turi bo‘yicha qayd eting. Rasmiy bandni ikki savoldan aniqlab bo‘lmaydi.\nMustaqil vazifa: Repeat one reading, listening, writing and speaking task; record specific improvements and unresolved errors.\nTekshiruv: javobingizni dalil, mazmun va til aniqligi bo‘yicha qayta ko‘rib chiqing.",
+      "exercises": [
+        {
+          "question": "Which is a measurable improvement?",
+          "options": [
+            "Fewer unsupported reading answers",
+            "Feeling certain of band 9",
+            "Finishing without reviewing"
+          ],
+          "correctIndex": 0,
+          "explanation": "Mashq natijasini ko‘nikma va xato turi bo‘yicha qayd eting. Rasmiy bandni ikki savoldan aniqlab bo‘lmaydi."
+        },
+        {
+          "question": "Which is appropriate after repeated errors?",
+          "options": [
+            "Practise the specific weak skill",
+            "Ignore the errors",
+            "Invent a higher score"
+          ],
+          "correctIndex": 0,
+          "explanation": "Mashq natijasini ko‘nikma va xato turi bo‘yicha qayd eting. Rasmiy bandni ikki savoldan aniqlab bo‘lmaydi."
+        }
+      ]
     }
   ]
 }
