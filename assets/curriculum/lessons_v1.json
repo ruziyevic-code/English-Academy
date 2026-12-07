@@ -9090,6 +9090,426 @@
           "explanation": "Mashq natijasini aniq mezonlar bilan tahlil qiling. Reading va Listening javoblarini kalit bilan, Writing va Speakingni sifat mezonlari bilan tekshiring. O‘z bahosi rasmiy band emas."
         }
       ]
+    },
+    {
+      "day": 351,
+      "level": "C1",
+      "title": "Advanced collocations — yakuniy takrorlash",
+      "explanation": "Draw a distinction, meet a requirement, provide insight — birikmalarni kontekstda qo‘llang.\nMustaqil vazifa: Write a formal recommendation using all three collocations.\nTekshiruv: javoblarni tahlil qiling va zaif mavzularni takrorlang.",
+      "exercises": [
+        {
+          "question": "Draw a ___ between the methods.",
+          "options": [
+            "distinction",
+            "distinct",
+            "distinctly"
+          ],
+          "correctIndex": 0,
+          "explanation": "Draw a distinction, meet a requirement, provide insight — birikmalarni kontekstda qo‘llang."
+        },
+        {
+          "question": "The report provides insight ___ the problem.",
+          "options": [
+            "into",
+            "at",
+            "on to"
+          ],
+          "correctIndex": 0,
+          "explanation": "Draw a distinction, meet a requirement, provide insight — birikmalarni kontekstda qo‘llang."
+        }
+      ]
+    },
+    {
+      "day": 352,
+      "level": "C1",
+      "title": "Hedging — yakuniy takrorlash",
+      "explanation": "Dalilga mos ehtiyotkor xulosa yozing: the evidence points to, may partly explain, remains uncertain.\nMustaqil vazifa: Revise five overly certain statements and explain your choices.\nTekshiruv: javoblarni tahlil qiling va zaif mavzularni takrorlang.",
+      "exercises": [
+        {
+          "question": "Which is appropriately cautious?",
+          "options": [
+            "This may partly explain the result.",
+            "This proves every claim.",
+            "There can be no uncertainty."
+          ],
+          "correctIndex": 0,
+          "explanation": "Dalilga mos ehtiyotkor xulosa yozing: the evidence points to, may partly explain, remains uncertain."
+        },
+        {
+          "question": "The outcome remains ___.",
+          "options": [
+            "uncertain",
+            "uncertainty",
+            "uncertainly"
+          ],
+          "correctIndex": 0,
+          "explanation": "Dalilga mos ehtiyotkor xulosa yozing: the evidence points to, may partly explain, remains uncertain."
+        }
+      ]
+    },
+    {
+      "day": 353,
+      "level": "C1",
+      "title": "Nominalisation — yakuniy takrorlash",
+      "explanation": "The researchers compared the results → the researchers' comparison of the results. Aniqlik uchun bajaruvchini saqlang.\nMustaqil vazifa: Rewrite five sentences using noun forms, then simplify two overly dense sentences.\nTekshiruv: javoblarni tahlil qiling va zaif mavzularni takrorlang.",
+      "exercises": [
+        {
+          "question": "The ___ of the results revealed differences.",
+          "options": [
+            "comparison",
+            "compare",
+            "comparative"
+          ],
+          "correctIndex": 0,
+          "explanation": "The researchers compared the results → the researchers' comparison of the results. Aniqlik uchun bajaruvchini saqlang."
+        },
+        {
+          "question": "Which is clearest?",
+          "options": [
+            "The researchers compared the results.",
+            "The comparison undertaking was effectuated.",
+            "Result stuff occurred."
+          ],
+          "correctIndex": 0,
+          "explanation": "The researchers compared the results → the researchers' comparison of the results. Aniqlik uchun bajaruvchini saqlang."
+        }
+      ]
+    },
+    {
+      "day": 354,
+      "level": "C1",
+      "title": "Inversion — yakuniy takrorlash",
+      "explanation": "Had I known = If I had known; Were it possible = If it were possible. Rasmiy shart gaplarda if tushirilishi mumkin.\nMustaqil vazifa: Rewrite three conditional sentences using inversion.\nTekshiruv: javoblarni tahlil qiling va zaif mavzularni takrorlang.",
+      "exercises": [
+        {
+          "question": "Had I ___, I would have helped.",
+          "options": [
+            "known",
+            "know",
+            "knowing"
+          ],
+          "correctIndex": 0,
+          "explanation": "Had I known = If I had known; Were it possible = If it were possible. Rasmiy shart gaplarda if tushirilishi mumkin."
+        },
+        {
+          "question": "Were it possible, we ___ reconsider.",
+          "options": [
+            "would",
+            "had",
+            "were"
+          ],
+          "correctIndex": 0,
+          "explanation": "Had I known = If I had known; Were it possible = If it were possible. Rasmiy shart gaplarda if tushirilishi mumkin."
+        }
+      ]
+    },
+    {
+      "day": 355,
+      "level": "C1",
+      "title": "Cleft sentences — yakuniy takrorlash",
+      "explanation": "What matters most is clarity. It was the explanation that helped. Ta’kidlangan bo‘lakni kontekstga mos tanlang.\nMustaqil vazifa: Write four cleft sentences and explain their emphasis.\nTekshiruv: javoblarni tahlil qiling va zaif mavzularni takrorlang.",
+      "exercises": [
+        {
+          "question": "What matters most ___ clarity.",
+          "options": [
+            "is",
+            "be",
+            "are being"
+          ],
+          "correctIndex": 0,
+          "explanation": "What matters most is clarity. It was the explanation that helped. Ta’kidlangan bo‘lakni kontekstga mos tanlang."
+        },
+        {
+          "question": "It was the explanation ___ helped.",
+          "options": [
+            "that",
+            "what",
+            "where"
+          ],
+          "correctIndex": 0,
+          "explanation": "What matters most is clarity. It was the explanation that helped. Ta’kidlangan bo‘lakni kontekstga mos tanlang."
+        }
+      ]
+    },
+    {
+      "day": 356,
+      "level": "C1",
+      "title": "Academic synthesis — yakuniy takrorlash",
+      "explanation": "Mashq manbasi A: flexible schedules improve access. B: regular meetings help coordination. Ikkala fikrni umumiy xulosaga bog‘lang.\nMustaqil vazifa: Write a 150-word synthesis, distinguishing claims from your interpretation.\nTekshiruv: javoblarni tahlil qiling va zaif mavzularni takrorlang.",
+      "exercises": [
+        {
+          "question": "Which integrates both claims?",
+          "options": [
+            "Flexibility and regular coordination may complement each other.",
+            "Schedules never matter.",
+            "Both sources reject meetings."
+          ],
+          "correctIndex": 0,
+          "explanation": "Mashq manbasi A: flexible schedules improve access. B: regular meetings help coordination. Ikkala fikrni umumiy xulosaga bog‘lang."
+        },
+        {
+          "question": "Which should be avoided?",
+          "options": [
+            "Inventing source findings",
+            "Comparing perspectives",
+            "Qualifying conclusions"
+          ],
+          "correctIndex": 0,
+          "explanation": "Mashq manbasi A: flexible schedules improve access. B: regular meetings help coordination. Ikkala fikrni umumiy xulosaga bog‘lang."
+        }
+      ]
+    },
+    {
+      "day": 357,
+      "level": "C1",
+      "title": "Critical reading — yakuniy takrorlash",
+      "explanation": "Matn: A fictional study compared two classes taught by different teachers. One class scored higher. The authors attributed the difference solely to textbooks. O‘qituvchi ta’siri muqobil izohdir.\nMustaqil vazifa: Identify a confounding factor and propose a fairer comparison.\nTekshiruv: javoblarni tahlil qiling va zaif mavzularni takrorlang.",
+      "exercises": [
+        {
+          "question": "Which factor could affect the result?",
+          "options": [
+            "Different teachers",
+            "The report title",
+            "The page number"
+          ],
+          "correctIndex": 0,
+          "explanation": "Matn: A fictional study compared two classes taught by different teachers. One class scored higher. The authors attributed the difference solely to textbooks. O‘qituvchi ta’siri muqobil izohdir."
+        },
+        {
+          "question": "Which conclusion is supported?",
+          "options": [
+            "One class scored higher.",
+            "Textbooks alone caused the difference.",
+            "All students prefer the same textbook."
+          ],
+          "correctIndex": 0,
+          "explanation": "Matn: A fictional study compared two classes taught by different teachers. One class scored higher. The authors attributed the difference solely to textbooks. O‘qituvchi ta’siri muqobil izohdir."
+        }
+      ]
+    },
+    {
+      "day": 358,
+      "level": "C1",
+      "title": "Lecture notes — yakuniy takrorlash",
+      "explanation": "Mashq matni: Public transport can reduce dependence on cars, but reliability and accessibility influence its use. Investment alone does not guarantee increased ridership.\nMustaqil vazifa: Ask a reader to read the text; take notes and give a spoken summary.\nTekshiruv: javoblarni tahlil qiling va zaif mavzularni takrorlang.",
+      "exercises": [
+        {
+          "question": "Which influences transport use?",
+          "options": [
+            "Reliability and accessibility",
+            "Book length",
+            "School grades"
+          ],
+          "correctIndex": 0,
+          "explanation": "Mashq matni: Public transport can reduce dependence on cars, but reliability and accessibility influence its use. Investment alone does not guarantee increased ridership."
+        },
+        {
+          "question": "Does investment guarantee increased ridership?",
+          "options": [
+            "No",
+            "Yes",
+            "The passage guarantees it twice"
+          ],
+          "correctIndex": 0,
+          "explanation": "Mashq matni: Public transport can reduce dependence on cars, but reliability and accessibility influence its use. Investment alone does not guarantee increased ridership."
+        }
+      ]
+    },
+    {
+      "day": 359,
+      "level": "C1",
+      "title": "Extended speaking — yakuniy takrorlash",
+      "explanation": "Nutqda aniq pozitsiya, misol, qarshi fikr va xulosa bering. Ovoz yozuvini tinglab tushunarlilikni baholang.\nMustaqil vazifa: Speak for three minutes about improving access to education; revise unclear sections.\nTekshiruv: javoblarni tahlil qiling va zaif mavzularni takrorlang.",
+      "exercises": [
+        {
+          "question": "Which acknowledges a counterargument?",
+          "options": [
+            "A reasonable objection is that funding is limited.",
+            "Nobody can disagree.",
+            "That is irrelevant by definition."
+          ],
+          "correctIndex": 0,
+          "explanation": "Nutqda aniq pozitsiya, misol, qarshi fikr va xulosa bering. Ovoz yozuvini tinglab tushunarlilikni baholang."
+        },
+        {
+          "question": "Which supports intelligibility?",
+          "options": [
+            "Clear phrasing and appropriate stress",
+            "Maximum speaking speed",
+            "Using unfamiliar words randomly"
+          ],
+          "correctIndex": 0,
+          "explanation": "Nutqda aniq pozitsiya, misol, qarshi fikr va xulosa bering. Ovoz yozuvini tinglab tushunarlilikni baholang."
+        }
+      ]
+    },
+    {
+      "day": 360,
+      "level": "C1",
+      "title": "IELTS listening — yakuniy takrorlash",
+      "explanation": "Mashq matni: The seminar starts at eleven on Friday. The original venue was Hall A, but it has moved to Hall C. Participants should bring identification.\nMustaqil vazifa: Listen without reading using a reader; record time, venue and required item.\nTekshiruv: javoblarni tahlil qiling va zaif mavzularni takrorlang.",
+      "exercises": [
+        {
+          "question": "Which hall is correct?",
+          "options": [
+            "Hall C",
+            "Hall A",
+            "Hall B"
+          ],
+          "correctIndex": 0,
+          "explanation": "Mashq matni: The seminar starts at eleven on Friday. The original venue was Hall A, but it has moved to Hall C. Participants should bring identification."
+        },
+        {
+          "question": "What must participants bring?",
+          "options": [
+            "Identification",
+            "A laptop",
+            "A map"
+          ],
+          "correctIndex": 0,
+          "explanation": "Mashq matni: The seminar starts at eleven on Friday. The original venue was Hall A, but it has moved to Hall C. Participants should bring identification."
+        }
+      ]
+    },
+    {
+      "day": 361,
+      "level": "C1",
+      "title": "IELTS reading — yakuniy takrorlash",
+      "explanation": "Matn: A fictional college introduced optional workshops in September. Attendance rose in October. The report did not measure examination outcomes.\nMustaqil vazifa: Classify statements as True, False or Not Given and explain evidence.\nTekshiruv: javoblarni tahlil qiling va zaif mavzularni takrorlang.",
+      "exercises": [
+        {
+          "question": "The workshops were compulsory.",
+          "options": [
+            "False",
+            "True",
+            "Not Given"
+          ],
+          "correctIndex": 0,
+          "explanation": "Matn: A fictional college introduced optional workshops in September. Attendance rose in October. The report did not measure examination outcomes."
+        },
+        {
+          "question": "Examination results improved.",
+          "options": [
+            "Not Given",
+            "True",
+            "False"
+          ],
+          "correctIndex": 0,
+          "explanation": "Matn: A fictional college introduced optional workshops in September. Attendance rose in October. The report did not measure examination outcomes."
+        }
+      ]
+    },
+    {
+      "day": 362,
+      "level": "C1",
+      "title": "IELTS writing task 1 — yakuniy takrorlash",
+      "explanation": "Mashq ma’lumotlari: 2015/2025 energiya ulushi: solar 10/25%, wind 20/30%, other 70/45%. Overview va asosiy taqqoslashlarni yozing; sabablarni o‘ylab topmang.\nMustaqil vazifa: Write at least 150 words in about 20 minutes, then review accuracy.\nTekshiruv: javoblarni tahlil qiling va zaif mavzularni takrorlang.",
+      "exercises": [
+        {
+          "question": "Which category fell?",
+          "options": [
+            "Other",
+            "Solar",
+            "Wind"
+          ],
+          "correctIndex": 0,
+          "explanation": "Mashq ma’lumotlari: 2015/2025 energiya ulushi: solar 10/25%, wind 20/30%, other 70/45%. Overview va asosiy taqqoslashlarni yozing; sabablarni o‘ylab topmang."
+        },
+        {
+          "question": "How much did solar rise?",
+          "options": [
+            "15 percentage points",
+            "25 percentage points",
+            "10 percentage points"
+          ],
+          "correctIndex": 0,
+          "explanation": "Mashq ma’lumotlari: 2015/2025 energiya ulushi: solar 10/25%, wind 20/30%, other 70/45%. Overview va asosiy taqqoslashlarni yozing; sabablarni o‘ylab topmang."
+        }
+      ]
+    },
+    {
+      "day": 363,
+      "level": "C1",
+      "title": "IELTS writing task 2 — yakuniy takrorlash",
+      "explanation": "Problem-solution savolida muammoni tushuntiring va unga mos yechimni asoslang. Har paragrafni aniq rivojlantiring.\nMustaqil vazifa: Write at least 250 words in about 40 minutes: What problems limit access to education, and what solutions could help?\nTekshiruv: javoblarni tahlil qiling va zaif mavzularni takrorlang.",
+      "exercises": [
+        {
+          "question": "Which is a relevant solution to limited internet access?",
+          "options": [
+            "Provide accessible offline learning materials.",
+            "Increase unrelated advertising.",
+            "Ignore connectivity."
+          ],
+          "correctIndex": 0,
+          "explanation": "Problem-solution savolida muammoni tushuntiring va unga mos yechimni asoslang. Har paragrafni aniq rivojlantiring."
+        },
+        {
+          "question": "Which improves coherence?",
+          "options": [
+            "Link each solution to a stated problem.",
+            "Introduce unrelated topics.",
+            "Repeat the same sentence."
+          ],
+          "correctIndex": 0,
+          "explanation": "Problem-solution savolida muammoni tushuntiring va unga mos yechimni asoslang. Har paragrafni aniq rivojlantiring."
+        }
+      ]
+    },
+    {
+      "day": 364,
+      "level": "C1",
+      "title": "IELTS speaking — yakuniy takrorlash",
+      "explanation": "Part 1 qisqa tabiiy javoblar, Part 2 davomli nutq, Part 3 umumiy tahlil. Ravonlik, lug‘at, grammatika va talaffuzni ko‘rib chiqing.\nMustaqil vazifa: Practise a three-part speaking session about learning habits, a memorable lesson and the future of education.\nTekshiruv: javoblarni tahlil qiling va zaif mavzularni takrorlang.",
+      "exercises": [
+        {
+          "question": "Which is suitable for Part 3?",
+          "options": [
+            "How might education change over the next decade?",
+            "What is your name?",
+            "Repeat this isolated sound."
+          ],
+          "correctIndex": 0,
+          "explanation": "Part 1 qisqa tabiiy javoblar, Part 2 davomli nutq, Part 3 umumiy tahlil. Ravonlik, lug‘at, grammatika va talaffuzni ko‘rib chiqing."
+        },
+        {
+          "question": "Which is a useful review criterion?",
+          "options": [
+            "Clarity and development of ideas",
+            "Number of memorised idioms",
+            "Imitating a specific accent perfectly"
+          ],
+          "correctIndex": 0,
+          "explanation": "Part 1 qisqa tabiiy javoblar, Part 2 davomli nutq, Part 3 umumiy tahlil. Ravonlik, lug‘at, grammatika va talaffuzni ko‘rib chiqing."
+        }
+      ]
+    },
+    {
+      "day": 365,
+      "level": "C1",
+      "title": "Mock review — yakuniy takrorlash",
+      "explanation": "Yakuniy o‘z-o‘zini tekshirish: to‘rtta ko‘nikmada alohida mashq bajaring, xatolarni yozing va zaif mavzularni takrorlang. Bu qisqa test rasmiy IELTS bandini belgilamaydi.\nMustaqil vazifa: Complete the previous four skill tasks under suitable time limits, review errors and make a two-week revision plan with rest days.\nTekshiruv: javoblarni tahlil qiling va zaif mavzularni takrorlang.",
+      "exercises": [
+        {
+          "question": "Which demonstrates progress?",
+          "options": [
+            "Fewer recurring errors on comparable tasks",
+            "An invented band score",
+            "Completing tasks without review"
+          ],
+          "correctIndex": 0,
+          "explanation": "Yakuniy o‘z-o‘zini tekshirish: to‘rtta ko‘nikmada alohida mashq bajaring, xatolarni yozing va zaif mavzularni takrorlang. Bu qisqa test rasmiy IELTS bandini belgilamaydi."
+        },
+        {
+          "question": "What is needed for a reliable IELTS band estimate?",
+          "options": [
+            "Full representative tasks and appropriate assessment",
+            "Two multiple-choice questions",
+            "Lesson completion alone"
+          ],
+          "correctIndex": 0,
+          "explanation": "Yakuniy o‘z-o‘zini tekshirish: to‘rtta ko‘nikmada alohida mashq bajaring, xatolarni yozing va zaif mavzularni takrorlang. Bu qisqa test rasmiy IELTS bandini belgilamaydi."
+        }
+      ]
     }
   ]
 }
