@@ -8,5 +8,5 @@ abstract final class AcademyPalette {
  static const blue=Color(0xff4479b8);
  static const violet=Color(0xff8461b5);
  static const amber=Color(0xffb16b32);
- static List<BoxShadow> depth(Brightness brightness)=>[BoxShadow(color:Colors.black.withOpacity(brightness==Brightness.dark?.24:.08),offset:const Offset(0,4),blurRadius:12)];
+ static List<BoxShadow> depth(Brightness brightness)=>[BoxShadow(color:Colors.black.withOpacity(brightness == Brightness.dark ? 0.24 : 0.08),offset:const Offset(0,4),blurRadius:12)];
 }
