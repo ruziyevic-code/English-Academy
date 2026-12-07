@@ -5226,6 +5226,398 @@
           "explanation": "Could you please muloyim so‘rovdir."
         }
       ]
+    },
+    {
+      "day": 213,
+      "level": "B1",
+      "title": "Passive voice — takrorlash",
+      "explanation": "Majhul nisbatda e’tibor ishni bajaruvchiga emas, natijaga qaratiladi. Present perfect passive: has/have been + V3. The documents have been signed. — Hujjatlar imzolangan.\nAmaliy vazifa: qoidani o‘z so‘zlaringiz bilan tushuntiring va mavzuga mos uchta misol tuzing. Javoblaringizni ovoz chiqarib o‘qing.",
+      "exercises": [
+        {
+          "question": "The letters have ___ sent.",
+          "options": [
+            "been",
+            "being",
+            "be"
+          ],
+          "correctIndex": 0,
+          "explanation": "Majhul nisbatda e’tibor ishni bajaruvchiga emas, natijaga qaratiladi. Present perfect passive: has/have been + V3. The documents have been signed. — Hujjatlar imzolangan."
+        },
+        {
+          "question": "The window ___ repaired yesterday.",
+          "options": [
+            "was",
+            "has",
+            "is"
+          ],
+          "correctIndex": 0,
+          "explanation": "Majhul nisbatda e’tibor ishni bajaruvchiga emas, natijaga qaratiladi. Present perfect passive: has/have been + V3. The documents have been signed. — Hujjatlar imzolangan."
+        }
+      ]
+    },
+    {
+      "day": 214,
+      "level": "B1",
+      "title": "Reported speech — takrorlash",
+      "explanation": "O‘tgan zamondagi reporting verb bilan zamon ko‘pincha orqaga siljiydi. I am busy → She said she was busy. Bilvosita savolda darak gap tartibi ishlatiladi.\nAmaliy vazifa: qoidani o‘z so‘zlaringiz bilan tushuntiring va mavzuga mos uchta misol tuzing. Javoblaringizni ovoz chiqarib o‘qing.",
+      "exercises": [
+        {
+          "question": "He said he ___ tired.",
+          "options": [
+            "was",
+            "is being",
+            "be"
+          ],
+          "correctIndex": 0,
+          "explanation": "O‘tgan zamondagi reporting verb bilan zamon ko‘pincha orqaga siljiydi. I am busy → She said she was busy. Bilvosita savolda darak gap tartibi ishlatiladi."
+        },
+        {
+          "question": "She asked where I ___.",
+          "options": [
+            "lived",
+            "did live",
+            "do live"
+          ],
+          "correctIndex": 0,
+          "explanation": "O‘tgan zamondagi reporting verb bilan zamon ko‘pincha orqaga siljiydi. I am busy → She said she was busy. Bilvosita savolda darak gap tartibi ishlatiladi."
+        }
+      ]
+    },
+    {
+      "day": 215,
+      "level": "B1",
+      "title": "Second conditional — takrorlash",
+      "explanation": "Hozirgi yoki kelajakdagi faraz: if + past simple, would + asosiy fe’l. If I had more time, I would read more.\nAmaliy vazifa: qoidani o‘z so‘zlaringiz bilan tushuntiring va mavzuga mos uchta misol tuzing. Javoblaringizni ovoz chiqarib o‘qing.",
+      "exercises": [
+        {
+          "question": "If I knew the answer, I ___ tell you.",
+          "options": [
+            "would",
+            "will",
+            "did"
+          ],
+          "correctIndex": 0,
+          "explanation": "Hozirgi yoki kelajakdagi faraz: if + past simple, would + asosiy fe’l. If I had more time, I would read more."
+        },
+        {
+          "question": "If she ___ here, she would help.",
+          "options": [
+            "were",
+            "will be",
+            "is"
+          ],
+          "correctIndex": 0,
+          "explanation": "Hozirgi yoki kelajakdagi faraz: if + past simple, would + asosiy fe’l. If I had more time, I would read more."
+        }
+      ]
+    },
+    {
+      "day": 216,
+      "level": "B1",
+      "title": "Past perfect — takrorlash",
+      "explanation": "O‘tmishdagi boshqa hodisadan oldin tugagan ish: had + V3. When I arrived, the train had left.\nAmaliy vazifa: qoidani o‘z so‘zlaringiz bilan tushuntiring va mavzuga mos uchta misol tuzing. Javoblaringizni ovoz chiqarib o‘qing.",
+      "exercises": [
+        {
+          "question": "The film had ___ before we arrived.",
+          "options": [
+            "started",
+            "start",
+            "starting"
+          ],
+          "correctIndex": 0,
+          "explanation": "O‘tmishdagi boshqa hodisadan oldin tugagan ish: had + V3. When I arrived, the train had left."
+        },
+        {
+          "question": "I was hungry because I ___ eaten.",
+          "options": [
+            "had not",
+            "have not",
+            "did not have"
+          ],
+          "correctIndex": 0,
+          "explanation": "O‘tmishdagi boshqa hodisadan oldin tugagan ish: had + V3. When I arrived, the train had left."
+        }
+      ]
+    },
+    {
+      "day": 217,
+      "level": "B1",
+      "title": "Gerunds — takrorlash",
+      "explanation": "Enjoy, avoid va finish dan keyin -ing shakli ishlatiladi. Predlogdan keyin ham -ing keladi: interested in learning.\nAmaliy vazifa: qoidani o‘z so‘zlaringiz bilan tushuntiring va mavzuga mos uchta misol tuzing. Javoblaringizni ovoz chiqarib o‘qing.",
+      "exercises": [
+        {
+          "question": "She enjoys ___.",
+          "options": [
+            "reading",
+            "to read",
+            "read"
+          ],
+          "correctIndex": 0,
+          "explanation": "Enjoy, avoid va finish dan keyin -ing shakli ishlatiladi. Predlogdan keyin ham -ing keladi: interested in learning."
+        },
+        {
+          "question": "He left without ___ goodbye.",
+          "options": [
+            "saying",
+            "say",
+            "to say"
+          ],
+          "correctIndex": 0,
+          "explanation": "Enjoy, avoid va finish dan keyin -ing shakli ishlatiladi. Predlogdan keyin ham -ing keladi: interested in learning."
+        }
+      ]
+    },
+    {
+      "day": 218,
+      "level": "B1",
+      "title": "Infinitives — takrorlash",
+      "explanation": "Want, decide, hope kabi fe’llardan keyin to + fe’l keladi. Maqsadni ham ifodalaydi: I went there to study.\nAmaliy vazifa: qoidani o‘z so‘zlaringiz bilan tushuntiring va mavzuga mos uchta misol tuzing. Javoblaringizni ovoz chiqarib o‘qing.",
+      "exercises": [
+        {
+          "question": "We decided ___ early.",
+          "options": [
+            "to leave",
+            "leaving",
+            "left"
+          ],
+          "correctIndex": 0,
+          "explanation": "Want, decide, hope kabi fe’llardan keyin to + fe’l keladi. Maqsadni ham ifodalaydi: I went there to study."
+        },
+        {
+          "question": "I called ___ for help.",
+          "options": [
+            "to ask",
+            "asking",
+            "asked"
+          ],
+          "correctIndex": 0,
+          "explanation": "Want, decide, hope kabi fe’llardan keyin to + fe’l keladi. Maqsadni ham ifodalaydi: I went there to study."
+        }
+      ]
+    },
+    {
+      "day": 219,
+      "level": "B1",
+      "title": "Phrasal verbs — takrorlash",
+      "explanation": "Look after — g‘amxo‘rlik qilmoq; put off — kechiktirmoq; find out — bilib olmoq. Birikmaning ma’nosi alohida fe’ldan farq qilishi mumkin.\nAmaliy vazifa: qoidani o‘z so‘zlaringiz bilan tushuntiring va mavzuga mos uchta misol tuzing. Javoblaringizni ovoz chiqarib o‘qing.",
+      "exercises": [
+        {
+          "question": "Please look ___ my bag.",
+          "options": [
+            "after",
+            "up",
+            "out"
+          ],
+          "correctIndex": 0,
+          "explanation": "Look after — g‘amxo‘rlik qilmoq; put off — kechiktirmoq; find out — bilib olmoq. Birikmaning ma’nosi alohida fe’ldan farq qilishi mumkin."
+        },
+        {
+          "question": "We put ___ the meeting until Friday.",
+          "options": [
+            "off",
+            "out",
+            "after"
+          ],
+          "correctIndex": 0,
+          "explanation": "Look after — g‘amxo‘rlik qilmoq; put off — kechiktirmoq; find out — bilib olmoq. Birikmaning ma’nosi alohida fe’ldan farq qilishi mumkin."
+        }
+      ]
+    },
+    {
+      "day": 220,
+      "level": "B1",
+      "title": "Collocations — takrorlash",
+      "explanation": "Tabiiy so‘z birikmalarini birga yodlang: make a decision, take a break, do homework, heavy traffic.\nAmaliy vazifa: qoidani o‘z so‘zlaringiz bilan tushuntiring va mavzuga mos uchta misol tuzing. Javoblaringizni ovoz chiqarib o‘qing.",
+      "exercises": [
+        {
+          "question": "We need to ___ a decision.",
+          "options": [
+            "make",
+            "do",
+            "take"
+          ],
+          "correctIndex": 0,
+          "explanation": "Tabiiy so‘z birikmalarini birga yodlang: make a decision, take a break, do homework, heavy traffic."
+        },
+        {
+          "question": "There was ___ traffic.",
+          "options": [
+            "heavy",
+            "strongly",
+            "bigly"
+          ],
+          "correctIndex": 0,
+          "explanation": "Tabiiy so‘z birikmalarini birga yodlang: make a decision, take a break, do homework, heavy traffic."
+        }
+      ]
+    },
+    {
+      "day": 221,
+      "level": "B1",
+      "title": "Opinions — takrorlash",
+      "explanation": "Fikrni sabab va misol bilan asoslang: In my view..., because..., for example.... Boshqa fikrni ham hurmat bilan tan oling.\nAmaliy vazifa: qoidani o‘z so‘zlaringiz bilan tushuntiring va mavzuga mos uchta misol tuzing. Javoblaringizni ovoz chiqarib o‘qing.",
+      "exercises": [
+        {
+          "question": "Which phrase introduces an opinion?",
+          "options": [
+            "In my view",
+            "At noon",
+            "Last Monday"
+          ],
+          "correctIndex": 0,
+          "explanation": "Fikrni sabab va misol bilan asoslang: In my view..., because..., for example.... Boshqa fikrni ham hurmat bilan tan oling."
+        },
+        {
+          "question": "Which phrase introduces an example?",
+          "options": [
+            "For instance",
+            "Despite",
+            "Unless"
+          ],
+          "correctIndex": 0,
+          "explanation": "Fikrni sabab va misol bilan asoslang: In my view..., because..., for example.... Boshqa fikrni ham hurmat bilan tan oling."
+        }
+      ]
+    },
+    {
+      "day": 222,
+      "level": "B1",
+      "title": "Narrative writing — takrorlash",
+      "explanation": "Hikoyada past simple asosiy voqealarni, past continuous fonni, past perfect oldingi voqeani bildiradi. First, then, finally ketma-ketlikni ko‘rsatadi.\nAmaliy vazifa: qoidani o‘z so‘zlaringiz bilan tushuntiring va mavzuga mos uchta misol tuzing. Javoblaringizni ovoz chiqarib o‘qing.",
+      "exercises": [
+        {
+          "question": "While I ___, the phone rang.",
+          "options": [
+            "was studying",
+            "study",
+            "have studied"
+          ],
+          "correctIndex": 0,
+          "explanation": "Hikoyada past simple asosiy voqealarni, past continuous fonni, past perfect oldingi voqeani bildiradi. First, then, finally ketma-ketlikni ko‘rsatadi."
+        },
+        {
+          "question": "Which word signals the final event?",
+          "options": [
+            "Finally",
+            "While",
+            "Beforehand"
+          ],
+          "correctIndex": 0,
+          "explanation": "Hikoyada past simple asosiy voqealarni, past continuous fonni, past perfect oldingi voqeani bildiradi. First, then, finally ketma-ketlikni ko‘rsatadi."
+        }
+      ]
+    },
+    {
+      "day": 223,
+      "level": "B1",
+      "title": "News reading — takrorlash",
+      "explanation": "Xabarni o‘qishda kim, nima, qayerda, qachon va nima sababdan savollariga javob izlang. Faktni fikrdan ajrating.\nAmaliy vazifa: qoidani o‘z so‘zlaringiz bilan tushuntiring va mavzuga mos uchta misol tuzing. Javoblaringizni ovoz chiqarib o‘qing.",
+      "exercises": [
+        {
+          "question": "Which is an opinion?",
+          "options": [
+            "The plan is excellent.",
+            "The plan was published on Monday.",
+            "The meeting lasted an hour."
+          ],
+          "correctIndex": 0,
+          "explanation": "Xabarni o‘qishda kim, nima, qayerda, qachon va nima sababdan savollariga javob izlang. Faktni fikrdan ajrating."
+        },
+        {
+          "question": "Which question identifies location?",
+          "options": [
+            "Where?",
+            "When?",
+            "Who?"
+          ],
+          "correctIndex": 0,
+          "explanation": "Xabarni o‘qishda kim, nima, qayerda, qachon va nima sababdan savollariga javob izlang. Faktni fikrdan ajrating."
+        }
+      ]
+    },
+    {
+      "day": 224,
+      "level": "B1",
+      "title": "Discussion — takrorlash",
+      "explanation": "Fikrga qo‘shilish yoki e’tiroz bildirishda sabab keltiring: I agree because...; I see your point, but....\nAmaliy vazifa: qoidani o‘z so‘zlaringiz bilan tushuntiring va mavzuga mos uchta misol tuzing. Javoblaringizni ovoz chiqarib o‘qing.",
+      "exercises": [
+        {
+          "question": "Choose a respectful disagreement.",
+          "options": [
+            "I see your point, but I disagree.",
+            "You are foolish.",
+            "Stop talking."
+          ],
+          "correctIndex": 0,
+          "explanation": "Fikrga qo‘shilish yoki e’tiroz bildirishda sabab keltiring: I agree because...; I see your point, but...."
+        },
+        {
+          "question": "Which phrase asks for clarification?",
+          "options": [
+            "Could you explain that?",
+            "Go away.",
+            "Never mind."
+          ],
+          "correctIndex": 0,
+          "explanation": "Fikrga qo‘shilish yoki e’tiroz bildirishda sabab keltiring: I agree because...; I see your point, but...."
+        }
+      ]
+    },
+    {
+      "day": 225,
+      "level": "B1",
+      "title": "Summarising — takrorlash",
+      "explanation": "Asosiy fikr va muhim dalillarni o‘z so‘zlaringiz bilan qisqartiring. Shaxsiy fikr yoki yangi ma’lumot qo‘shmang.\nAmaliy vazifa: qoidani o‘z so‘zlaringiz bilan tushuntiring va mavzuga mos uchta misol tuzing. Javoblaringizni ovoz chiqarib o‘qing.",
+      "exercises": [
+        {
+          "question": "A summary should focus on ___.",
+          "options": [
+            "main ideas",
+            "every adjective",
+            "new opinions"
+          ],
+          "correctIndex": 0,
+          "explanation": "Asosiy fikr va muhim dalillarni o‘z so‘zlaringiz bilan qisqartiring. Shaxsiy fikr yoki yangi ma’lumot qo‘shmang."
+        },
+        {
+          "question": "Paraphrasing means ___.",
+          "options": [
+            "expressing meaning in different words",
+            "copying every word",
+            "changing the facts"
+          ],
+          "correctIndex": 0,
+          "explanation": "Asosiy fikr va muhim dalillarni o‘z so‘zlaringiz bilan qisqartiring. Shaxsiy fikr yoki yangi ma’lumot qo‘shmang."
+        }
+      ]
+    },
+    {
+      "day": 226,
+      "level": "B1",
+      "title": "Formal email — takrorlash",
+      "explanation": "Rasmiy xat: salomlashish, maqsad, zarur tafsilot, muloyim so‘rov va yakun. Dear Sir or Madam; I am writing to enquire; Yours faithfully.\nAmaliy vazifa: qoidani o‘z so‘zlaringiz bilan tushuntiring va mavzuga mos uchta misol tuzing. Javoblaringizni ovoz chiqarib o‘qing.",
+      "exercises": [
+        {
+          "question": "Choose a formal request.",
+          "options": [
+            "Could you provide further details?",
+            "Tell me now!",
+            "Hey, send it."
+          ],
+          "correctIndex": 0,
+          "explanation": "Rasmiy xat: salomlashish, maqsad, zarur tafsilot, muloyim so‘rov va yakun. Dear Sir or Madam; I am writing to enquire; Yours faithfully."
+        },
+        {
+          "question": "Choose a formal opening.",
+          "options": [
+            "Dear Sir or Madam",
+            "Hey mate",
+            "Yo!"
+          ],
+          "correctIndex": 0,
+          "explanation": "Rasmiy xat: salomlashish, maqsad, zarur tafsilot, muloyim so‘rov va yakun. Dear Sir or Madam; I am writing to enquire; Yours faithfully."
+        }
+      ]
     }
   ]
 }
