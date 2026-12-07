@@ -6010,6 +6010,370 @@
           "explanation": "Rasmiy so‘rovda mavzu, maqsad, aniq savollar va muloyim yakun bo‘lsin. I would be grateful if you could..."
         }
       ]
+    },
+    {
+      "day": 241,
+      "level": "B2",
+      "title": "Third conditional — asoslar",
+      "explanation": "O‘tmishda sodir bo‘lmagan vaziyat va uning faraziy natijasi: if + had + V3, would have + V3. If I had studied, I would have passed. Bu haqiqiy natija emas, o‘tmish haqidagi faraz.\nMustaqil mashq: Write three alternative outcomes for a fictional missed appointment.\nO‘z javobingizni mazmun, aniqlik va grammatik shakl bo‘yicha tekshiring.",
+      "exercises": [
+        {
+          "question": "If we had left earlier, we would have ___ the train.",
+          "options": [
+            "caught",
+            "catch",
+            "catching"
+          ],
+          "correctIndex": 0,
+          "explanation": "O‘tmishda sodir bo‘lmagan vaziyat va uning faraziy natijasi: if + had + V3, would have + V3. If I had studied, I would have passed. Bu haqiqiy natija emas, o‘tmish haqidagi faraz."
+        },
+        {
+          "question": "If she ___ known, she would have called.",
+          "options": [
+            "had",
+            "has",
+            "would"
+          ],
+          "correctIndex": 0,
+          "explanation": "O‘tmishda sodir bo‘lmagan vaziyat va uning faraziy natijasi: if + had + V3, would have + V3. If I had studied, I would have passed. Bu haqiqiy natija emas, o‘tmish haqidagi faraz."
+        }
+      ]
+    },
+    {
+      "day": 242,
+      "level": "B2",
+      "title": "Mixed conditionals — asoslar",
+      "explanation": "O‘tmishdagi sababning hozirgi natijasi: if + past perfect, would + V1. If I had slept well, I would feel better now.\nMustaqil mashq: Explain two fictional past decisions and their present consequences.\nO‘z javobingizni mazmun, aniqlik va grammatik shakl bo‘yicha tekshiring.",
+      "exercises": [
+        {
+          "question": "If I had learned French, I ___ speak it now.",
+          "options": [
+            "could",
+            "had",
+            "will"
+          ],
+          "correctIndex": 0,
+          "explanation": "O‘tmishdagi sababning hozirgi natijasi: if + past perfect, would + V1. If I had slept well, I would feel better now."
+        },
+        {
+          "question": "If he had saved the file, he would not ___ worried now.",
+          "options": [
+            "be",
+            "been",
+            "being"
+          ],
+          "correctIndex": 0,
+          "explanation": "O‘tmishdagi sababning hozirgi natijasi: if + past perfect, would + V1. If I had slept well, I would feel better now."
+        }
+      ]
+    },
+    {
+      "day": 243,
+      "level": "B2",
+      "title": "Modal deduction — asoslar",
+      "explanation": "Must have + V3 kuchli taxmin, might have + V3 ehtimol, cannot have + V3 imkonsiz deb hisoblangan o‘tmish voqeasi. Bular dalilga asoslangan taxmin, fakt emas.\nMustaqil mashq: Write three possible explanations for a missing notebook.\nO‘z javobingizni mazmun, aniqlik va grammatik shakl bo‘yicha tekshiring.",
+      "exercises": [
+        {
+          "question": "She might have ___ the message.",
+          "options": [
+            "missed",
+            "miss",
+            "missing"
+          ],
+          "correctIndex": 0,
+          "explanation": "Must have + V3 kuchli taxmin, might have + V3 ehtimol, cannot have + V3 imkonsiz deb hisoblangan o‘tmish voqeasi. Bular dalilga asoslangan taxmin, fakt emas."
+        },
+        {
+          "question": "He cannot have ___ there; he was abroad.",
+          "options": [
+            "been",
+            "be",
+            "being"
+          ],
+          "correctIndex": 0,
+          "explanation": "Must have + V3 kuchli taxmin, might have + V3 ehtimol, cannot have + V3 imkonsiz deb hisoblangan o‘tmish voqeasi. Bular dalilga asoslangan taxmin, fakt emas."
+        }
+      ]
+    },
+    {
+      "day": 244,
+      "level": "B2",
+      "title": "Future perfect — asoslar",
+      "explanation": "Will have + V3 kelajakdagi ma’lum vaqtgacha tugaydigan ishni bildiradi. By Friday, I will have finished the report.\nMustaqil mashq: Describe three goals you expect to have completed by next month.\nO‘z javobingizni mazmun, aniqlik va grammatik shakl bo‘yicha tekshiring.",
+      "exercises": [
+        {
+          "question": "By noon, they will have ___ the work.",
+          "options": [
+            "finished",
+            "finish",
+            "finishing"
+          ],
+          "correctIndex": 0,
+          "explanation": "Will have + V3 kelajakdagi ma’lum vaqtgacha tugaydigan ishni bildiradi. By Friday, I will have finished the report."
+        },
+        {
+          "question": "Which phrase sets a completion deadline?",
+          "options": [
+            "By Friday",
+            "Since Friday",
+            "Every Friday"
+          ],
+          "correctIndex": 0,
+          "explanation": "Will have + V3 kelajakdagi ma’lum vaqtgacha tugaydigan ishni bildiradi. By Friday, I will have finished the report."
+        }
+      ]
+    },
+    {
+      "day": 245,
+      "level": "B2",
+      "title": "Participle clauses — asoslar",
+      "explanation": "-ing clause bir xil egaga tegishli faol harakatni qisqartiradi: Walking home, I saw a friend. V3 majhul ma’noda: Written in plain English, the guide is easy to read. Ega mosligini tekshiring.\nMustaqil mashq: Combine three pairs of sentences using participle clauses.\nO‘z javobingizni mazmun, aniqlik va grammatik shakl bo‘yicha tekshiring.",
+      "exercises": [
+        {
+          "question": "___ the instructions, she began the task.",
+          "options": [
+            "Having read",
+            "Have read",
+            "Has read"
+          ],
+          "correctIndex": 0,
+          "explanation": "-ing clause bir xil egaga tegishli faol harakatni qisqartiradi: Walking home, I saw a friend. V3 majhul ma’noda: Written in plain English, the guide is easy to read. Ega mosligini tekshiring."
+        },
+        {
+          "question": "___ in 1900, the building is historic.",
+          "options": [
+            "Built",
+            "Building",
+            "Build"
+          ],
+          "correctIndex": 0,
+          "explanation": "-ing clause bir xil egaga tegishli faol harakatni qisqartiradi: Walking home, I saw a friend. V3 majhul ma’noda: Written in plain English, the guide is easy to read. Ega mosligini tekshiring."
+        }
+      ]
+    },
+    {
+      "day": 246,
+      "level": "B2",
+      "title": "Causatives — asoslar",
+      "explanation": "Have/get + object + V3 boshqa odam bajaradigan xizmatni bildiradi: I had my phone repaired. Have + person + V1 esa odamga ish topshirishni bildiradi.\nMustaqil mashq: Describe three services someone might arrange.\nO‘z javobingizni mazmun, aniqlik va grammatik shakl bo‘yicha tekshiring.",
+      "exercises": [
+        {
+          "question": "I had my bike ___.",
+          "options": [
+            "repaired",
+            "repair",
+            "repairing"
+          ],
+          "correctIndex": 0,
+          "explanation": "Have/get + object + V3 boshqa odam bajaradigan xizmatni bildiradi: I had my phone repaired. Have + person + V1 esa odamga ish topshirishni bildiradi."
+        },
+        {
+          "question": "She had the technician ___ the device.",
+          "options": [
+            "check",
+            "checked",
+            "checking"
+          ],
+          "correctIndex": 0,
+          "explanation": "Have/get + object + V3 boshqa odam bajaradigan xizmatni bildiradi: I had my phone repaired. Have + person + V1 esa odamga ish topshirishni bildiradi."
+        }
+      ]
+    },
+    {
+      "day": 247,
+      "level": "B2",
+      "title": "Discourse markers — asoslar",
+      "explanation": "However qarama-qarshilik, moreover qo‘shimcha dalil, consequently natija bildiradi. Bog‘lovchini fikrlar orasidagi munosabatga qarab tanlang.\nMustaqil mashq: Write a paragraph using however, moreover and consequently.\nO‘z javobingizni mazmun, aniqlik va grammatik shakl bo‘yicha tekshiring.",
+      "exercises": [
+        {
+          "question": "The plan was expensive. ___, it was effective.",
+          "options": [
+            "However",
+            "Therefore",
+            "For instance"
+          ],
+          "correctIndex": 0,
+          "explanation": "However qarama-qarshilik, moreover qo‘shimcha dalil, consequently natija bildiradi. Bog‘lovchini fikrlar orasidagi munosabatga qarab tanlang."
+        },
+        {
+          "question": "The road was closed. ___, we took another route.",
+          "options": [
+            "Consequently",
+            "Nevertheless",
+            "Similarly"
+          ],
+          "correctIndex": 0,
+          "explanation": "However qarama-qarshilik, moreover qo‘shimcha dalil, consequently natija bildiradi. Bog‘lovchini fikrlar orasidagi munosabatga qarab tanlang."
+        }
+      ]
+    },
+    {
+      "day": 248,
+      "level": "B2",
+      "title": "Argumentation — asoslar",
+      "explanation": "Dalilli fikr: claim, evidence, reasoning. Misol dalilni tushuntirishi kerak; umumlashtirish uchun yetarli asos talab qilinadi.\nMustaqil mashq: Write a claim about public libraries, one supporting reason and one limitation.\nO‘z javobingizni mazmun, aniqlik va grammatik shakl bo‘yicha tekshiring.",
+      "exercises": [
+        {
+          "question": "Which best supports a claim?",
+          "options": [
+            "Relevant verifiable evidence",
+            "An insult",
+            "An unrelated anecdote"
+          ],
+          "correctIndex": 0,
+          "explanation": "Dalilli fikr: claim, evidence, reasoning. Misol dalilni tushuntirishi kerak; umumlashtirish uchun yetarli asos talab qilinadi."
+        },
+        {
+          "question": "A counterargument is ___.",
+          "options": [
+            "a reason against a claim",
+            "a repeated title",
+            "a spelling correction"
+          ],
+          "correctIndex": 0,
+          "explanation": "Dalilli fikr: claim, evidence, reasoning. Misol dalilni tushuntirishi kerak; umumlashtirish uchun yetarli asos talab qilinadi."
+        }
+      ]
+    },
+    {
+      "day": 249,
+      "level": "B2",
+      "title": "Academic reading — asoslar",
+      "explanation": "Matn: A fictional survey of 100 students found that 60 preferred quiet study spaces. The survey did not measure exam results. Natijani matnda aytilgan doiradan tashqariga umumlashtirmang.\nMustaqil mashq: Summarise the finding and explain one limitation.\nO‘z javobingizni mazmun, aniqlik va grammatik shakl bo‘yicha tekshiring.",
+      "exercises": [
+        {
+          "question": "How many preferred quiet spaces?",
+          "options": [
+            "60",
+            "100",
+            "40"
+          ],
+          "correctIndex": 0,
+          "explanation": "Matn: A fictional survey of 100 students found that 60 preferred quiet study spaces. The survey did not measure exam results. Natijani matnda aytilgan doiradan tashqariga umumlashtirmang."
+        },
+        {
+          "question": "What was not measured?",
+          "options": [
+            "Exam results",
+            "Study preferences",
+            "Number surveyed"
+          ],
+          "correctIndex": 0,
+          "explanation": "Matn: A fictional survey of 100 students found that 60 preferred quiet study spaces. The survey did not measure exam results. Natijani matnda aytilgan doiradan tashqariga umumlashtirmang."
+        }
+      ]
+    },
+    {
+      "day": 250,
+      "level": "B2",
+      "title": "Inference — asoslar",
+      "explanation": "Inference — matndagi ishoralardan ehtiyotkor xulosa chiqarish. Matn: Lina checked the clock twice and hurried towards the station. Bu uning shoshayotganini ko‘rsatadi, lekin sababini aniq aytmaydi.\nMustaqil mashq: Write one supported inference and one unsupported guess about Lina.\nO‘z javobingizni mazmun, aniqlik va grammatik shakl bo‘yicha tekshiring.",
+      "exercises": [
+        {
+          "question": "What can reasonably be inferred?",
+          "options": [
+            "Lina was in a hurry.",
+            "Lina missed her train.",
+            "Lina was angry."
+          ],
+          "correctIndex": 0,
+          "explanation": "Inference — matndagi ishoralardan ehtiyotkor xulosa chiqarish. Matn: Lina checked the clock twice and hurried towards the station. Bu uning shoshayotganini ko‘rsatadi, lekin sababini aniq aytmaydi."
+        },
+        {
+          "question": "Which is explicitly stated?",
+          "options": [
+            "She checked the clock twice.",
+            "She was late for work.",
+            "She bought a ticket."
+          ],
+          "correctIndex": 0,
+          "explanation": "Inference — matndagi ishoralardan ehtiyotkor xulosa chiqarish. Matn: Lina checked the clock twice and hurried towards the station. Bu uning shoshayotganini ko‘rsatadi, lekin sababini aniq aytmaydi."
+        }
+      ]
+    },
+    {
+      "day": 251,
+      "level": "B2",
+      "title": "Debate — asoslar",
+      "explanation": "Munozarada proposition, opposition, rebuttal va conclusion ishlatiladi. Qarshi dalilni to‘g‘ri ifodalab, keyin javob bering.\nMustaqil mashq: Prepare a one-minute argument for and against online learning.\nO‘z javobingizni mazmun, aniqlik va grammatik shakl bo‘yicha tekshiring.",
+      "exercises": [
+        {
+          "question": "A rebuttal responds to ___.",
+          "options": [
+            "an opposing argument",
+            "a greeting",
+            "a date"
+          ],
+          "correctIndex": 0,
+          "explanation": "Munozarada proposition, opposition, rebuttal va conclusion ishlatiladi. Qarshi dalilni to‘g‘ri ifodalab, keyin javob bering."
+        },
+        {
+          "question": "Which phrase introduces a concession?",
+          "options": [
+            "Admittedly",
+            "Immediately",
+            "Yesterday"
+          ],
+          "correctIndex": 0,
+          "explanation": "Munozarada proposition, opposition, rebuttal va conclusion ishlatiladi. Qarshi dalilni to‘g‘ri ifodalab, keyin javob bering."
+        }
+      ]
+    },
+    {
+      "day": 252,
+      "level": "B2",
+      "title": "Essay structure — asoslar",
+      "explanation": "Kirishda thesis, asosiy paragraflarda topic sentence, izoh va misol, yakunda umumiy xulosa bo‘ladi. Yakunda yangi asosiy dalil kiritmang.\nMustaqil mashq: Plan and write a 150-word essay about the benefits and limits of online education.\nO‘z javobingizni mazmun, aniqlik va grammatik shakl bo‘yicha tekshiring.",
+      "exercises": [
+        {
+          "question": "A thesis states ___.",
+          "options": [
+            "the main position",
+            "every example",
+            "the word count"
+          ],
+          "correctIndex": 0,
+          "explanation": "Kirishda thesis, asosiy paragraflarda topic sentence, izoh va misol, yakunda umumiy xulosa bo‘ladi. Yakunda yangi asosiy dalil kiritmang."
+        },
+        {
+          "question": "A topic sentence introduces ___.",
+          "options": [
+            "the paragraph's main idea",
+            "the bibliography",
+            "a greeting"
+          ],
+          "correctIndex": 0,
+          "explanation": "Kirishda thesis, asosiy paragraflarda topic sentence, izoh va misol, yakunda umumiy xulosa bo‘ladi. Yakunda yangi asosiy dalil kiritmang."
+        }
+      ]
+    },
+    {
+      "day": 253,
+      "level": "B2",
+      "title": "Register — asoslar",
+      "explanation": "Register — vaziyatga mos til uslubi. Formal: request assistance; informal: ask for help. Akademik matnda aniqlik muhim, murakkab so‘z ishlatishning o‘zi sifat emas.\nMustaqil mashq: Rewrite three informal messages as polite formal requests.\nO‘z javobingizni mazmun, aniqlik va grammatik shakl bo‘yicha tekshiring.",
+      "exercises": [
+        {
+          "question": "Choose the formal expression.",
+          "options": [
+            "I would appreciate your assistance.",
+            "Help me out, mate.",
+            "Yo, help!"
+          ],
+          "correctIndex": 0,
+          "explanation": "Register — vaziyatga mos til uslubi. Formal: request assistance; informal: ask for help. Akademik matnda aniqlik muhim, murakkab so‘z ishlatishning o‘zi sifat emas."
+        },
+        {
+          "question": "Choose the neutral academic verb.",
+          "options": [
+            "Investigate",
+            "Check out",
+            "Mess with"
+          ],
+          "correctIndex": 0,
+          "explanation": "Register — vaziyatga mos til uslubi. Formal: request assistance; informal: ask for help. Akademik matnda aniqlik muhim, murakkab so‘z ishlatishning o‘zi sifat emas."
+        }
+      ]
     }
   ]
 }
