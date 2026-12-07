@@ -5618,6 +5618,398 @@
           "explanation": "Rasmiy xat: salomlashish, maqsad, zarur tafsilot, muloyim so‘rov va yakun. Dear Sir or Madam; I am writing to enquire; Yours faithfully."
         }
       ]
+    },
+    {
+      "day": 227,
+      "level": "B1",
+      "title": "Passive voice — amaliy qo‘llash",
+      "explanation": "Jarayonni tasvirlashda majhul nisbat foydali: The beans are roasted, then they are ground. Modal passive: must be + V3.\nMustaqil vazifa: Describe how bread is made in five sentences.\nTekshiruv: mazmun, grammatik aniqlik va tushunarlilikni qayta ko‘rib chiqing.",
+      "exercises": [
+        {
+          "question": "The form must ___ signed.",
+          "options": [
+            "be",
+            "been",
+            "being"
+          ],
+          "correctIndex": 0,
+          "explanation": "Jarayonni tasvirlashda majhul nisbat foydali: The beans are roasted, then they are ground. Modal passive: must be + V3."
+        },
+        {
+          "question": "The beans are ___ before grinding.",
+          "options": [
+            "roasted",
+            "roast",
+            "roasting"
+          ],
+          "correctIndex": 0,
+          "explanation": "Jarayonni tasvirlashda majhul nisbat foydali: The beans are roasted, then they are ground. Modal passive: must be + V3."
+        }
+      ]
+    },
+    {
+      "day": 228,
+      "level": "B1",
+      "title": "Reported speech — amaliy qo‘llash",
+      "explanation": "Bilvosita buyruq: tell + object + to-infinitive. Inkor: tell + object + not to. She told me not to wait.\nMustaqil vazifa: Report three requests from a fictional teacher.\nTekshiruv: mazmun, grammatik aniqlik va tushunarlilikni qayta ko‘rib chiqing.",
+      "exercises": [
+        {
+          "question": "He told me ___ the door.",
+          "options": [
+            "to close",
+            "closing",
+            "close"
+          ],
+          "correctIndex": 0,
+          "explanation": "Bilvosita buyruq: tell + object + to-infinitive. Inkor: tell + object + not to. She told me not to wait."
+        },
+        {
+          "question": "She told us ___ be late.",
+          "options": [
+            "not to",
+            "don't",
+            "not"
+          ],
+          "correctIndex": 0,
+          "explanation": "Bilvosita buyruq: tell + object + to-infinitive. Inkor: tell + object + not to. She told me not to wait."
+        }
+      ]
+    },
+    {
+      "day": 229,
+      "level": "B1",
+      "title": "Second conditional — amaliy qo‘llash",
+      "explanation": "Maslahat uchun If I were you, I would... ishlatiladi. Could imkoniyatni ifodalaydi.\nMustaqil vazifa: Give three suggestions to someone learning English.\nTekshiruv: mazmun, grammatik aniqlik va tushunarlilikni qayta ko‘rib chiqing.",
+      "exercises": [
+        {
+          "question": "If I were you, I ___ practise daily.",
+          "options": [
+            "would",
+            "will",
+            "am"
+          ],
+          "correctIndex": 0,
+          "explanation": "Maslahat uchun If I were you, I would... ishlatiladi. Could imkoniyatni ifodalaydi."
+        },
+        {
+          "question": "If we had a map, we ___ find the place.",
+          "options": [
+            "could",
+            "can",
+            "are"
+          ],
+          "correctIndex": 0,
+          "explanation": "Maslahat uchun If I were you, I would... ishlatiladi. Could imkoniyatni ifodalaydi."
+        }
+      ]
+    },
+    {
+      "day": 230,
+      "level": "B1",
+      "title": "Past perfect — amaliy qo‘llash",
+      "explanation": "By the time bilan oldin tugagan voqeani ajrating. Past perfect har bir o‘tgan zamon gapida shart emas.\nMustaqil vazifa: Write four sentences about arriving late to a fictional event.\nTekshiruv: mazmun, grammatik aniqlik va tushunarlilikni qayta ko‘rib chiqing.",
+      "exercises": [
+        {
+          "question": "By the time we arrived, they had ___.",
+          "options": [
+            "left",
+            "leave",
+            "leaving"
+          ],
+          "correctIndex": 0,
+          "explanation": "By the time bilan oldin tugagan voqeani ajrating. Past perfect har bir o‘tgan zamon gapida shart emas."
+        },
+        {
+          "question": "She recognised him because they ___ met before.",
+          "options": [
+            "had",
+            "are",
+            "will"
+          ],
+          "correctIndex": 0,
+          "explanation": "By the time bilan oldin tugagan voqeani ajrating. Past perfect har bir o‘tgan zamon gapida shart emas."
+        }
+      ]
+    },
+    {
+      "day": 231,
+      "level": "B1",
+      "title": "Gerunds — amaliy qo‘llash",
+      "explanation": "Stop doing — ishni to‘xtatish; stop to do — boshqa ishni qilish uchun to‘xtash. Ma’no shaklga bog‘liq.\nMustaqil vazifa: Write two examples for each meaning of stop.\nTekshiruv: mazmun, grammatik aniqlik va tushunarlilikni qayta ko‘rib chiqing.",
+      "exercises": [
+        {
+          "question": "He stopped ___ because he was tired.",
+          "options": [
+            "running",
+            "run",
+            "ran"
+          ],
+          "correctIndex": 0,
+          "explanation": "Stop doing — ishni to‘xtatish; stop to do — boshqa ishni qilish uchun to‘xtash. Ma’no shaklga bog‘liq."
+        },
+        {
+          "question": "We stopped ___ a rest.",
+          "options": [
+            "to take",
+            "take",
+            "took"
+          ],
+          "correctIndex": 0,
+          "explanation": "Stop doing — ishni to‘xtatish; stop to do — boshqa ishni qilish uchun to‘xtash. Ma’no shaklga bog‘liq."
+        }
+      ]
+    },
+    {
+      "day": 232,
+      "level": "B1",
+      "title": "Infinitives — amaliy qo‘llash",
+      "explanation": "Too + adjective + to-infinitive va adjective + enough + to-infinitive: too heavy to lift; old enough to understand.\nMustaqil vazifa: Describe three objects using too or enough.\nTekshiruv: mazmun, grammatik aniqlik va tushunarlilikni qayta ko‘rib chiqing.",
+      "exercises": [
+        {
+          "question": "The box is too heavy ___.",
+          "options": [
+            "to lift",
+            "lifting",
+            "lift"
+          ],
+          "correctIndex": 0,
+          "explanation": "Too + adjective + to-infinitive va adjective + enough + to-infinitive: too heavy to lift; old enough to understand."
+        },
+        {
+          "question": "She is tall enough ___ the shelf.",
+          "options": [
+            "to reach",
+            "reaching",
+            "reach"
+          ],
+          "correctIndex": 0,
+          "explanation": "Too + adjective + to-infinitive va adjective + enough + to-infinitive: too heavy to lift; old enough to understand."
+        }
+      ]
+    },
+    {
+      "day": 233,
+      "level": "B1",
+      "title": "Phrasal verbs — amaliy qo‘llash",
+      "explanation": "Turn down — rad etmoq; set up — tashkil etmoq; carry on — davom ettirmoq. Ajraladigan birikmada olmosh o‘rtada keladi: turn it down.\nMustaqil vazifa: Create a short dialogue using all three expressions.\nTekshiruv: mazmun, grammatik aniqlik va tushunarlilikni qayta ko‘rib chiqing.",
+      "exercises": [
+        {
+          "question": "They turned ___ the offer.",
+          "options": [
+            "down",
+            "after",
+            "out"
+          ],
+          "correctIndex": 0,
+          "explanation": "Turn down — rad etmoq; set up — tashkil etmoq; carry on — davom ettirmoq. Ajraladigan birikmada olmosh o‘rtada keladi: turn it down."
+        },
+        {
+          "question": "Please carry ___ with your work.",
+          "options": [
+            "on",
+            "off",
+            "up"
+          ],
+          "correctIndex": 0,
+          "explanation": "Turn down — rad etmoq; set up — tashkil etmoq; carry on — davom ettirmoq. Ajraladigan birikmada olmosh o‘rtada keladi: turn it down."
+        }
+      ]
+    },
+    {
+      "day": 234,
+      "level": "B1",
+      "title": "Collocations — amaliy qo‘llash",
+      "explanation": "Make progress, gain experience, meet a deadline, raise awareness — tabiiy birikmalar. So‘zlarni kontekstda o‘rganing.\nMustaqil vazifa: Write a short paragraph about learning a skill using these four collocations.\nTekshiruv: mazmun, grammatik aniqlik va tushunarlilikni qayta ko‘rib chiqing.",
+      "exercises": [
+        {
+          "question": "She has made great ___.",
+          "options": [
+            "progress",
+            "progresses",
+            "progressing"
+          ],
+          "correctIndex": 0,
+          "explanation": "Make progress, gain experience, meet a deadline, raise awareness — tabiiy birikmalar. So‘zlarni kontekstda o‘rganing."
+        },
+        {
+          "question": "We must ___ the deadline.",
+          "options": [
+            "meet",
+            "do",
+            "make"
+          ],
+          "correctIndex": 0,
+          "explanation": "Make progress, gain experience, meet a deadline, raise awareness — tabiiy birikmalar. So‘zlarni kontekstda o‘rganing."
+        }
+      ]
+    },
+    {
+      "day": 235,
+      "level": "B1",
+      "title": "Opinions — amaliy qo‘llash",
+      "explanation": "Although qarama-qarshi fikrni, therefore natijani bildiradi. Fikrni dalil bilan asoslang.\nMustaqil vazifa: Write 80–100 words on whether libraries are useful, with a reason and counterargument.\nTekshiruv: mazmun, grammatik aniqlik va tushunarlilikni qayta ko‘rib chiqing.",
+      "exercises": [
+        {
+          "question": "___ it is small, the library is useful.",
+          "options": [
+            "Although",
+            "Therefore",
+            "Because of"
+          ],
+          "correctIndex": 0,
+          "explanation": "Although qarama-qarshi fikrni, therefore natijani bildiradi. Fikrni dalil bilan asoslang."
+        },
+        {
+          "question": "It saves time; ___, I prefer it.",
+          "options": [
+            "therefore",
+            "although",
+            "unless"
+          ],
+          "correctIndex": 0,
+          "explanation": "Although qarama-qarshi fikrni, therefore natijani bildiradi. Fikrni dalil bilan asoslang."
+        }
+      ]
+    },
+    {
+      "day": 236,
+      "level": "B1",
+      "title": "Narrative writing — amaliy qo‘llash",
+      "explanation": "Hikoyaga kirish, muammo, yechim va yakun bering. Vaqt bog‘lovchilari o‘quvchiga yordam beradi.\nMustaqil vazifa: Write a 100-word fictional story about a missed bus.\nTekshiruv: mazmun, grammatik aniqlik va tushunarlilikni qayta ko‘rib chiqing.",
+      "exercises": [
+        {
+          "question": "Which phrase introduces an unexpected event?",
+          "options": [
+            "Suddenly",
+            "In conclusion",
+            "For example"
+          ],
+          "correctIndex": 0,
+          "explanation": "Hikoyaga kirish, muammo, yechim va yakun bering. Vaqt bog‘lovchilari o‘quvchiga yordam beradi."
+        },
+        {
+          "question": "By the time I got there, the bus had ___.",
+          "options": [
+            "gone",
+            "go",
+            "going"
+          ],
+          "correctIndex": 0,
+          "explanation": "Hikoyaga kirish, muammo, yechim va yakun bering. Vaqt bog‘lovchilari o‘quvchiga yordam beradi."
+        }
+      ]
+    },
+    {
+      "day": 237,
+      "level": "B1",
+      "title": "News reading — amaliy qo‘llash",
+      "explanation": "Matn: The town library opened a study room on Monday. It has twenty desks. Visitors can use it free of charge. Matndan dalil toping; aytilmagan ma’lumotni taxmin qilmang.\nMustaqil vazifa: Summarise the report in two sentences and identify one unanswered question.\nTekshiruv: mazmun, grammatik aniqlik va tushunarlilikni qayta ko‘rib chiqing.",
+      "exercises": [
+        {
+          "question": "How many desks are there?",
+          "options": [
+            "Twenty",
+            "Twelve",
+            "Thirty"
+          ],
+          "correctIndex": 0,
+          "explanation": "Matn: The town library opened a study room on Monday. It has twenty desks. Visitors can use it free of charge. Matndan dalil toping; aytilmagan ma’lumotni taxmin qilmang."
+        },
+        {
+          "question": "How much does it cost to use?",
+          "options": [
+            "Nothing",
+            "Ten dollars",
+            "Not free"
+          ],
+          "correctIndex": 0,
+          "explanation": "Matn: The town library opened a study room on Monday. It has twenty desks. Visitors can use it free of charge. Matndan dalil toping; aytilmagan ma’lumotni taxmin qilmang."
+        }
+      ]
+    },
+    {
+      "day": 238,
+      "level": "B1",
+      "title": "Discussion — amaliy qo‘llash",
+      "explanation": "Munozarada fikrni rivojlantiring: Could you give an example? That is a fair point. However... Shaxsga emas, fikrga javob bering.\nMustaqil vazifa: Speak for one minute about studying alone versus with a friend.\nTekshiruv: mazmun, grammatik aniqlik va tushunarlilikni qayta ko‘rib chiqing.",
+      "exercises": [
+        {
+          "question": "Which asks for evidence politely?",
+          "options": [
+            "Could you give an example?",
+            "You are wrong.",
+            "Forget it."
+          ],
+          "correctIndex": 0,
+          "explanation": "Munozarada fikrni rivojlantiring: Could you give an example? That is a fair point. However... Shaxsga emas, fikrga javob bering."
+        },
+        {
+          "question": "Which acknowledges another view?",
+          "options": [
+            "That is a fair point.",
+            "Be quiet.",
+            "No one cares."
+          ],
+          "correctIndex": 0,
+          "explanation": "Munozarada fikrni rivojlantiring: Could you give an example? That is a fair point. However... Shaxsga emas, fikrga javob bering."
+        }
+      ]
+    },
+    {
+      "day": 239,
+      "level": "B1",
+      "title": "Summarising — amaliy qo‘llash",
+      "explanation": "Matn: A school started a book exchange. Students bring books they have finished and choose others. The project reduces waste and encourages reading. Xulosa asosiy maqsadni saqlashi kerak.\nMustaqil vazifa: Write a one-sentence summary without copying the whole passage.\nTekshiruv: mazmun, grammatik aniqlik va tushunarlilikni qayta ko‘rib chiqing.",
+      "exercises": [
+        {
+          "question": "What is the main idea?",
+          "options": [
+            "A school exchanges books to encourage reading and reduce waste.",
+            "Students must buy new books.",
+            "The school stopped reading."
+          ],
+          "correctIndex": 0,
+          "explanation": "Matn: A school started a book exchange. Students bring books they have finished and choose others. The project reduces waste and encourages reading. Xulosa asosiy maqsadni saqlashi kerak."
+        },
+        {
+          "question": "Which detail is not stated?",
+          "options": [
+            "The number of books exchanged",
+            "Students bring books",
+            "The project reduces waste"
+          ],
+          "correctIndex": 0,
+          "explanation": "Matn: A school started a book exchange. Students bring books they have finished and choose others. The project reduces waste and encourages reading. Xulosa asosiy maqsadni saqlashi kerak."
+        }
+      ]
+    },
+    {
+      "day": 240,
+      "level": "B1",
+      "title": "Formal email — amaliy qo‘llash",
+      "explanation": "Rasmiy so‘rovda mavzu, maqsad, aniq savollar va muloyim yakun bo‘lsin. I would be grateful if you could...\nMustaqil vazifa: Write an 80–120 word email asking a language school about free classes and schedules.\nTekshiruv: mazmun, grammatik aniqlik va tushunarlilikni qayta ko‘rib chiqing.",
+      "exercises": [
+        {
+          "question": "Choose the polite request.",
+          "options": [
+            "I would be grateful if you could reply.",
+            "Reply immediately!",
+            "You must answer me."
+          ],
+          "correctIndex": 0,
+          "explanation": "Rasmiy so‘rovda mavzu, maqsad, aniq savollar va muloyim yakun bo‘lsin. I would be grateful if you could..."
+        },
+        {
+          "question": "Choose a suitable closing when the recipient's name is known.",
+          "options": [
+            "Yours sincerely",
+            "See ya",
+            "Hey"
+          ],
+          "correctIndex": 0,
+          "explanation": "Rasmiy so‘rovda mavzu, maqsad, aniq savollar va muloyim yakun bo‘lsin. I would be grateful if you could..."
+        }
+      ]
     }
   ]
 }
