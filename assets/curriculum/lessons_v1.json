@@ -6738,6 +6738,370 @@
           "explanation": "Akademik uslubda hedging da’voni ehtiyotkor qiladi: may, tends to, appears to. Formal uslub har doim uzun so‘zlar degani emas."
         }
       ]
+    },
+    {
+      "day": 267,
+      "level": "B2",
+      "title": "Third conditional — mustaqil amaliyot",
+      "explanation": "O‘tmishdagi farazda if qismida would ishlatilmaydi: If they had listened, they might have understood. Might have natijaning noaniqligini bildiradi.\nMustaqil vazifa: Write four sentences about alternative outcomes of a fictional project.\nTekshiruv: javobni qayta o‘qing, xatolarni belgilang va tuzating.",
+      "exercises": [
+        {
+          "question": "If we had asked, they might have ___ us.",
+          "options": [
+            "helped",
+            "help",
+            "helping"
+          ],
+          "correctIndex": 0,
+          "explanation": "O‘tmishdagi farazda if qismida would ishlatilmaydi: If they had listened, they might have understood. Might have natijaning noaniqligini bildiradi."
+        },
+        {
+          "question": "Choose the correct condition.",
+          "options": [
+            "If I had known",
+            "If I would have known",
+            "If I have knew"
+          ],
+          "correctIndex": 0,
+          "explanation": "O‘tmishdagi farazda if qismida would ishlatilmaydi: If they had listened, they might have understood. Might have natijaning noaniqligini bildiradi."
+        }
+      ]
+    },
+    {
+      "day": 268,
+      "level": "B2",
+      "title": "Mixed conditionals — mustaqil amaliyot",
+      "explanation": "Vaqtni now, yesterday kabi ko‘rsatkichlar orqali aniqlang: If I had accepted the job, I would be living abroad now.\nMustaqil vazifa: Write two past-to-present and two present-to-past conditions.\nTekshiruv: javobni qayta o‘qing, xatolarni belgilang va tuzating.",
+      "exercises": [
+        {
+          "question": "If she had moved, she would ___ living there now.",
+          "options": [
+            "be",
+            "been",
+            "being"
+          ],
+          "correctIndex": 0,
+          "explanation": "Vaqtni now, yesterday kabi ko‘rsatkichlar orqali aniqlang: If I had accepted the job, I would be living abroad now."
+        },
+        {
+          "question": "If he were fluent, he could have ___ the interview yesterday.",
+          "options": [
+            "completed",
+            "complete",
+            "completing"
+          ],
+          "correctIndex": 0,
+          "explanation": "Vaqtni now, yesterday kabi ko‘rsatkichlar orqali aniqlang: If I had accepted the job, I would be living abroad now."
+        }
+      ]
+    },
+    {
+      "day": 269,
+      "level": "B2",
+      "title": "Modal deduction — mustaqil amaliyot",
+      "explanation": "Must have kuchli xulosa, may have ehtimol, need not have esa bajarilgan, ammo zarur bo‘lmagan ishni bildiradi.\nMustaqil vazifa: Explain three possible interpretations of a delayed email.\nTekshiruv: javobni qayta o‘qing, xatolarni belgilang va tuzating.",
+      "exercises": [
+        {
+          "question": "You need not have ___ a copy; I already had one.",
+          "options": [
+            "printed",
+            "print",
+            "printing"
+          ],
+          "correctIndex": 0,
+          "explanation": "Must have kuchli xulosa, may have ehtimol, need not have esa bajarilgan, ammo zarur bo‘lmagan ishni bildiradi."
+        },
+        {
+          "question": "The message may have ___ in spam.",
+          "options": [
+            "ended up",
+            "end up",
+            "ending up"
+          ],
+          "correctIndex": 0,
+          "explanation": "Must have kuchli xulosa, may have ehtimol, need not have esa bajarilgan, ammo zarur bo‘lmagan ishni bildiradi."
+        }
+      ]
+    },
+    {
+      "day": 270,
+      "level": "B2",
+      "title": "Future perfect — mustaqil amaliyot",
+      "explanation": "By the time + present simple bilan kelajakdagi chegara ifodalanadi: By the time you arrive, I will have cooked dinner.\nMustaqil vazifa: Write a fictional project timeline with four future milestones.\nTekshiruv: javobni qayta o‘qing, xatolarni belgilang va tuzating.",
+      "exercises": [
+        {
+          "question": "By the time she arrives, we will have ___.",
+          "options": [
+            "finished",
+            "finish",
+            "finishing"
+          ],
+          "correctIndex": 0,
+          "explanation": "By the time + present simple bilan kelajakdagi chegara ifodalanadi: By the time you arrive, I will have cooked dinner."
+        },
+        {
+          "question": "Choose the correct time clause.",
+          "options": [
+            "By the time he returns",
+            "By the time he will return",
+            "By the time he returned tomorrow"
+          ],
+          "correctIndex": 0,
+          "explanation": "By the time + present simple bilan kelajakdagi chegara ifodalanadi: By the time you arrive, I will have cooked dinner."
+        }
+      ]
+    },
+    {
+      "day": 271,
+      "level": "B2",
+      "title": "Participle clauses — mustaqil amaliyot",
+      "explanation": "Not knowing the answer, he asked for help. Inkor participle oldidan not keladi. Being reviewed, the proposal cannot yet be published — davom etayotgan majhul jarayon.\nMustaqil vazifa: Rewrite three sentences using negative or passive participle clauses.\nTekshiruv: javobni qayta o‘qing, xatolarni belgilang va tuzating.",
+      "exercises": [
+        {
+          "question": "___ the address, I asked for directions.",
+          "options": [
+            "Not knowing",
+            "Not know",
+            "Didn't knowing"
+          ],
+          "correctIndex": 0,
+          "explanation": "Not knowing the answer, he asked for help. Inkor participle oldidan not keladi. Being reviewed, the proposal cannot yet be published — davom etayotgan majhul jarayon."
+        },
+        {
+          "question": "___ by experts, the report was published.",
+          "options": [
+            "Reviewed",
+            "Review",
+            "Reviewing it"
+          ],
+          "correctIndex": 0,
+          "explanation": "Not knowing the answer, he asked for help. Inkor participle oldidan not keladi. Being reviewed, the proposal cannot yet be published — davom etayotgan majhul jarayon."
+        }
+      ]
+    },
+    {
+      "day": 272,
+      "level": "B2",
+      "title": "Causatives — mustaqil amaliyot",
+      "explanation": "Have something done ba’zan rejalashtirilmagan hodisani ham bildiradi: She had her bag stolen. Kontekst ma’noni aniqlaydi.\nMustaqil vazifa: Compare an arranged service and an unexpected event in four sentences.\nTekshiruv: javobni qayta o‘qing, xatolarni belgilang va tuzating.",
+      "exercises": [
+        {
+          "question": "She had her glasses ___.",
+          "options": [
+            "replaced",
+            "replace",
+            "replacing"
+          ],
+          "correctIndex": 0,
+          "explanation": "Have something done ba’zan rejalashtirilmagan hodisani ham bildiradi: She had her bag stolen. Kontekst ma’noni aniqlaydi."
+        },
+        {
+          "question": "He got his colleague ___ him.",
+          "options": [
+            "to assist",
+            "assisted",
+            "assist"
+          ],
+          "correctIndex": 0,
+          "explanation": "Have something done ba’zan rejalashtirilmagan hodisani ham bildiradi: She had her bag stolen. Kontekst ma’noni aniqlaydi."
+        }
+      ]
+    },
+    {
+      "day": 273,
+      "level": "B2",
+      "title": "Discourse markers — mustaqil amaliyot",
+      "explanation": "On the other hand muqobil nuqtai nazarni, as a result oqibatni, in particular aniq misolni bildiradi.\nMustaqil vazifa: Write a comparison of paper and digital notes using three suitable connectors.\nTekshiruv: javobni qayta o‘qing, xatolarni belgilang va tuzating.",
+      "exercises": [
+        {
+          "question": "The device broke. ___, we lost access.",
+          "options": [
+            "As a result",
+            "In contrast",
+            "For instance"
+          ],
+          "correctIndex": 0,
+          "explanation": "On the other hand muqobil nuqtai nazarni, as a result oqibatni, in particular aniq misolni bildiradi."
+        },
+        {
+          "question": "Which introduces a specific point?",
+          "options": [
+            "In particular",
+            "Otherwise",
+            "Nevertheless"
+          ],
+          "correctIndex": 0,
+          "explanation": "On the other hand muqobil nuqtai nazarni, as a result oqibatni, in particular aniq misolni bildiradi."
+        }
+      ]
+    },
+    {
+      "day": 274,
+      "level": "B2",
+      "title": "Argumentation — mustaqil amaliyot",
+      "explanation": "Correlation sababni avtomatik isbotlamaydi. Muqobil izohlarni tekshirish va da’vo chegarasini belgilash kerak.\nMustaqil vazifa: Evaluate a fictional claim linking reading time and exam scores.\nTekshiruv: javobni qayta o‘qing, xatolarni belgilang va tuzating.",
+      "exercises": [
+        {
+          "question": "A correlation alone proves ___.",
+          "options": [
+            "an association, not necessarily causation",
+            "a guaranteed cause",
+            "that every individual behaves identically"
+          ],
+          "correctIndex": 0,
+          "explanation": "Correlation sababni avtomatik isbotlamaydi. Muqobil izohlarni tekshirish va da’vo chegarasini belgilash kerak."
+        },
+        {
+          "question": "Which is a relevant limitation?",
+          "options": [
+            "Other factors may explain the result.",
+            "The title is short.",
+            "The text uses commas."
+          ],
+          "correctIndex": 0,
+          "explanation": "Correlation sababni avtomatik isbotlamaydi. Muqobil izohlarni tekshirish va da’vo chegarasini belgilash kerak."
+        }
+      ]
+    },
+    {
+      "day": 275,
+      "level": "B2",
+      "title": "Academic reading — mustaqil amaliyot",
+      "explanation": "Matn: A fictional community survey found that bus use increased after fares fell. During the same period, fuel prices rose. Ikki o‘zgarish ham natijaga ta’sir qilgan bo‘lishi mumkin.\nMustaqil vazifa: Summarise the findings and propose a question for further research.\nTekshiruv: javobni qayta o‘qing, xatolarni belgilang va tuzating.",
+      "exercises": [
+        {
+          "question": "What happened to fares?",
+          "options": [
+            "They fell.",
+            "They rose.",
+            "They stayed unchanged."
+          ],
+          "correctIndex": 0,
+          "explanation": "Matn: A fictional community survey found that bus use increased after fares fell. During the same period, fuel prices rose. Ikki o‘zgarish ham natijaga ta’sir qilgan bo‘lishi mumkin."
+        },
+        {
+          "question": "Which alternative factor is mentioned?",
+          "options": [
+            "Fuel prices",
+            "School holidays",
+            "Weather"
+          ],
+          "correctIndex": 0,
+          "explanation": "Matn: A fictional community survey found that bus use increased after fares fell. During the same period, fuel prices rose. Ikki o‘zgarish ham natijaga ta’sir qilgan bo‘lishi mumkin."
+        }
+      ]
+    },
+    {
+      "day": 276,
+      "level": "B2",
+      "title": "Inference — mustaqil amaliyot",
+      "explanation": "Matn: The committee welcomed the proposal in principle but postponed its decision until costs were clarified. In principle umumiy rozilikni, postponed esa yakuniy qaror yo‘qligini bildiradi.\nMustaqil vazifa: Explain the committee's attitude without overstating certainty.\nTekshiruv: javobni qayta o‘qing, xatolarni belgilang va tuzating.",
+      "exercises": [
+        {
+          "question": "Has the proposal been finally approved?",
+          "options": [
+            "No final approval is stated.",
+            "Yes, definitely.",
+            "It was rejected permanently."
+          ],
+          "correctIndex": 0,
+          "explanation": "Matn: The committee welcomed the proposal in principle but postponed its decision until costs were clarified. In principle umumiy rozilikni, postponed esa yakuniy qaror yo‘qligini bildiradi."
+        },
+        {
+          "question": "What needs clarification?",
+          "options": [
+            "Costs",
+            "The meeting location",
+            "The committee name"
+          ],
+          "correctIndex": 0,
+          "explanation": "Matn: The committee welcomed the proposal in principle but postponed its decision until costs were clarified. In principle umumiy rozilikni, postponed esa yakuniy qaror yo‘qligini bildiradi."
+        }
+      ]
+    },
+    {
+      "day": 277,
+      "level": "B2",
+      "title": "Debate — mustaqil amaliyot",
+      "explanation": "Dalilni rad etishdan oldin uning asosini aniqlang. Is the evidence representative? Are there alternative explanations?\nMustaqil vazifa: Prepare two arguments and two rebuttals about flexible school schedules.\nTekshiruv: javobni qayta o‘qing, xatolarni belgilang va tuzating.",
+      "exercises": [
+        {
+          "question": "Which challenges evidence rather than a person?",
+          "options": [
+            "Is the sample representative?",
+            "You know nothing.",
+            "Your voice is annoying."
+          ],
+          "correctIndex": 0,
+          "explanation": "Dalilni rad etishdan oldin uning asosini aniqlang. Is the evidence representative? Are there alternative explanations?"
+        },
+        {
+          "question": "Which concludes a balanced debate?",
+          "options": [
+            "Both benefits and limitations deserve consideration.",
+            "Only fools disagree.",
+            "There is nothing to discuss."
+          ],
+          "correctIndex": 0,
+          "explanation": "Dalilni rad etishdan oldin uning asosini aniqlang. Is the evidence representative? Are there alternative explanations?"
+        }
+      ]
+    },
+    {
+      "day": 278,
+      "level": "B2",
+      "title": "Essay structure — mustaqil amaliyot",
+      "explanation": "Esse tahririda har paragraf thesis bilan bog‘langanini tekshiring. Misollar mavzuga mos, xulosa esa asosiy fikrlarning sintezi bo‘lsin.\nMustaqil vazifa: Write and revise a 180-word essay on access to public education.\nTekshiruv: javobni qayta o‘qing, xatolarni belgilang va tuzating.",
+      "exercises": [
+        {
+          "question": "Which sentence belongs in a conclusion?",
+          "options": [
+            "Overall, access and quality must both be considered.",
+            "Here is an unrelated new argument.",
+            "Dear reader, hello."
+          ],
+          "correctIndex": 0,
+          "explanation": "Esse tahririda har paragraf thesis bilan bog‘langanini tekshiring. Misollar mavzuga mos, xulosa esa asosiy fikrlarning sintezi bo‘lsin."
+        },
+        {
+          "question": "Which revision improves relevance?",
+          "options": [
+            "Remove examples unrelated to the thesis.",
+            "Add random facts.",
+            "Repeat every sentence."
+          ],
+          "correctIndex": 0,
+          "explanation": "Esse tahririda har paragraf thesis bilan bog‘langanini tekshiring. Misollar mavzuga mos, xulosa esa asosiy fikrlarning sintezi bo‘lsin."
+        }
+      ]
+    },
+    {
+      "day": 279,
+      "level": "B2",
+      "title": "Register — mustaqil amaliyot",
+      "explanation": "Rasmiy uslubda noaniq stuff, things kabi so‘zlarni aniq atamalar bilan almashtiring. Nominalisation ba’zan foydali, lekin ortiqcha ishlatilsa matn og‘irlashadi.\nMustaqil vazifa: Rewrite a casual paragraph about a school project in clear formal English.\nTekshiruv: javobni qayta o‘qing, xatolarni belgilang va tuzating.",
+      "exercises": [
+        {
+          "question": "Choose the precise formal phrase.",
+          "options": [
+            "The equipment requires maintenance.",
+            "The stuff needs fixing or whatever.",
+            "Things are kinda bad."
+          ],
+          "correctIndex": 0,
+          "explanation": "Rasmiy uslubda noaniq stuff, things kabi so‘zlarni aniq atamalar bilan almashtiring. Nominalisation ba’zan foydali, lekin ortiqcha ishlatilsa matn og‘irlashadi."
+        },
+        {
+          "question": "Which is clearest?",
+          "options": [
+            "The team analysed the results.",
+            "The implementation of the performance of analysis occurred.",
+            "They did some stuff."
+          ],
+          "correctIndex": 0,
+          "explanation": "Rasmiy uslubda noaniq stuff, things kabi so‘zlarni aniq atamalar bilan almashtiring. Nominalisation ba’zan foydali, lekin ortiqcha ishlatilsa matn og‘irlashadi."
+        }
+      ]
     }
   ]
 }
