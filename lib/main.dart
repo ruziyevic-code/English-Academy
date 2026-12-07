@@ -11,7 +11,7 @@ import 'learning/lesson.dart';
 import 'learning/lesson_screen.dart';
 import 'learning/progress.dart';
 import 'package:flutter/material.dart';
-Future<void> main() async {WidgetsFlutterBinding.ensureInitialized();final prefs=await SharedPreferences.getInstance();final saved=prefs.getString('theme_mode');themeMode.value=saved=='system'?ThemeMode.system:saved=='dark'?ThemeMode.dark:saved=='light'?ThemeMode.light:(prefs.getBool('dark_mode')==true?ThemeMode.dark:ThemeMode.light);runApp(const Academy());}
+Future<void> main() async {WidgetsFlutterBinding.ensureInitialized();try{await loadBundledLessons();}catch(e){debugPrint('Curriculum fallback: $e');}final prefs=await SharedPreferences.getInstance();final saved=prefs.getString('theme_mode');themeMode.value=saved=='system'?ThemeMode.system:saved=='dark'?ThemeMode.dark:saved=='light'?ThemeMode.light:(prefs.getBool('dark_mode')==true?ThemeMode.dark:ThemeMode.light);runApp(const Academy());}
 final themeMode=ValueNotifier<ThemeMode>(ThemeMode.system);
 Route<T> smoothRoute<T>(Widget page)=>PageRouteBuilder<T>(pageBuilder:(_,a,b)=>page,transitionDuration:const Duration(milliseconds:280),reverseTransitionDuration:const Duration(milliseconds:220),transitionsBuilder:(_,a,b,child){final curve=CurvedAnimation(parent:a,curve:Curves.easeOutCubic,reverseCurve:Curves.easeInCubic);return FadeTransition(opacity:curve,child:SlideTransition(position:Tween<Offset>(begin:const Offset(0.035,0),end:Offset.zero).animate(curve),child:child));});
 ThemeData academyTheme(Brightness brightness){
