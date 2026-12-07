@@ -1,3 +1,5 @@
+import 'dart:convert';
+import 'package:flutter/services.dart';
 class Exercise {
  final String question;
  final List<String> options;
@@ -12,7 +14,8 @@ class Lesson {
  final List<Exercise> exercises;
  const Lesson({required this.day,required this.level,required this.title,required this.explanation,required this.exercises});
 }
-const introductoryLessons=[
+List<Lesson> introductoryLessons=List.unmodifiable(_legacyLessons);
+const _legacyLessons=[
  Lesson(day:1,level:'A0',title:"Salomlashish va tanishish",explanation:"Maqsad: salomlashish, ism so‘rash va xayrlashish.\nHello — salom (har qanday vaqtda).\nHi — norasmiy salom.\nGood morning — xayrli tong.\nGood afternoon — xayrli kun.\nGood evening — xayrli kech.\nGoodbye — xayr. Good night — xayrli tun, odatda xayrlashishda.\nThank you — rahmat. You’re welcome — arzimaydi.\nWhat is your name? — Ismingiz nima?\nMy name is Ali. — Mening ismim Ali.\nNice to meet you. — Tanishganimdan xursandman.\nDialog:\nA: Hello! What is your name?\nB: My name is Ali. Nice to meet you!\nA: Nice to meet you too.\nAmaliyot: dialogni ovoz chiqarib o‘qing, keyin o‘z ismingiz bilan takrorlang.",exercises:[Exercise("Ertalab qanday salomlashasiz?",["Good morning","Good night","Goodbye"],0,"Good morning ertalab ishlatiladi."),Exercise("Ismingizni qanday aytasiz?",["My name is Ali.","What is your name?","Thank you."],0,"My name is ... o‘z ismingizni aytish uchun."),Exercise("Rahmatga javob?",["You’re welcome.","Good morning.","Goodbye."],0,"You’re welcome — arzimaydi."),Exercise("Kechqurun uchrashganda?",["Good evening","Good night","Good morning"],0,"Good evening uchrashganda ishlatiladi."),Exercise("Ism so‘rash uchun?",["What is your name?","My name is Ali.","Nice to meet you."],0,"What is your name? — ismingiz nima?"),Exercise("Xayrlashish uchun?",["Goodbye","Hello","Hi"],0,"Goodbye — xayr."),Exercise("Nice to meet you nimani bildiradi?",["Tanishganimdan xursandman","Xayrli tong","Rahmat"],0,"Yangi tanishuvda ishlatiladi."),Exercise("Norasmiy salom?",["Hi","Good night","Thank you"],0,"Hi do‘stona salomlashish.")]),
  Lesson(day:2,level:'A0',title:"Kishilik olmoshlari",explanation:"Maqsad: gap kim yoki nima haqida ekanini aytish.\nI — men; you — sen/siz; he — u (erkak); she — u (ayol); it — u (narsa yoki hayvon); we — biz; they — ular.\nIngliz tilida ega odatda tushirib qoldirilmaydi. I doim katta harf bilan yoziladi. You bir kishiga ham, ko‘p kishiga ham ishlatiladi.\nAli → he. Malika → she. A book → it. Ali and I → we. Ali and Malika → they.\nAmaliyot: atrofingizdagi odam va narsalarni mos olmosh bilan ifodalang.",exercises:[Exercise("Ali uchun olmosh?",["He","She","They"],0,"He erkak kishi uchun."),Exercise("Malika uchun?",["She","He","It"],0,"She ayol kishi uchun."),Exercise("A book uchun?",["It","We","He"],0,"It narsa uchun."),Exercise("Ali and I uchun?",["We","They","You"],0,"O‘zingiz va boshqa kishi — we."),Exercise("Ali and Malika uchun?",["They","We","It"],0,"Ular — they."),Exercise("Men qanday yoziladi?",["I","i","Me"],0,"Ega sifatidagi I katta harf bilan yoziladi."),Exercise("Siz qanday aytiladi?",["You","We","She"],0,"You — sen yoki siz."),Exercise("Biz qanday aytiladi?",["We","They","He"],0,"We — biz.")]),
  Lesson(day:3,level:'A0',title:"Am, is, are",explanation:"Maqsad: kimligingiz, holatingiz va joyingiz haqida gapirish.\nTo be fe’li o‘zbekchada ko‘pincha alohida tarjima qilinmaydi: I am a student — Men talabaman.\nI + am; he/she/it + is; you/we/they + are.\nI am happy — Men xursandman. She is at home — U uyda. They are friends — Ular do‘stlar.\nInkor: am/is/are + not. I am not tired. He is not at home.\nSavol: am/is/are egadan oldinga chiqadi. Are you ready? Is she a teacher?\nQisqa javob: Yes, I am. No, I’m not.\nAmaliyot: o‘zingiz haqida uchta tasdiq, bitta inkor va bitta savol tuzing.",exercises:[Exercise("I ___ a student.",["am","is","are"],0,"I bilan am."),Exercise("She ___ happy.",["is","am","are"],0,"She bilan is."),Exercise("They ___ at home.",["are","is","am"],0,"They bilan are."),Exercise("We ___ friends.",["are","am","is"],0,"We bilan are."),Exercise("He ___ not tired.",["is","are","am"],0,"He bilan is, inkor uchun not."),Exercise("___ you ready?",["Are","Is","Am"],0,"You bilan are, savolda oldinga chiqadi."),Exercise("___ she a teacher?",["Is","Are","Am"],0,"She bilan is."),Exercise("Are you ready? — Yes, ___.",["I am","I is","I are"],0,"Qisqa javobda I am.")]),
@@ -226,3 +229,24 @@ const introductoryLessons=[
  Lesson(day:211,level:'B1',title:"Summarising",explanation:"Xulosada yangi dalil kiritilmaydi.",exercises:[Exercise("A summary should preserve the original ___.",["meaning","font","length"],0,"Xulosada yangi dalil kiritilmaydi.")]),
  Lesson(day:212,level:'B1',title:"Formal email",explanation:"Could you please muloyim so‘rovdir.",exercises:[Exercise("Could you please ___ the schedule?",["confirm","confirmed","confirming"],0,"Could you please muloyim so‘rovdir.")]),
 ];
+
+Future<void> loadBundledLessons() async {
+ final raw=await rootBundle.loadString('assets/curriculum/lessons_v1.json');
+ final data=jsonDecode(raw) as Map<String,dynamic>;
+ if(data['schemaVersion']!=1)throw const FormatException('Unsupported curriculum version');
+ final lessons=(data['lessons'] as List).map((value){
+ final row=value as Map<String,dynamic>;
+ final exercises=(row['exercises'] as List).map((value){
+ final e=value as Map<String,dynamic>;
+ final options=List<String>.unmodifiable(e['options'] as List);
+ final correct=e['correctIndex'] as int;
+ if(options.length<2||correct<0||correct>=options.length)throw const FormatException('Invalid exercise');
+ return Exercise(e['question'] as String,options,correct,e['explanation'] as String);
+ }).toList();
+ final day=row['day'] as int;
+ if(day<1||day>365||exercises.isEmpty)throw const FormatException('Invalid lesson');
+ return Lesson(day:day,level:row['level'] as String,title:row['title'] as String,explanation:row['explanation'] as String,exercises:List.unmodifiable(exercises));
+ }).toList()..sort((a,b)=>a.day.compareTo(b.day));
+ if(lessons.length<_legacyLessons.length||lessons.map((l)=>l.day).toSet().length!=lessons.length||_legacyLessons.any((l)=>!lessons.any((x)=>x.day==l.day)))throw const FormatException('Incomplete curriculum');
+ introductoryLessons=List.unmodifiable(lessons);
+}
