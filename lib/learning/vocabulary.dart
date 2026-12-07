@@ -1,3 +1,4 @@
+import '../features/vocabulary/data/dictionary_service.dart';
 import '../features/vocabulary/domain/sm2.dart';
 import '../features/vocabulary/domain/review_state.dart';
 import '../features/vocabulary/data/review_store.dart';
@@ -33,10 +34,19 @@ class _VocabularyScreenState extends State<VocabularyScreen>{
 
  void shuffleWords(){tts.stop();setState((){words.shuffle();index=0;revealed=false;});}
  Future<void> speak() async {await tts.setLanguage('en-US');await tts.setSpeechRate(0.4);await tts.speak(words[index][0]);}
+ Future<void> showDefinition() async {
+ final word=words[index][0];
+ final future=DictionaryService().lookup(word);
+ await showModalBottomSheet<void>(context:context,showDragHandle:true,builder:(context)=>SafeArea(child:SingleChildScrollView(padding:const EdgeInsets.all(24),child:FutureBuilder<DictionaryEntry?>(future:future,builder:(context,snapshot){
+ if(snapshot.connectionState!=ConnectionState.done)return const Center(child:CircularProgressIndicator());
+ final entry=snapshot.data;
+ return Column(crossAxisAlignment:CrossAxisAlignment.start,mainAxisSize:MainAxisSize.min,children:[Text(word,style:Theme.of(context).textTheme.headlineSmall),const SizedBox(height:12),if(snapshot.hasError)const Text('Lug‘atga ulanib bo‘lmadi. Internetni tekshiring.') else if(entry==null)const Text('Bu so‘z uchun ta’rif topilmadi.') else ...[if(entry.phonetic.isNotEmpty)Text(entry.phonetic),const SizedBox(height:8),Text(entry.definition),if(entry.example.isNotEmpty)...[const SizedBox(height:12),Text(entry.example,style:const TextStyle(fontStyle:FontStyle.italic))]],const SizedBox(height:12),const Text('Manba: Free Dictionary API')]);
+ }))));
+ }
  @override void dispose(){tts.stop();super.dispose();}
  @override Widget build(BuildContext context)=>Scaffold(appBar:AppBar(title:const Text('Lug‘at'),actions:[IconButton(tooltip:'Aralashtirish',onPressed:saving||loading?null:shuffleWords,icon:const Icon(Icons.shuffle))]),body:SafeArea(child:Padding(padding:const EdgeInsets.all(24),child:Column(children:[
  LinearProgressIndicator(value:(index+1)/words.length),const SizedBox(height:12),Text('${index+1} / ${words.length}'),Text('Takrorlashga tayyor: $dueCount'),
- Expanded(child:Center(child:Card(child:InkWell(onTap:()=>setState(()=>revealed=!revealed),child:Container(width:double.infinity,padding:const EdgeInsets.all(32),child:Column(mainAxisSize:MainAxisSize.min,children:[Text(words[index][0],style:Theme.of(context).textTheme.headlineMedium),IconButton(onPressed:speak,icon:const Icon(Icons.volume_up_outlined)),Text(revealed?words[index][1]:'Tarjimani ko‘rish uchun bosing')])))))),
+ Expanded(child:Center(child:Card(child:InkWell(onTap:()=>setState(()=>revealed=!revealed),child:Container(width:double.infinity,padding:const EdgeInsets.all(32),child:Column(mainAxisSize:MainAxisSize.min,children:[Text(words[index][0],style:Theme.of(context).textTheme.headlineMedium),IconButton(onPressed:speak,icon:const Icon(Icons.volume_up_outlined)),TextButton.icon(onPressed:showDefinition,icon:const Icon(Icons.menu_book_outlined),label:const Text('IPA va ta’rif')),Text(revealed?words[index][1]:'Tarjimani ko‘rish uchun bosing')])))))),
  if(revealed) Wrap(spacing:8,runSpacing:4,children:[for(final rating in ReviewRating.values) OutlinedButton(onPressed:saving||loading?null:()=>rate(rating),child:Text(rating.name))]),
  Row(children:[Expanded(child:OutlinedButton(onPressed:index==0||saving?null:()=>setState((){index--;revealed=false;}),child:const Text('Oldingi'))),const SizedBox(width:12),Expanded(child:FilledButton(onPressed:saving?null:()=>setState((){index=(index+1)%words.length;revealed=false;}),child:const Text('Keyingi')))])
  ]))));
